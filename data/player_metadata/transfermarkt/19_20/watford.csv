@@ -1,0 +1,44 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+13572,Ben Foster,Goalkeeper,1983-04-03,England,,Watford,1010,193,left,2018-07-05,1200000
+365544,Pontus Dahlberg,Goalkeeper,1999-01-21,Sweden,,Watford,1010,194,right,2018-01-31,900000
+19059,Heurelho Gomes,Goalkeeper,1981-02-15,Brazil,,Watford,1010,191,right,2014-07-01,400000
+120186,Daniel Bachmann,Goalkeeper,1994-07-09,Austria,,Watford,1010,191,right,2017-07-01,400000
+412596,Adam Parkes,Goalkeeper,1999-11-30,England,,Watford,1010,185,right,,0
+81512,Christian Kabasele,Centre-Back,1991-02-24,Belgium,DR Congo,Watford,1010,187,right,2016-07-01,6500000
+286949,Adam Masina,Centre-Back,1994-01-02,Morocco,Italy,Watford,1010,191,left,2018-07-02,5500000
+121477,Craig Dawson,Centre-Back,1990-05-06,England,,Watford,1010,188,right,2019-07-01,4800000
+59606,Craig Cathcart,Centre-Back,1989-02-06,Northern Ireland,,Watford,1010,189,right,2014-07-01,4000000
+38145,Adrian Mariappa,Centre-Back,1986-10-03,Jamaica,England,Watford,1010,179,right,2016-08-30,1600000
+37981,Sebastian Prödl,Centre-Back,1987-06-21,Austria,,Watford,1010,194,right,2015-07-01,1200000
+504966,Mason Barrett,Centre-Back,1999-09-24,England,,Watford,1010,190,right,,0
+533083,Bayli Spencer-Adams,Centre-Back,2001-06-26,Guyana,England,Watford,1010,,,,0
+733495,Andi Janjeva,Centre-Back,2002-10-11,Kosovo,England,Watford,1010,186,right,,0
+41112,Jose Cholevas,Left-Back,1984-06-27,Greece,Germany,Watford,1010,,,2015-07-02,1200000
+76467,Kiko Femenía,Right-Back,1991-02-02,Spain,,Watford,1010,174,right,2017-07-01,4800000
+60744,Daryl Janmaat,Right-Back,1989-07-22,Netherlands,,Watford,1010,185,right,2016-08-23,4000000
+170472,Dimitri Foulquier,Right-Back,1993-03-23,Guadeloupe,France,Watford,1010,183,right,2017-08-25,2000000
+503762,Jamal Balogun,Right-Back,2000-01-18,England,Nigeria,Watford,1010,,right,,0
+63494,Étienne Capoue,Defensive Midfield,1988-07-11,France,Guadeloupe,Watford,1010,189,right,2015-07-06,5200000
+128900,Nathaniel Chalobah,Defensive Midfield,1994-12-12,England,Sierra Leone,Watford,1010,185,right,2017-07-13,4800000
+396165,Callum Whelan,Defensive Midfield,1998-09-24,England,,Watford,1010,175,right,,0
+127187,Abdoulaye Doucouré,Central Midfield,1993-01-01,Mali,France,Watford,1010,183,right,2016-02-01,20000000
+207014,Will Hughes,Central Midfield,1995-04-17,England,,Watford,1010,185,left,2017-07-01,14500000
+112302,Roberto Pereyra,Central Midfield,1991-01-07,Argentina,,Watford,1010,182,both,2016-08-19,9000000
+73484,Tom Cleverley,Central Midfield,1989-08-12,England,,Watford,1010,175,right,2017-07-01,4800000
+391719,Domingos Quina,Central Midfield,1999-11-18,Portugal,Guinea-Bissau,Watford,1010,173,right,2018-08-09,3200000
+346472,Tom Dele-Bashiru,Central Midfield,1999-09-17,Nigeria,England,Watford,1010,178,right,2019-07-24,450000
+504542,Henry Wise,Central Midfield,2000-01-01,England,,Watford,1010,175,,,0
+252345,Ken Sema,Left Winger,1993-09-30,Sweden,DR Congo,Watford,1010,180,left,2018-07-05,4000000
+308801,Adalberto Peñaranda,Left Winger,1997-05-31,Venezuela,Spain,Watford,1010,186,right,2016-02-01,1000000
+646997,Jayden Bennetts,Left Winger,2001-06-26,England,Germany,Watford,1010,172,right,,0
+410225,Ismaïla Sarr,Right Winger,1998-02-25,Senegal,,Watford,1010,185,right,2019-08-08,24500000
+283528,Ignacio Pussetto,Right Winger,1995-12-21,Argentina,Italy,Watford,1010,180,right,2020-01-14,6500000
+725703,Joseph Hungbo,Right Winger,2000-01-15,England,Nigeria,Watford,1010,173,left,2022-07-01,0
+290788,Kaylen Hinds,Second Striker,1998-01-28,England,Jamaica,Watford,1010,179,right,2019-08-22,450000
+129476,Gerard Deulofeu,Centre-Forward,1994-03-13,Spain,,Watford,1010,177,right,2018-07-01,20000000
+626724,João Pedro,Centre-Forward,2001-09-26,Brazil,,Watford,1010,182,right,2020-01-01,18000000
+120565,Andre Gray,Centre-Forward,1991-06-26,Jamaica,England,Watford,1010,178,right,2017-08-09,9500000
+65477,Troy Deeney,Centre-Forward,1988-06-29,England,Jamaica,Watford,1010,184,right,2012-09-22,6500000
+67063,Danny Welbeck,Centre-Forward,1990-11-26,England,Ghana,Watford,1010,185,right,2019-08-07,5500000
+295331,Isaac Success,Centre-Forward,1996-01-07,Nigeria,,Watford,1010,182,right,2016-07-01,3200000
+470128,Sam Dalby,Centre-Forward,1999-12-07,England,,Watford,1010,189,left,,0

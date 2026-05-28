@@ -1,0 +1,37 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+17965,Hugo Lloris,Goalkeeper,1986-12-26,France,,Tottenham Hotspur,148,188,left,2012-08-31,14500000
+195488,Paulo Gazzaniga,Goalkeeper,1992-01-02,Argentina,Italy,Tottenham Hotspur,148,195,right,2017-08-23,2800000
+26276,Michel Vorm,Goalkeeper,1983-10-20,Netherlands,Suriname,Tottenham Hotspur,148,183,right,2019-10-14,800000
+428016,Brandon Austin,Goalkeeper,1999-01-08,England,United States,Tottenham Hotspur,148,188,right,2021-08-01,200000
+282823,Alfie Whiteman,Goalkeeper,1998-10-02,England,,Tottenham Hotspur,148,188,right,2019-07-01,0
+341429,Davinson Sánchez,Centre-Back,1996-06-12,Colombia,,Tottenham Hotspur,148,187,right,2017-08-23,48000000
+42710,Toby Alderweireld,Centre-Back,1989-03-02,Belgium,,Tottenham Hotspur,148,187,right,2015-07-08,24000000
+175722,Eric Dier,Centre-Back,1994-01-15,England,Portugal,Tottenham Hotspur,148,191,right,2014-07-31,20000000
+192765,Ben Davies,Centre-Back,1993-04-24,Wales,,Tottenham Hotspur,148,181,left,2014-07-23,17500000
+43250,Jan Vertonghen,Centre-Back,1987-04-24,Belgium,,Tottenham Hotspur,148,189,left,2012-07-12,14500000
+346478,Japhet Tanganga,Centre-Back,1999-03-31,England,DR Congo,Tottenham Hotspur,148,184,right,2020-01-01,7200000
+341049,Cameron Carter-Vickers,Centre-Back,1997-12-31,United States,England,Tottenham Hotspur,148,183,right,2016-07-01,2000000
+554173,Malachi Fagan-Walcott,Centre-Back,2002-03-11,England,Barbados,Tottenham Hotspur,148,186,right,,0
+392775,Ryan Sessegnon,Left-Back,2000-05-18,England,,Tottenham Hotspur,148,178,left,2019-08-08,31500000
+50174,Danny Rose,Left-Back,1990-07-02,England,Jamaica,Tottenham Hotspur,148,173,left,2007-07-25,16000000
+568006,Dennis Cirkin,Left-Back,2002-04-06,England,Ireland,Tottenham Hotspur,148,182,left,,0
+127032,Serge Aurier,Right-Back,1992-12-24,Cote d'Ivoire,,Tottenham Hotspur,148,176,right,2017-08-31,16000000
+480763,Juan Foyth,Right-Back,1998-01-12,Argentina,Spain,Tottenham Hotspur,148,187,right,2017-08-30,13500000
+341051,Kyle Walker-Peters,Right-Back,1997-04-13,England,Jamaica,Tottenham Hotspur,148,173,right,2017-07-01,8000000
+249126,Harry Winks,Defensive Midfield,1996-02-02,England,,Tottenham Hotspur,148,178,right,2016-07-01,32000000
+406638,Oliver Skipp,Defensive Midfield,2000-09-16,England,,Tottenham Hotspur,148,175,right,2018-07-01,7200000
+77760,Victor Wanyama,Defensive Midfield,1991-06-25,Kenya,,Tottenham Hotspur,148,184,right,2016-07-01,6500000
+581598,Harvey White,Defensive Midfield,2001-09-19,England,,Tottenham Hotspur,148,168,left,,0
+69633,Christian Eriksen,Central Midfield,1992-02-14,Denmark,,Tottenham Hotspur,148,182,right,2013-08-30,68000000
+450936,Tanguy Ndombélé,Central Midfield,1996-12-28,France,DR Congo,Tottenham Hotspur,148,181,right,2019-07-02,52000000
+348795,Giovani Lo Celso,Central Midfield,1996-04-09,Argentina,Italy,Tottenham Hotspur,148,177,left,2020-07-01,40000000
+46001,Moussa Sissoko,Central Midfield,1989-08-16,France,Mali,Tottenham Hotspur,148,187,right,2016-08-31,20000000
+337800,Gedson Fernandes,Central Midfield,1999-01-09,Portugal,Sao Tome and Principe,Tottenham Hotspur,148,183,right,2020-01-15,13500000
+207929,Dele Alli,Attacking Midfield,1996-04-11,England,Nigeria,Tottenham Hotspur,148,188,right,2015-02-02,64000000
+91845,Heung-min Son,Left Winger,1992-07-08,"Korea, South",,Tottenham Hotspur,148,184,both,2015-08-28,64000000
+284165,Steven Bergwijn,Left Winger,1997-10-08,Netherlands,Suriname,Tottenham Hotspur,148,171,right,2020-01-29,28000000
+215679,Georges-Kevin N'Koudou,Left Winger,1995-02-13,Cameroon,France,Tottenham Hotspur,148,172,right,2016-08-31,3500000
+77100,Lucas Moura,Right Winger,1992-08-13,Brazil,,Tottenham Hotspur,148,172,right,2018-01-31,32000000
+111630,Erik Lamela,Right Winger,1992-03-04,Argentina,Spain,Tottenham Hotspur,148,184,left,2013-08-30,16000000
+132098,Harry Kane,Centre-Forward,1993-07-28,England,,Tottenham Hotspur,148,188,right,2010-07-01,120000000
+552655,Troy Parrott,Centre-Forward,2002-02-04,Ireland,,Tottenham Hotspur,148,185,right,,3600000

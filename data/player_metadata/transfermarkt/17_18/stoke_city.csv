@@ -1,0 +1,36 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+128899,Jack Butland,Goalkeeper,1993-03-10,England,,Stoke City,512,196,right,2013-01-31,22000000
+13460,Lee Grant,Goalkeeper,1983-01-27,England,,Stoke City,512,193,right,2017-01-04,1000000
+138335,Jakob Haugaard,Goalkeeper,1992-05-01,Denmark,,Stoke City,512,199,right,2015-07-01,500000
+157509,Kurt Zouma,Centre-Back,1994-10-27,France,Central African Republic,Stoke City,512,190,right,2017-07-21,15000000
+122675,Kevin Wimmer,Centre-Back,1992-11-15,Austria,,Stoke City,512,187,left,2017-08-29,10000000
+112052,Bruno Martins Indi,Centre-Back,1992-02-08,Netherlands,Portugal,Stoke City,512,185,left,2017-08-10,10000000
+45861,Ryan Shawcross,Centre-Back,1987-10-04,England,Wales,Stoke City,512,191,right,2008-01-18,10000000
+43763,Erik Pieters,Centre-Back,1988-08-07,Netherlands,,Stoke City,512,183,left,2013-07-01,6000000
+53173,Philipp Wollscheid,Centre-Back,1989-03-06,Germany,,Stoke City,512,,,2015-07-01,2500000
+31642,Geoff Cameron,Centre-Back,1985-07-11,United States,,Stoke City,512,190,right,2012-08-08,2500000
+347666,Ryan Sweeney,Centre-Back,1997-04-15,Ireland,England,Stoke City,512,193,left,2016-08-05,250000
+298091,Harry Souttar,Centre-Back,1998-10-22,Australia,Scotland,Stoke City,512,198,right,2016-09-29,200000
+148967,Konstantinos Stafylidis,Left-Back,1993-12-02,Greece,,Stoke City,512,178,left,2018-01-18,3500000
+419929,Josh Tymon,Left-Back,1999-05-22,England,,Stoke City,512,180,left,2017-07-05,2000000
+159692,Moritz Bauer,Right-Back,1992-01-25,Austria,Switzerland,Stoke City,512,181,right,2018-01-09,5000000
+3881,Glen Johnson,Right-Back,1984-08-23,England,,Stoke City,512,182,both,2015-07-12,2500000
+430788,Tom Edwards,Right-Back,1999-01-22,England,,Stoke City,512,176,right,2017-07-01,1000000
+51452,Joe Allen,Central Midfield,1990-03-14,Wales,,Stoke City,512,170,right,2016-07-25,18000000
+211325,Badou Ndiaye,Central Midfield,1990-10-27,Senegal,,Stoke City,512,180,right,2018-01-31,15000000
+28990,Charlie Adam,Central Midfield,1985-12-10,Scotland,,Stoke City,512,185,left,2012-08-31,2500000
+3547,Darren Fletcher,Central Midfield,1984-02-01,Scotland,,Stoke City,512,184,right,2017-07-01,2000000
+357967,Lasse Sørensen,Right Midfield,1999-10-21,Denmark,,Stoke City,512,185,right,2020-07-01,0
+86792,Xherdan Shaqiri,Attacking Midfield,1991-10-10,Switzerland,Kosovo,Stoke City,512,169,left,2015-08-11,18000000
+312017,Ramadan Sobhi,Attacking Midfield,1997-01-23,Egypt,,Stoke City,512,183,right,2016-07-25,7000000
+15760,Ibrahim Afellay,Attacking Midfield,1986-04-02,Netherlands,Morocco,Stoke City,512,181,right,2015-07-27,1500000
+34838,Stephen Ireland,Attacking Midfield,1986-08-22,Ireland,,Stoke City,512,173,right,2014-01-14,1000000
+134936,Jesé,Left Winger,1993-02-26,Spain,,Stoke City,512,178,right,2017-08-16,7500000
+338673,Thibaud Verlinden,Left Winger,1999-07-09,Belgium,France,Stoke City,512,174,right,2018-07-01,250000
+44675,Bojan Krkic,Second Striker,1990-08-28,Spain,Serbia,Stoke City,512,170,right,2014-07-22,1500000
+128897,Saido Berahino,Centre-Forward,1993-08-04,Burundi,England,Stoke City,512,180,right,2017-01-20,8000000
+45660,Eric-Maxim Choupo-Moting,Centre-Forward,1989-03-23,Cameroon,Germany,Stoke City,512,191,right,2017-08-07,8000000
+62049,Mame Diouf,Centre-Forward,1987-12-16,Senegal,,Stoke City,512,185,right,2014-07-01,7000000
+4072,Peter Crouch,Centre-Forward,1981-01-30,England,Ireland,Stoke City,512,201,right,2011-08-31,1000000
+286005,Julien Ngoy,Centre-Forward,1997-11-02,Belgium,DR Congo,Stoke City,512,185,right,,250000
+382554,Tyrese Campbell,Centre-Forward,1999-12-28,England,Jamaica,Stoke City,512,185,left,2018-07-01,0

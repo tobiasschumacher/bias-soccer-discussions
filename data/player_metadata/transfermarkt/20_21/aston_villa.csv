@@ -1,0 +1,54 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+111873,Emiliano Martínez,Goalkeeper,1992-09-02,Argentina,Spain,Aston Villa,405,195,right,2020-09-16,30000000
+46405,Lovre Kalinic,Goalkeeper,1990-04-03,Croatia,,Aston Villa,405,201,left,2019-01-01,2500000
+73517,Ørjan Nyland,Goalkeeper,1990-09-10,Norway,,Aston Villa,405,192,right,2018-08-07,1000000
+34130,Tom Heaton,Goalkeeper,1986-04-15,England,,Aston Villa,405,188,right,2019-08-01,1000000
+110867,Jed Steer,Goalkeeper,1992-09-23,England,Scotland,Aston Villa,405,183,left,2013-07-01,800000
+501156,Ákos Onódi,Goalkeeper,2001-09-02,Hungary,,Aston Villa,405,195,right,,150000
+555074,Oliwier Zych,Goalkeeper,2004-06-28,Poland,,Aston Villa,405,193,right,,0
+253677,Tyrone Mings,Centre-Back,1993-03-13,England,,Aston Villa,405,196,left,2019-07-08,30000000
+413403,Ezri Konsa,Centre-Back,1997-10-23,England,DR Congo,Aston Villa,405,183,right,2019-07-11,25000000
+233124,Kortney Hause,Centre-Back,1995-07-16,England,Bermuda,Aston Villa,405,191,left,2019-07-01,5000000
+193469,Björn Engels,Centre-Back,1994-09-15,Belgium,,Aston Villa,405,195,right,2019-07-16,3000000
+530223,Mungo Bridge,Centre-Back,2000-09-12,England,,Aston Villa,405,188,left,,150000
+503750,Dominic Revan,Centre-Back,2000-09-19,England,St. Kitts & Nevis,Aston Villa,405,180,right,,150000
+646710,Sil Swinkels,Centre-Back,2004-01-06,Netherlands,,Aston Villa,405,,,,150000
+250478,Matt Targett,Left-Back,1995-09-18,England,Scotland,Aston Villa,405,183,left,2019-07-01,17000000
+67416,Neil Taylor,Left-Back,1989-02-07,Wales,India,Aston Villa,405,176,left,2017-01-31,1500000
+670846,Ben Chrisene,Left-Back,2004-01-12,England,,Aston Villa,405,183,left,,150000
+425334,Matty Cash,Right-Back,1997-08-07,Poland,England,Aston Villa,405,185,right,2020-09-03,22000000
+354352,Frédéric Guilbert,Right-Back,1994-12-24,France,,Aston Villa,405,178,right,2019-01-31,6000000
+66333,Ahmed El Mohamady,Right-Back,1987-09-09,Egypt,,Aston Villa,405,182,right,2017-07-19,1500000
+626888,Kaine Kesler-Hayden,Right-Back,2002-10-23,England,,Aston Villa,405,175,right,2024-01-15,250000
+741700,Frankie Ealing,Right-Back,2004-07-14,England,,Aston Villa,405,,right,,0
+324882,Marvelous Nakamba,Defensive Midfield,1994-01-19,Zimbabwe,,Aston Villa,405,177,left,2019-08-01,7000000
+645686,Lamare Bogarde,Defensive Midfield,2004-01-05,Netherlands,Suriname,Aston Villa,405,185,right,2024-07-01,200000
+698097,Hayden Lindley,Defensive Midfield,2002-09-02,England,,Aston Villa,405,182,right,,150000
+814522,Taylor-Jay Hart,Defensive Midfield,2003-12-18,England,,Aston Villa,405,179,right,,0
+447661,Douglas Luiz,Central Midfield,1998-05-09,Brazil,,Aston Villa,405,177,right,2019-07-25,35000000
+193116,John McGinn,Central Midfield,1994-10-18,Scotland,,Aston Villa,405,178,left,2018-08-08,30000000
+131978,Ross Barkley,Central Midfield,1993-12-05,England,,Aston Villa,405,189,right,2024-07-01,20000000
+174094,Morgan Sanson,Central Midfield,1994-08-18,France,,Aston Villa,405,180,right,2021-01-26,16000000
+61653,Conor Hourihane,Central Midfield,1991-02-02,Ireland,,Aston Villa,405,181,left,2017-01-26,3500000
+44794,Henri Lansbury,Central Midfield,1990-10-12,England,,Aston Villa,405,183,right,2017-01-20,1000000
+659459,Carney Chukwuemeka,Central Midfield,2003-10-20,England,Nigeria,Aston Villa,405,188,right,2021-07-01,1000000
+486100,Jake Walker,Central Midfield,2000-11-03,England,,Aston Villa,405,179,right,,150000
+459322,Callum Rowe,Central Midfield,1999-09-02,England,,Aston Villa,405,180,left,,150000
+575210,Harrison Sohna,Central Midfield,2002-07-01,England,,Aston Villa,405,178,,,150000
+698637,Arjan Raikhy,Central Midfield,2002-10-20,England,India,Aston Villa,405,183,right,,150000
+654177,Mamadou Sylla,Central Midfield,2003-01-26,Spain,Senegal,Aston Villa,405,179,,,150000
+731738,Teddy Rowe,Central Midfield,2003-10-17,England,,Aston Villa,405,182,right,,150000
+503749,Jacob Ramsey,Left Midfield,2001-05-28,England,,Aston Villa,405,180,right,2020-07-01,5000000
+203460,Jack Grealish,Left Winger,1995-09-10,England,Ireland,Aston Villa,405,180,right,2013-07-01,65000000
+234189,Mahmoud Trezeguet,Left Winger,1994-10-01,Egypt,,Aston Villa,405,180,right,2019-07-24,10000000
+581670,Louie Barry,Left Winger,2003-06-21,England,Ireland,Aston Villa,405,174,right,,1000000
+665390,Jaden Philogene,Left Winger,2002-02-08,England,Dominica,Aston Villa,405,181,right,2024-07-19,500000
+131996,Bertrand Traoré,Right Winger,1995-09-06,Burkina Faso,,Aston Villa,405,181,left,2020-09-19,20000000
+183720,Anwar El Ghazi,Right Winger,1995-05-03,Netherlands,Morocco,Aston Villa,405,189,right,2019-07-01,13000000
+176591,Jota Peleteiro,Right Winger,1991-06-16,Spain,,Aston Villa,405,178,left,2019-07-01,1800000
+324358,Ollie Watkins,Centre-Forward,1995-12-30,England,,Aston Villa,405,180,right,2020-09-09,32000000
+381362,Wesley Moraes,Centre-Forward,1996-11-24,Brazil,,Aston Villa,405,191,right,2019-07-01,13000000
+182201,Ally Samatta,Centre-Forward,1992-12-23,Tanzania,,Aston Villa,405,183,right,2020-01-20,4200000
+412660,Keinan Davis,Centre-Forward,1998-02-13,England,,Aston Villa,405,189,left,2017-07-01,3000000
+654173,Brad Young,Centre-Forward,2003-01-06,England,,Aston Villa,405,185,,,150000
+530222,Michael Tait,Centre-Forward,2001-01-29,England,,Aston Villa,405,177,right,,0

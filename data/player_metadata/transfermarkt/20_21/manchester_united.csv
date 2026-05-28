@@ -1,0 +1,40 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+258919,Dean Henderson,Goalkeeper,1997-03-12,England,,Manchester United,985,188,right,2020-08-01,22000000
+59377,David de Gea,Goalkeeper,1990-11-07,Spain,,Manchester United,985,192,right,2011-07-01,18000000
+30690,Sergio Romero,Goalkeeper,1987-02-22,Argentina,Italy,Manchester United,985,192,right,2015-07-27,1000000
+192611,Joel Pereira,Goalkeeper,1996-06-28,Portugal,Switzerland,Manchester United,985,189,right,2017-07-01,300000
+495033,Nathan Bishop,Goalkeeper,1999-10-15,England,,Manchester United,985,185,right,,300000
+13460,Lee Grant,Goalkeeper,1983-01-27,England,,Manchester United,985,193,right,2018-07-03,250000
+177907,Harry Maguire,Centre-Back,1993-03-05,England,,Manchester United,985,194,right,2019-08-05,45000000
+184573,Victor Lindelöf,Centre-Back,1994-07-17,Sweden,,Manchester United,985,187,right,2017-07-01,24000000
+286384,Eric Bailly,Centre-Back,1994-04-12,Cote d'Ivoire,,Manchester United,985,187,right,2016-07-01,15000000
+117996,Phil Jones,Centre-Back,1992-02-21,England,,Manchester United,985,185,right,2011-07-01,5000000
+548470,Teden Mengi,Centre-Back,2002-04-30,England,Angola,Manchester United,985,186,right,2020-07-01,1500000
+640245,Will Fish,Centre-Back,2003-02-17,England,,Manchester United,985,185,right,,500000
+183288,Luke Shaw,Left-Back,1995-07-12,England,,Manchester United,985,178,left,2014-07-01,35000000
+255755,Alex Telles,Left-Back,1992-12-15,Brazil,Italy,Manchester United,985,181,left,2020-10-05,20000000
+507700,Brandon Williams,Left-Back,2000-09-03,England,,Manchester United,985,180,right,2019-07-01,10000000
+477758,Aaron Wan-Bissaka,Right-Back,1997-11-26,England,DR Congo,Manchester United,985,183,right,2019-07-01,40000000
+357147,Diogo Dalot,Right-Back,1999-03-18,Portugal,,Manchester United,985,183,right,2018-07-01,10000000
+342046,Axel Tuanzebe,Right-Back,1997-11-14,DR Congo,England,Manchester United,985,185,right,2017-01-01,8000000
+315131,Timothy Fosu-Mensah,Right-Back,1998-01-02,Netherlands,Ghana,Manchester United,985,185,right,2016-01-01,4000000
+74683,Nemanja Matic,Defensive Midfield,1988-08-01,Serbia,Slovakia,Manchester United,985,194,left,2017-07-31,8000000
+122153,Paul Pogba,Central Midfield,1993-03-15,France,Guinea,Manchester United,985,191,both,2016-08-09,60000000
+315969,Scott McTominay,Central Midfield,1996-12-08,Scotland,England,Manchester United,985,191,right,2017-07-01,35000000
+288255,Donny van de Beek,Central Midfield,1997-04-18,Netherlands,,Manchester United,985,184,right,2020-09-02,30000000
+191614,Fred,Central Midfield,1993-03-05,Brazil,,Manchester United,985,169,both,2018-07-01,22000000
+433991,Ethan Galbraith,Central Midfield,2001-05-11,Northern Ireland,,Manchester United,985,175,right,,900000
+240306,Bruno Fernandes,Attacking Midfield,1994-09-08,Portugal,,Manchester United,985,179,right,2020-01-29,90000000
+141660,Jesse Lingard,Attacking Midfield,1992-12-15,England,,Manchester United,985,174,right,2014-07-01,22000000
+44068,Juan Mata,Attacking Midfield,1988-04-28,Spain,,Manchester United,985,170,left,2014-01-24,4000000
+607224,Hannibal,Attacking Midfield,2003-01-21,Tunisia,France,Manchester United,985,183,right,2022-07-01,3000000
+258923,Marcus Rashford,Left Winger,1997-10-31,England,St. Kitts & Nevis,Manchester United,985,185,right,2016-01-01,85000000
+640026,Shola Shoretire,Left Winger,2004-02-02,England,Nigeria,Manchester United,985,171,both,,3000000
+532826,Mason Greenwood,Right Winger,2001-10-01,England,,Manchester United,985,181,both,2019-07-01,50000000
+536835,Amad Diallo,Right Winger,2002-07-11,Cote d'Ivoire,Italy,Manchester United,985,173,left,2021-01-02,18000000
+319301,Daniel James,Right Winger,1997-11-10,Wales,England,Manchester United,985,171,right,2019-07-01,18000000
+676318,Facundo Pellistri,Right Winger,2001-12-20,Uruguay,Spain,Manchester United,985,175,right,2020-10-05,6000000
+583189,Anthony Elanga,Right Winger,2002-04-27,Sweden,Cameroon,Manchester United,985,178,right,2022-01-01,800000
+182877,Anthony Martial,Centre-Forward,1995-12-05,France,Guadeloupe,Manchester United,985,181,right,2015-09-01,45000000
+48280,Edinson Cavani,Centre-Forward,1987-02-14,Uruguay,Italy,Manchester United,985,184,right,2020-10-05,6000000
+62121,Odion Ighalo,Centre-Forward,1989-06-16,Nigeria,Italy,Manchester United,985,181,right,2020-01-31,3500000

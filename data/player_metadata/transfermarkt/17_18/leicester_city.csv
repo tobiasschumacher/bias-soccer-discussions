@@ -1,0 +1,35 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+16911,Kasper Schmeichel,Goalkeeper,1986-11-05,Denmark,,Leicester City,1003,189,right,2011-07-01,10000000
+2857,Eldin Jakupović,Goalkeeper,1984-10-02,Switzerland,Bosnia-Herzegovina,Leicester City,1003,191,right,2017-07-19,1000000
+67283,Ben Hamer,Goalkeeper,1987-11-20,England,,Leicester City,1003,193,right,2014-07-01,500000
+177907,Harry Maguire,Centre-Back,1993-03-05,England,,Leicester City,1003,194,right,2017-07-01,25000000
+59032,Aleksandar Dragovic,Centre-Back,1991-03-06,Austria,Serbia,Leicester City,1003,186,right,2017-08-31,10000000
+214056,Daniel Amartey,Centre-Back,1994-12-21,Ghana,,Leicester City,1003,186,right,2016-01-22,5000000
+10003,Wes Morgan,Centre-Back,1984-01-21,Jamaica,England,Leicester City,1003,185,right,2012-01-30,3000000
+2998,Robert Huth,Centre-Back,1984-08-18,Germany,,Leicester City,1003,191,right,2015-07-01,2500000
+50477,Yohan Benalouane,Centre-Back,1987-03-28,Tunisia,France,Leicester City,1003,185,right,2015-08-03,1000000
+395797,Sam Hughes,Centre-Back,1997-04-15,England,,Leicester City,1003,,right,2017-07-01,0
+425026,Josh Knight,Centre-Back,1997-09-07,England,,Leicester City,1003,192,right,,0
+316125,Ben Chilwell,Left-Back,1996-12-21,England,New Zealand,Leicester City,1003,180,left,2015-07-01,8000000
+6636,Christian Fuchs,Left-Back,1986-04-07,Austria,,Leicester City,1003,187,left,2015-07-01,5000000
+37442,Danny Simpson,Right-Back,1987-01-04,England,Jamaica,Leicester City,1003,176,right,2014-08-30,5000000
+274839,Wilfred Ndidi,Defensive Midfield,1996-12-16,Nigeria,England,Leicester City,1003,183,right,2017-01-03,25000000
+65467,Vicente Iborra,Defensive Midfield,1988-01-16,Spain,,Leicester City,1003,190,right,2017-07-06,10000000
+111051,Nampalys Mendy,Defensive Midfield,1992-06-23,Senegal,France,Leicester City,1003,168,right,2016-07-03,5000000
+341501,Hamza Choudhury,Defensive Midfield,1997-10-01,Bangladesh,England,Leicester City,1003,178,right,2018-01-01,1000000
+56810,Adrien Silva,Central Midfield,1989-03-15,Portugal,France,Leicester City,1003,175,right,2017-08-31,20000000
+56872,Andy King,Central Midfield,1988-10-29,Wales,England,Leicester City,1003,184,right,2007-07-01,3000000
+73522,Matty James,Central Midfield,1991-07-22,England,,Leicester City,1003,181,right,2012-07-01,1500000
+61560,Marc Albrighton,Right Midfield,1989-11-18,England,,Leicester City,1003,175,right,2014-07-01,10000000
+298240,George Thomas,Attacking Midfield,1997-03-24,Wales,England,Leicester City,1003,173,right,2017-08-08,500000
+314284,Layton Ndukwu,Attacking Midfield,1998-09-07,England,Nigeria,Leicester City,1003,177,left,,0
+292417,Demarai Gray,Left Winger,1996-06-28,Jamaica,England,Leicester City,1003,183,right,2016-01-04,20000000
+168337,Ahmed Musa,Left Winger,1992-10-14,Nigeria,,Leicester City,1003,171,right,2016-07-08,15000000
+398065,Harvey Barnes,Left Winger,1997-12-09,England,Scotland,Leicester City,1003,182,right,2018-07-01,250000
+171424,Riyad Mahrez,Right Winger,1991-02-21,Algeria,France,Leicester City,1003,179,left,2014-01-11,50000000
+364861,Fousseni Diabaté,Right Winger,1995-10-18,Mali,France,Leicester City,1003,178,left,2018-01-13,3000000
+197838,Jamie Vardy,Centre-Forward,1987-01-11,England,,Leicester City,1003,179,right,2012-07-01,20000000
+174915,Islam Slimani,Centre-Forward,1988-06-18,Algeria,,Leicester City,1003,188,right,2016-08-31,18000000
+295330,Kelechi Iheanacho,Centre-Forward,1996-10-03,Nigeria,,Leicester City,1003,185,left,2017-08-03,15000000
+79642,Shinji Okazaki,Centre-Forward,1986-04-16,Japan,,Leicester City,1003,175,right,2015-07-01,6000000
+54890,Leonardo Ulloa,Centre-Forward,1986-07-26,Argentina,Spain,Leicester City,1003,188,right,2014-07-22,5000000

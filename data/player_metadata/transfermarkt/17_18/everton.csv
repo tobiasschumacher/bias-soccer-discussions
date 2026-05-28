@@ -1,0 +1,49 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+130164,Jordan Pickford,Goalkeeper,1994-03-07,England,,Everton,29,185,left,2017-07-01,30000000
+101118,Joel Robles,Goalkeeper,1990-06-17,Spain,,Everton,29,194,right,2013-07-09,3500000
+4311,Maarten Stekelenburg,Goalkeeper,1982-09-22,Netherlands,,Everton,29,197,right,2016-07-01,1000000
+318547,Mateusz Hewelt,Goalkeeper,1996-09-23,Poland,Ireland,Everton,29,191,right,2016-07-01,0
+118534,Michael Keane,Centre-Back,1993-01-11,England,Ireland,Everton,29,188,right,2017-07-03,20000000
+90681,Eliaquim Mangala,Centre-Back,1991-02-13,France,Belgium,Everton,29,187,left,2018-01-31,15000000
+11111,Ramiro Funes Mori,Centre-Back,1991-03-05,Argentina,United States,Everton,29,187,left,2015-09-01,10000000
+348623,Mason Holgate,Centre-Back,1996-10-22,Jamaica,England,Everton,29,187,right,2015-08-13,7000000
+67355,Ashley Williams,Centre-Back,1984-08-23,Wales,England,Everton,29,183,right,2016-08-10,5000000
+208244,Brendan Galloway,Centre-Back,1996-03-17,Zimbabwe,England,Everton,29,186,left,2014-08-02,3000000
+91251,Cuco Martina,Centre-Back,1989-09-25,Curacao,Netherlands,Everton,29,185,right,2017-07-17,2500000
+13520,Phil Jagielka,Centre-Back,1982-08-17,England,Poland,Everton,29,180,right,2007-07-04,1500000
+156934,Tyias Browning,Centre-Back,1994-05-27,China,England,Everton,29,188,right,2014-07-01,1000000
+220755,Matthew Pennington,Centre-Back,1994-10-06,England,,Everton,29,185,right,2016-01-01,500000
+399373,Morgan Feeney,Centre-Back,1999-02-08,England,,Everton,29,190,right,,0
+504508,Michael Collins,Centre-Back,2000-09-22,England,Ireland,Everton,29,,,,0
+13507,Leighton Baines,Left-Back,1984-12-11,England,,Everton,29,170,left,2007-08-07,8000000
+110860,Luke Garbutt,Left-Back,1993-05-21,England,,Everton,29,180,left,2011-07-01,1000000
+68390,Séamus Coleman,Right-Back,1988-10-11,Ireland,,Everton,29,177,right,2009-01-01,12000000
+258883,Jonjoe Kenny,Right-Back,1997-03-15,England,Ireland,Everton,29,176,right,2017-07-01,5000000
+56818,Morgan Schneiderlin,Defensive Midfield,1989-11-08,France,,Everton,29,186,right,2017-01-12,20000000
+93905,Muhamed Besic,Defensive Midfield,1992-09-10,Bosnia-Herzegovina,Germany,Everton,29,180,right,2014-07-28,5000000
+399369,Beni Baningime,Defensive Midfield,1998-09-09,DR Congo,England,Everton,29,178,right,2018-01-01,3000000
+3291,Gareth Barry,Defensive Midfield,1981-02-23,England,,Everton,29,184,left,2014-07-08,1000000
+465950,Alex Denny,Defensive Midfield,2000-04-12,England,,Everton,29,186,,,0
+126665,Idrissa Gueye,Central Midfield,1989-09-26,Senegal,,Everton,29,174,right,2022-09-01,20000000
+182932,Davy Klaassen,Central Midfield,1993-02-21,Netherlands,,Everton,29,179,right,2017-07-01,15000000
+314210,Tom Davies,Central Midfield,1998-06-30,England,,Everton,29,180,right,2017-01-01,15000000
+45333,James McCarthy,Central Midfield,1990-11-12,Ireland,Scotland,Everton,29,180,right,2013-09-02,8000000
+264191,Harry Charsley,Central Midfield,1996-11-01,Ireland,England,Everton,29,178,right,,250000
+503731,Stephen Duke-McKenna,Right Midfield,2000-08-17,Guyana,England,Everton,29,170,right,,0
+90466,Gylfi Sigurdsson,Attacking Midfield,1989-09-08,Iceland,,Everton,29,186,right,2017-08-16,30000000
+293200,Nikola Vlašić,Attacking Midfield,1997-10-04,Croatia,,Everton,29,179,right,2017-08-31,8000000
+75471,Yannick Bolasie,Left Winger,1989-05-24,DR Congo,England,Everton,29,185,right,2016-08-15,18000000
+344009,Nathan Broadhead,Left Winger,1998-04-05,Wales,,Everton,29,178,right,,0
+503733,Anthony Gordon,Left Winger,2001-02-24,England,,Everton,29,183,right,2020-01-01,0
+33713,Theo Walcott,Right Winger,1989-03-16,England,,Everton,29,175,both,2018-01-17,20000000
+33639,Kevin Mirallas,Right Winger,1987-10-05,Belgium,Spain,Everton,29,182,right,2012-08-19,7000000
+14221,Aaron Lennon,Right Winger,1987-04-16,England,Ireland,Everton,29,165,right,2015-09-01,5000000
+406040,Ademola Lookman,Second Striker,1997-10-20,Nigeria,England,Everton,29,174,right,2017-01-05,12000000
+184381,Shani Tarashaj,Second Striker,1995-02-07,Switzerland,Kosovo,Everton,29,176,right,2016-01-07,2000000
+45671,Cenk Tosun,Centre-Forward,1991-06-07,Türkiye,Germany,Everton,29,183,right,2018-01-05,23000000
+306024,Dominic Calvert-Lewin,Centre-Forward,1997-03-16,England,,Everton,29,189,right,2016-08-31,15000000
+199369,Sandro Ramírez,Centre-Forward,1995-07-09,Spain,,Everton,29,174,right,2017-07-03,10000000
+3332,Wayne Rooney,Centre-Forward,1985-10-24,England,,Everton,29,176,right,2017-07-09,10000000
+209781,Oumar Niasse,Centre-Forward,1990-04-18,Senegal,,Everton,29,182,right,2016-02-01,8000000
+351597,Shayne Lavery,Centre-Forward,1998-12-08,Northern Ireland,,Everton,29,180,right,,0
+388160,Fraser Hornby,Centre-Forward,1999-09-13,Scotland,England,Everton,29,195,right,,0

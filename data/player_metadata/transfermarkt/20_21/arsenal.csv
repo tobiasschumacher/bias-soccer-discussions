@@ -1,0 +1,43 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+111873,Emiliano Martínez,Goalkeeper,1992-09-02,Argentina,Spain,Arsenal,11,195,right,2012-07-01,30000000
+72476,Bernd Leno,Goalkeeper,1992-03-04,Germany,,Arsenal,11,190,right,2018-07-01,22000000
+128969,Mathew Ryan,Goalkeeper,1992-04-08,Australia,Scotland,Arsenal,11,184,right,2021-01-22,6000000
+205657,Rúnar Alex Rúnarsson,Goalkeeper,1995-02-18,Iceland,,Arsenal,11,186,right,2020-09-21,1500000
+493513,Karl Hein,Goalkeeper,2002-04-13,Estonia,,Arsenal,11,193,right,2022-07-01,450000
+220491,Matt Macey,Goalkeeper,1994-09-09,England,,Arsenal,11,201,right,2015-07-01,300000
+205757,Dejan Iliev,Goalkeeper,1995-02-25,North Macedonia,England,Arsenal,11,195,right,2018-07-01,300000
+503765,James Hillson,Goalkeeper,2001-01-14,England,,Arsenal,11,184,left,,0
+503769,Arthur Okonkwo,Goalkeeper,2001-09-09,England,Nigeria,Arsenal,11,198,right,2021-07-01,0
+435338,Gabriel Magalhães,Centre-Back,1997-12-19,Brazil,,Arsenal,11,190,left,2020-09-01,25000000
+495666,William Saliba,Centre-Back,2001-03-24,France,Cameroon,Arsenal,11,192,right,2019-07-25,18000000
+253341,Rob Holding,Centre-Back,1995-09-20,England,,Arsenal,11,189,right,2016-07-22,18000000
+215118,Calum Chambers,Centre-Back,1995-01-20,England,,Arsenal,11,182,right,2014-07-28,12000000
+210178,Pablo Marí,Centre-Back,1993-08-31,Spain,,Arsenal,11,193,left,2020-07-01,7000000
+94005,Sead Kolasinac,Centre-Back,1993-06-20,Bosnia-Herzegovina,Germany,Arsenal,11,183,left,2017-07-01,6500000
+46741,David Luiz,Centre-Back,1987-04-22,Brazil,Portugal,Arsenal,11,189,right,2019-08-09,4000000
+88590,Shkodran Mustafi,Centre-Back,1992-04-17,Germany,Albania,Arsenal,11,184,right,2016-08-30,2500000
+300716,Kieran Tierney,Left-Back,1997-06-05,Scotland,Isle of Man,Arsenal,11,180,left,2019-08-08,32000000
+586736,Joel López,Left-Back,2002-03-31,Spain,,Arsenal,11,180,left,,0
+191217,Héctor Bellerín,Right-Back,1995-03-19,Spain,,Arsenal,11,178,right,2014-07-01,25000000
+285845,Ainsley Maitland-Niles,Right-Back,1997-08-29,England,Jamaica,Arsenal,11,180,right,2017-07-01,16000000
+112988,Cédric Soares,Right-Back,1991-08-31,Portugal,Germany,Arsenal,11,171,right,2020-07-01,6000000
+230784,Thomas Partey,Defensive Midfield,1993-06-13,Ghana,,Arsenal,11,185,right,2020-10-05,40000000
+111455,Granit Xhaka,Defensive Midfield,1992-09-27,Switzerland,,Arsenal,11,186,left,2016-07-01,22000000
+160438,Mohamed Elneny,Defensive Midfield,1992-07-11,Egypt,,Arsenal,11,179,right,2016-01-14,10000000
+319745,Dani Ceballos,Central Midfield,1996-08-07,Spain,,Arsenal,11,179,right,2019-07-25,27000000
+340329,Joe Willock,Central Midfield,1999-08-20,England,Montserrat,Arsenal,11,186,right,2019-07-01,16000000
+547533,Miguel Azeez,Central Midfield,2002-09-20,England,Nigeria,Arsenal,11,180,right,,500000
+470597,Ben Cottrell,Central Midfield,2001-10-31,England,,Arsenal,11,171,left,,200000
+506965,James Olayinka,Central Midfield,2000-10-05,England,Nigeria,Arsenal,11,175,right,,0
+316264,Martin Ødegaard,Attacking Midfield,1998-12-17,Norway,,Arsenal,11,178,left,2021-08-20,40000000
+392765,Emile Smith Rowe,Attacking Midfield,2000-07-28,England,,Arsenal,11,182,right,2020-08-01,18000000
+655488,Gabriel Martinelli,Left Winger,2001-06-18,Brazil,Italy,Arsenal,11,178,right,2019-07-02,22000000
+52769,Willian,Left Winger,1988-08-09,Brazil,,Arsenal,11,175,right,2020-08-14,9000000
+433177,Bukayo Saka,Right Winger,2001-09-05,England,Nigeria,Arsenal,11,178,left,2019-07-01,65000000
+343052,Nicolas Pépé,Right Winger,1995-05-29,Cote d'Ivoire,France,Arsenal,11,183,left,2019-08-01,35000000
+340325,Reiss Nelson,Right Winger,1999-12-10,England,Jamaica,Arsenal,11,175,right,2019-07-01,9000000
+93720,Alexandre Lacazette,Centre-Forward,1991-05-28,France,Guadeloupe,Arsenal,11,175,right,2017-07-05,28000000
+58864,Pierre-Emerick Aubameyang,Centre-Forward,1989-06-18,Gabon,France,Arsenal,11,187,right,2018-01-31,25000000
+340324,Eddie Nketiah,Centre-Forward,1999-05-30,England,Ghana,Arsenal,11,175,right,2019-01-01,16000000
+503770,Folarin Balogun,Centre-Forward,2001-07-03,United States,England,Arsenal,11,178,right,2022-07-01,4000000
+503768,Tyreece John-Jules,Centre-Forward,2001-02-14,England,Dominica,Arsenal,11,183,right,,0

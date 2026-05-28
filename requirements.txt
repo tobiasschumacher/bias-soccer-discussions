@@ -1,0 +1,35 @@
+# Requires Python 3.10
+
+# General Data Science
+numpy
+pandas
+scipy
+
+# Web scraping
+praw
+google-api-python-client
+selenium
+snscrape
+
+# NLP
+spacy
+nltk
+en-core-web-sm
+rapidfuzz
+vaderSentiment
+
+# Regression analysis
+scikit-learn
+statsmodels
+stargazer
+
+# Plotting
+matplotlib
+seaborn
+
+# Misc
+unidecode
+tqdm
+ipython
+PyYAML
+requests

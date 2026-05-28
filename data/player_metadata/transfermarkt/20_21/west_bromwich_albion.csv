@@ -1,0 +1,44 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+110864,Sam Johnstone,Goalkeeper,1993-03-25,England,,West Bromwich Albion,984,193,right,2018-07-03,8000000
+61814,David Button,Goalkeeper,1989-02-27,England,,West Bromwich Albion,984,191,right,2020-09-05,1000000
+130768,Jonathan Bond,Goalkeeper,1993-05-19,England,Wales,West Bromwich Albion,984,193,right,2018-07-16,250000
+245625,Alex Palmer,Goalkeeper,1996-08-10,England,,West Bromwich Albion,984,191,right,2017-07-01,250000
+14044,Andy Lonergan,Goalkeeper,1983-10-19,England,,West Bromwich Albion,984,193,left,2021-01-09,250000
+251912,Semi Ajayi,Centre-Back,1993-11-09,Nigeria,England,West Bromwich Albion,984,193,right,2019-07-20,6000000
+111524,Ahmed Hegazy,Centre-Back,1991-01-25,Egypt,,West Bromwich Albion,984,193,right,2018-01-01,4000000
+401320,Dara O'Shea,Centre-Back,1999-03-04,Ireland,,West Bromwich Albion,984,189,right,2019-07-01,3000000
+67421,Kyle Bartley,Centre-Back,1991-05-22,England,Jamaica,West Bromwich Albion,984,194,right,2018-07-16,2500000
+364827,Cédric Kipré,Centre-Back,1996-12-09,Cote d'Ivoire,France,West Bromwich Albion,984,193,right,2020-09-04,1000000
+671074,Caleb Taylor,Centre-Back,2003-01-14,England,,West Bromwich Albion,984,188,right,2022-07-01,0
+44792,Kieran Gibbs,Left-Back,1989-09-26,England,,West Bromwich Albion,984,181,left,2017-08-30,2500000
+146509,Conor Townsend,Left-Back,1993-03-04,England,,West Bromwich Albion,984,183,left,2018-07-28,2000000
+504543,George Harmon,Left-Back,2000-12-08,England,,West Bromwich Albion,984,163,left,,0
+285845,Ainsley Maitland-Niles,Right-Back,1997-08-29,England,Jamaica,West Bromwich Albion,984,180,right,2021-02-01,16000000
+351755,Darnell Furlong,Right-Back,1995-10-31,England,Montserrat,West Bromwich Albion,984,183,right,2019-07-23,5000000
+36827,Branislav Ivanovic,Right-Back,1984-02-22,Serbia,,West Bromwich Albion,984,185,right,2020-09-15,500000
+38094,Lee Peltier,Right-Back,1986-12-11,England,Antigua and Barbuda,West Bromwich Albion,984,178,right,2020-01-31,400000
+137616,Okay Yokuşlu,Defensive Midfield,1994-03-09,Türkiye,,West Bromwich Albion,984,191,right,2022-07-18,7500000
+261988,Filip Krovinovic,Defensive Midfield,1995-08-29,Croatia,,West Bromwich Albion,984,175,right,2020-09-29,3000000
+61832,Jake Livermore,Defensive Midfield,1989-11-14,England,,West Bromwich Albion,984,180,right,2017-01-20,2500000
+387331,Sam Field,Defensive Midfield,1998-05-08,England,,West Bromwich Albion,984,191,left,2016-07-01,1000000
+488362,Conor Gallagher,Central Midfield,2000-02-06,England,Ireland,West Bromwich Albion,984,182,right,2020-09-17,15000000
+456877,Rekeem Harper,Central Midfield,2000-03-08,England,Jamaica,West Bromwich Albion,984,183,right,2018-07-01,2500000
+113036,Romaine Sawyers,Central Midfield,1991-11-02,St. Kitts & Nevis,England,West Bromwich Albion,984,185,right,2019-07-27,2000000
+546944,Taylor Gardner-Hickman,Central Midfield,2001-12-30,England,Ireland,West Bromwich Albion,984,188,right,2021-07-01,0
+614826,Toby King,Central Midfield,2002-01-04,England,,West Bromwich Albion,984,179,right,,0
+696589,Tim Iroegbunam,Central Midfield,2003-06-30,England,Nigeria,West Bromwich Albion,984,183,right,,0
+225984,Matheus Pereira,Attacking Midfield,1996-05-05,Brazil,Portugal,West Bromwich Albion,984,175,left,2020-08-17,15000000
+612748,Rico Richards,Attacking Midfield,2003-09-27,England,,West Bromwich Albion,984,182,left,,0
+37920,Kamil Grosicki,Left Winger,1988-06-08,Poland,,West Bromwich Albion,984,180,right,2020-01-31,1000000
+314366,Kyle Edwards,Left Winger,1998-02-17,England,,West Bromwich Albion,984,178,right,2017-07-01,1000000
+342048,Grady Diangana,Right Winger,1998-04-19,DR Congo,England,West Bromwich Albion,984,180,left,2020-09-04,10000000
+77274,Matt Phillips,Right Winger,1991-03-13,Scotland,England,West Bromwich Albion,984,183,right,2016-07-06,4000000
+22614,Robert Snodgrass,Right Winger,1987-09-07,Scotland,,West Bromwich Albion,984,182,left,2021-01-08,1500000
+314183,Karlan Grant,Centre-Forward,1997-09-18,England,Scotland,West Bromwich Albion,984,183,right,2020-10-15,8000000
+183299,Callum Robinson,Centre-Forward,1995-02-02,Ireland,England,West Bromwich Albion,984,178,right,2020-09-09,6000000
+271966,Mbaye Diagne,Centre-Forward,1991-10-28,Senegal,,West Bromwich Albion,984,191,right,2021-01-29,3000000
+135213,Kenneth Zohore,Centre-Forward,1994-01-31,Denmark,Cote d'Ivoire,West Bromwich Albion,984,189,left,2019-07-19,2000000
+129627,Charlie Austin,Centre-Forward,1989-07-05,England,,West Bromwich Albion,984,188,right,2019-08-08,2000000
+65976,Hal Robson-Kanu,Centre-Forward,1989-05-21,Wales,England,West Bromwich Albion,984,183,left,2016-08-31,1500000
+406636,Jamie Soule,Centre-Forward,2000-11-26,England,,West Bromwich Albion,984,183,right,,0
+592988,Cheikh Diaby,Centre-Forward,2000-03-07,France,Senegal,West Bromwich Albion,984,,right,,0

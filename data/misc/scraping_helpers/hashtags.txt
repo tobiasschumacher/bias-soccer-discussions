@@ -1,0 +1,177 @@
+Arsenal,AFC,Arsenal
+Aston Villa,AVFC,AstonVilla
+Bournemouth,AFCB,BournemouthAFC 
+Bournemouth,AFCB,Bournemouth
+Brighton & Hove Albion,BHAFC,Brighton
+Brighton and Hove Albion,BHAFC,Brighton
+Burnley,Clarets,Burnely
+Cardiff City,CCFC,CardiffCity
+Chelsea,CFC,Chelsea
+Crystal Palace,CPFC,CrystalPalace
+Everton,EFC,Everton
+Fulham,FFC,Fulham
+Huddersfield,HTAFC,Huddersfield
+Huddersfield Town,HTAFC,Huddersfield
+Leicester City,LCFC,LeicesterCity
+Liverpool,LFC,Liverpool,
+Leeds United,LUFC,LeedsUnited
+Manchester City,MCFC,ManchesterCity
+Manchester United,MUFC,ManchesterUnited
+Newcastle United,NUFC,NewcastleUnited
+Norwich,NWFC,Norwich
+Sheffield United, SHUFC, SheffieldUnited
+Southampton,SaintsFC,Southamption
+Stoke City,SCFC,StokeCity
+Swansea City,Swans,SwanseaCity
+Tottenham Hotspur,THFC,Tottenham
+Watford,WatfordFC,Watford
+West Bromwich Albion,WBA,WestBromwich
+West Ham United,WHUFC,WestHam
+Wolverhampton Wanderers,WolvesFC,WolverhamptonWanderers
+Hull City,HCFC,HullCity
+Sheffield Wednesday,SWCF,SheffieldWednesday
+Coventry City, CoventryFC, CoventryCity
+Rochdale, ROC, Rochdale
+Wigan Athletic,WAFC, WiganAthletic
+Yeovil Town,YTFC, YeovilTown
+Reading, RFC, ReadingFC
+Peterborough United,PUFC,PeterboroughUnited
+Notts County,Notts,Notts
+MK Dons,Mkdons,Mkdons
+Millwall,Millwall,Millwall
+Middlesbrough,Boro,Middlesbrough
+Nottingham Forest,NFFC,NottinghamForest
+Preston North End,PNEFC,PrestonNorthEnd
+Newport County,NCAFC,NewportCounty
+Derby County,DCFC,DerbyCounty
+Fleetwood Town,FTFC,FleetwoodTown
+Sunderland,SAFC,Sunderland
+Ipswich Town,ITFC,IpswichTown
+Bristol City,BristolCityWFC,BristolCity
+Burtion Albion, BAFC, BurtionAlbion
+Birmingham City,BCFC,BirminghamCity
+Bolton Wanderers,BWFC,BoltonWanderers
+Bradford City,BCAFC,BradfordCity
+Brentford,BrenfordFC,Brentford
+QPR,QPRFC,QPR
+Exeter City,ECFC,ExeterCity
+Doncaster Rovers,DRFC,DoncasterRovers
+Blackburn Rovers,RoversFC,Rovers
+Mansfield Town,MTFC,MansfieldTown
+Stevenage,StevenageFC,Stevenage
+Luton Town,LTFC,LutonTown
+Barnsley,BarnsleyFC,Barnsley
+Wycombe Wanderers,ChariBoys,WycombeWanderers
+Preston North End,PNEFC,PrestonNorthEnd
+Carlisle United,CUFC,CarlisleUnited
+Shrewsbury Town,Salop,ShrewsburyTown
+Wimbledon,AFCW,Wimbledon
+AFC Fylde,AFCFylde,Fylde
+Oxford City,OCFC,Oxford
+Maidstone United,MaidstoneUnitedFC,MaidstoneUnited
+Port Vale,PVFC,PortVale
+Swindon Town,STFC,SwindonTown
+Plymouth Argyle,PAFC,Plymouth Argyle
+Gillingham,GillsFC,Gillingham
+Forest Green Rovers,FGRFC,ForestGreenRovers
+Exeter City,ECFC,ExeterCity
+Hereford,COYWS,Hereford
+Woking,WokingFC,Woking
+Peterborough United,PUFC,PeterboroughUnited
+Cambridge United,CamUTD,CambridgeUnited
+Leatherhead,LeatherheadFC,Leatherhead
+Scunthorpe United,SUFC,Scunthorpe United
+AFC Wimbledon,AFCW,Wimbledon
+Morecambe,UTS,Morecambe
+Charlton Athletic,CAFC,CharltonAthletic
+Guiseley,GAFC,Guiseley
+Gateshead,GatesheadFC,Gateshead
+Crewe Alexandra,CreweAlex,CreweAlexandra
+Boreham Wood,BorehamWoodFC,BorehamWood
+Slough Town,SloughTownFC,SloughTown
+Bristol Rovers,BristolRovers,BristolRovers
+Hyde United,HydeUnited,HydeUnited  
+Shaw Lane,ShawLaneFC,ShawLane
+Grimsby Town,GTFC,GrimsbyTown
+Leyton Orient,LOFC,LeytonOrient
+Kidderminster Harriers,Harriers,Harriers
+Nantwich Town,Nantwich,Nantwich 
+Southend United,SouthendUnitedFC,SouthendUnited
+Barnet,BarnetFC,Barnet
+Tranmere Rovers,TRFC,TranmereRovers
+Portsmouth,Portsmouth,Portsmouth
+Ebbsfleet United,EUFC,EbbsfleetUnited
+Lincoln City,IPSLIN,LincolnCity
+Chelmsford City,ChelmsfordCity,ChelmsfordCity
+Crawley Town,CrawleyTownFC,CrawleyTownFC
+Gainsborough Trinity,GainsTrinityFC,GainsTrinityFC
+Slough Town,SloughTownFC,SloughTown
+Aldershot Town,TheShots,AldershotTown
+Rotherham United,RUFC,RotherhamUnited
+Cheltenham Town,CTFC,CheltenhamTown
+Northampton Town,NTFC,NorthamptonTown
+Hartlepool United,HUFC,HartlepoolUnited
+Oldham Athletic,OAFC,OldhamAthletic
+Bromley,BromleyFC,Bromley
+Chesterfield,ChesterfieldFC,Chesterfield
+Macclesfield Town,MacclesfieldFC,Macclesfield
+Blackpool,BlackpoolFC,Blackpool
+AFC Telford United,TelfordUTD,TelfordUnited
+Colchester United,COLU,ColchesterUnited
+Walsall,WalsallFC,Walsall
+Dartford,DartfordFC,Dartford
+Bury,BuryFC,Bury
+Billericay Town,BTFC,BillericayTown
+Heybridge Swifts,HeybridgeSwiftsFC,HeybridgeSwifts
+Sutton United, SuttonUnitedFC,SuttonUnited
+Truro City,TCFC,TruroCity
+Maidenhead United,MaidenheadUnitedFC,MaidenheadUnited
+Solihull Moors,SolihullMoorsFC,SolihullMoors
+Accrington Stanley,ASFC,AccringtonStanley
+Chorley,ChorleyFC,Chorley
+Oxford United,OUFC,OxfordUnited
+Burton Albion,BAFC,BurtonAlbion
+Haringey Borough,HBFC,HaringeyBorough
+York City,YCFC,YorkCity
+Torquay United,TUFC,TorquayUnited
+Southport,SouthportFC,Southport
+Stockport County,StockportCountyFC,StockportCounty
+Dover Athletic,DoverAthleticFC,DoverAthletic
+Metropolitan Police,MetPoliceFC,MetropolitanPolice 
+Halifax Town,HTFC,HalifaxTown
+Alfreton Town,ATFC,AlfretonTown
+Salford City, SalfordCityFC,SalfordCity
+Hitchin Town,HitchinTownFC,HitchinTown  
+Solihull Moors,SolihullMoorsFC,SolihullMoors
+Weston Super Mare,WsMAFC,WestonSuperMare
+Wrexham,WxmAFC,Wrexham
+Hampton & Richmond Borough,HRBFC,HRBFC
+Dulwich Hamlet,DHFC,DulwichHamlet 
+Carshalton Athletic,CarshaltonFC,CarshaltonAthletic
+Stourbridge,StourbridgeFC,Stourbridge
+Eastleigh,EastleighFC,Eastleigh
+Hayes & Yeading United,HYUFC,HayesYeadingUnited
+Altrincham,AltrinchamFC,Altrincham
+Chippenham Town,ChipTownFC,ChippenhamTown 
+Harrogate Town,HTAFC,HarrogateTown
+Boston United,BUFC,Boston United
+Darlington,DarlingtonFC,Darlington
+Kingstonian,KingstonianFC,Kingstonian
+Maldon & Tiptree,jammers,MaldonTiptree
+Chichester City,ChiCityFC,ChichesterCity
+Skelmersdale United,SkelmersdaleUnitedFC,SkelmersdaleUnited
+Tonbridge Angels,TAFC,TonbridgeAngels
+South Shields,SSFC,SouthShields
+Concord Rangers,YAMC,ConcordRangers
+Marine,MarineAFC,Marine
+Dagenham & Redbridge,COYD,DagenhamRedbridge
+Brackley Town,BrackleyTownFC,BrackleyTown
+Bishop's Stortford,BSFC,BishopStortford
+King's Lynn Town,KingsLynnTownFC,KingsLynn
+Banbury United,BanburyUnitedFC,BanburyUnited
+Canvey Island,CIFC,CanveyIsland
+FC United of Manchester,FCUnitedMcr,FCUnitedMcr
+Havant & Waterlooville,HWFC,HavantWaterlooville
+Cray Valley,CrayValleyFC,CrayValley
+Eastbourne Borough,EBFC,EastbourneBorough
+Barrow,BarrowAFC,Barrow

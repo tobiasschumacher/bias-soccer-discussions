@@ -1,0 +1,1274 @@
+soccerwiki_player_id,full_name,birthday,height,weight,strong_foot,skin_color,image_url
+19,Cesc Fabregas,1987-05-04,175,74,right,olive,https://cdn.soccerwiki.org/images/player/19.png
+29,Stuart Taylor,1980-11-28,196,86,right,,https://cdn.soccerwiki.org/images/player/29.png
+36,Gary Cahill,1985-12-19,193,86,right,white,https://cdn.soccerwiki.org/images/player/36.png
+47,Gareth Barry,1981-02-23,183,78,left,white,https://cdn.soccerwiki.org/images/player/47.png
+50,Steven Davis,1985-01-01,172,72,right,white,https://cdn.soccerwiki.org/images/player/50.png
+452,Petr Čech,1982-05-20,196,91,left,white,https://cdn.soccerwiki.org/images/player/452.png
+454,Robert Huth,1984-08-18,191,88,right,white,https://cdn.soccerwiki.org/images/player/454.png
+458,Glen Johnson,1984-08-23,181,85,right,brown,https://cdn.soccerwiki.org/images/player/458.png
+584,Julián Speroni,1979-05-18,186,87,right,olive,https://cdn.soccerwiki.org/images/player/584.png
+600,Ben Watson,1985-07-09,178,69,both,white,https://cdn.soccerwiki.org/images/player/600.png
+632,Lee Grant,1983-01-27,187,82,right,brown,https://cdn.soccerwiki.org/images/player/632.png
+680,John Ruddy,1986-10-24,193,96,right,white,https://cdn.soccerwiki.org/images/player/680.png
+715,Liam Rosenior,1984-07-09,178,77,right,,https://cdn.soccerwiki.org/images/player/715.png
+821,Boaz Myhill,1982-11-09,191,92,right,white,https://cdn.soccerwiki.org/images/player/821.png
+831,Damien Delaney,1981-07-20,191,87,left,,https://cdn.soccerwiki.org/images/player/831.png
+923,Richard Stearman,1987-08-19,191,67,right,white,https://cdn.soccerwiki.org/images/player/923.png
+972,Gareth Mcauley,1979-12-05,195,90,right,white,https://cdn.soccerwiki.org/images/player/972.png
+983,Pepe Reina,1982-08-31,188,92,right,white,https://cdn.soccerwiki.org/images/player/983.png
+985,Scott Carson,1985-09-03,190,85,right,white,https://cdn.soccerwiki.org/images/player/985.png
+1013,Peter Crouch,1981-01-30,201,75,right,white,https://cdn.soccerwiki.org/images/player/1013.png
+1117,Phil Bardsley,1985-06-28,180,78,right,white,https://cdn.soccerwiki.org/images/player/1117.png
+1119,Darren Fletcher,1984-02-01,183,83,right,white,https://cdn.soccerwiki.org/images/player/1119.png
+1139,Wayne Rooney,1985-10-24,176,79,right,pale,https://cdn.soccerwiki.org/images/player/1139.png
+1156,James Morrison,1986-05-25,178,75,right,white,https://cdn.soccerwiki.org/images/player/1156.png
+1195,Tim Krul,1988-04-03,193,84,left,white,https://cdn.soccerwiki.org/images/player/1195.png
+1214,James Milner,1986-01-04,176,70,right,white,https://cdn.soccerwiki.org/images/player/1214.png
+1239,Robert Green,1980-01-18,191,93,right,white,https://cdn.soccerwiki.org/images/player/1239.png
+1266,Wes Morgan,1984-01-21,185,93,right,dark brown,https://cdn.soccerwiki.org/images/player/1266.png
+1409,Andy Lonergan,1983-10-19,193,87,left,white,https://cdn.soccerwiki.org/images/player/1409.png
+1511,Steve Sidwell,1982-12-14,179,80,right,,https://cdn.soccerwiki.org/images/player/1511.png
+1610,Phil Jagielka,1982-08-17,180,87,right,white,https://cdn.soccerwiki.org/images/player/1610.png
+1613,Simon Francis,1985-02-16,183,90,right,white,https://cdn.soccerwiki.org/images/player/1613.png
+1632,Billy Sharp,1986-02-05,175,70,right,white,https://cdn.soccerwiki.org/images/player/1632.png
+1646,Chris Brunt,1984-12-14,187,85,left,white,https://cdn.soccerwiki.org/images/player/1646.png
+1662,Martin Cranie,1986-09-26,183,78,right,white,https://cdn.soccerwiki.org/images/player/1662.png
+1677,David Mcgoldrick,1987-11-29,185,74,right,brown,https://cdn.soccerwiki.org/images/player/1677.png
+1714,Ashley Williams,1984-08-23,183,71,right,brown,https://cdn.soccerwiki.org/images/player/1714.png
+1758,Dean Whitehead,1982-01-12,183,77,right,,https://cdn.soccerwiki.org/images/player/1758.png
+1771,Brian Murphy,1983-05-07,185,84,right,white,https://cdn.soccerwiki.org/images/player/1771.png
+1786,Leon Britton,1982-09-16,168,64,right,,https://cdn.soccerwiki.org/images/player/1786.png
+1851,Dean Marney,1984-01-31,183,72,right,white,https://cdn.soccerwiki.org/images/player/1851.png
+1860,Michael Carrick,1981-07-28,188,74,both,white,https://cdn.soccerwiki.org/images/player/1860.png
+1862,Wayne Routledge,1985-01-07,170,64,right,brown,https://cdn.soccerwiki.org/images/player/1862.png
+1863,Aaron Lennon,1987-04-16,165,63,right,brown,https://cdn.soccerwiki.org/images/player/1863.png
+1868,Jermain Defoe,1982-10-07,170,65,right,dark brown,https://cdn.soccerwiki.org/images/player/1868.png
+1933,Ashley Young,1985-07-09,175,65,both,brown,https://cdn.soccerwiki.org/images/player/1933.png
+1971,James Collins,1983-08-23,188,83,right,white,https://cdn.soccerwiki.org/images/player/1971.png
+1983,Mark Noble,1987-05-08,180,70,right,white,https://cdn.soccerwiki.org/images/player/1983.png
+2000,Leighton Baines,1984-12-11,170,70,left,white,https://cdn.soccerwiki.org/images/player/2000.png
+2017,David Martin,1986-01-22,188,87,right,pale,https://cdn.soccerwiki.org/images/player/2017.png
+2030,Jason Puncheon,1986-06-18,173,70,left,dark brown,https://cdn.soccerwiki.org/images/player/2030.png
+2061,Leon Clarke,1985-02-10,188,90,right,brown,https://cdn.soccerwiki.org/images/player/2061.png
+2080,Jonathan Walters,1983-09-20,183,79,right,white,https://cdn.soccerwiki.org/images/player/2080.png
+2386,Zlatan Ibrahimovic,1981-10-03,195,92,both,olive,https://cdn.soccerwiki.org/images/player/2386.png
+2727,Fernando Llorente,1985-02-26,195,90,right,olive,https://cdn.soccerwiki.org/images/player/2727.png
+2836,Pablo Zabaleta,1985-01-16,176,70,right,olive,https://cdn.soccerwiki.org/images/player/2836.png
+2985,David Silva,1986-01-08,170,67,left,olive,https://cdn.soccerwiki.org/images/player/2985.png
+3017,Santi Cazorla,1984-12-13,169,67,both,olive,https://cdn.soccerwiki.org/images/player/3017.png
+3071,Maarten Stekelenburg,1982-09-22,197,92,right,white,https://cdn.soccerwiki.org/images/player/3071.png
+3096,Ryan Babel,1986-12-19,185,79,right,dark brown,https://cdn.soccerwiki.org/images/player/3096.png
+3186,Heurelho Gomes,1981-02-15,191,87,right,brown,https://cdn.soccerwiki.org/images/player/3186.png
+3201,Ibrahim Afellay,1986-04-02,180,72,right,olive,https://cdn.soccerwiki.org/images/player/3201.png
+3342,Joao Moutinho,1986-09-08,171,65,right,olive,https://cdn.soccerwiki.org/images/player/3342.png
+3513,Sergio Aguero,1988-06-02,173,77,right,olive,https://cdn.soccerwiki.org/images/player/3513.png
+3727,Diego Cavalieri,1982-12-01,191,86,left,olive,
+3793,Younès Kaboul,1986-01-04,190,87,right,brown,https://cdn.soccerwiki.org/images/player/3793.png
+3897,Samir Nasri,1987-06-26,178,75,both,olive,https://cdn.soccerwiki.org/images/player/3897.png
+3941,Patrice Evra,1981-05-15,173,74,left,dark brown,https://cdn.soccerwiki.org/images/player/3941.png
+4165,Luis Fernandinho,1985-05-04,176,67,both,dark brown,https://cdn.soccerwiki.org/images/player/4165.png
+4223,Vincent Kompany,1986-04-10,193,83,right,brown,https://cdn.soccerwiki.org/images/player/4223.png
+4425,Yayá Touré,1983-05-13,191,90,right,dark brown,https://cdn.soccerwiki.org/images/player/4425.png
+4679,Per Mertesacker,1984-09-29,198,90,right,white,https://cdn.soccerwiki.org/images/player/4679.png
+4859,Artur Boruc,1980-02-20,193,87,right,white,https://cdn.soccerwiki.org/images/player/4859.png
+5034,Charlie Adam,1985-12-10,185,82,left,white,https://cdn.soccerwiki.org/images/player/5034.png
+5141,Ragnar Klavan,1985-10-30,187,85,left,white,https://cdn.soccerwiki.org/images/player/5141.png
+5237,Stephen Ireland,1986-08-22,176,67,right,white,https://cdn.soccerwiki.org/images/player/5237.png
+5298,Claudio Bravo,1983-04-13,184,84,right,olive,https://cdn.soccerwiki.org/images/player/5298.png
+5430,Theo Walcott,1989-03-16,175,67,right,brown,https://cdn.soccerwiki.org/images/player/5430.png
+5470,Mousa Dembele,1987-07-16,185,82,left,brown,https://cdn.soccerwiki.org/images/player/5470.png
+5567,Stephan Lichtsteiner,1984-01-16,182,75,right,white,https://cdn.soccerwiki.org/images/player/5567.png
+5575,Mathieu Debuchy,1985-07-28,177,78,right,white,https://cdn.soccerwiki.org/images/player/5575.png
+5580,Yohan Cabaye,1986-01-14,175,72,right,white,https://cdn.soccerwiki.org/images/player/5580.png
+5586,Kevin Mirallas,1987-10-05,182,72,right,white,https://cdn.soccerwiki.org/images/player/5586.png
+5698,Michel Vorm,1983-10-20,184,84,right,brown,https://cdn.soccerwiki.org/images/player/5698.png
+7218,Laurent Koscielny,1985-09-10,186,75,right,white,https://cdn.soccerwiki.org/images/player/7218.png
+7902,Nathan Dyer,1987-11-29,165,57,right,black,https://cdn.soccerwiki.org/images/player/7902.png
+8047,Joe Hart,1987-04-19,196,81,right,white,https://cdn.soccerwiki.org/images/player/8047.png
+8070,Lewis Grabban,1988-01-12,183,78,right,brown,https://cdn.soccerwiki.org/images/player/8070.png
+8948,Steven Defour,1988-04-15,173,70,right,white,https://cdn.soccerwiki.org/images/player/8948.png
+8960,Kasper Schmeichel,1986-11-05,189,89,right,white,https://cdn.soccerwiki.org/images/player/8960.png
+9138,Uwe Hunemeier,1986-01-09,188,85,both,white,https://cdn.soccerwiki.org/images/player/9138.png
+9634,Stefano Okaka,1989-08-09,186,82,right,dark brown,https://cdn.soccerwiki.org/images/player/9634.png
+9850,Alexander Tettey,1986-04-04,180,68,right,black,https://cdn.soccerwiki.org/images/player/9850.png
+10338,Lee Tomlin,1989-01-12,180,74,right,white,https://cdn.soccerwiki.org/images/player/10338.png
+10510,Shane Long,1987-01-22,180,81,right,white,https://cdn.soccerwiki.org/images/player/10510.png
+11459,Rob Elliot,1986-04-30,190,96,right,white,https://cdn.soccerwiki.org/images/player/11459.png
+11461,Darren Randolph,1987-05-12,191,98,right,brown,https://cdn.soccerwiki.org/images/player/11461.png
+12288,Asmir Begovic,1987-06-20,199,101,right,white,https://cdn.soccerwiki.org/images/player/12288.png
+12927,Alexis Sanchez,1988-12-19,169,62,right,olive,https://cdn.soccerwiki.org/images/player/12927.png
+13018,Ben Foster,1983-04-03,193,90,left,white,https://cdn.soccerwiki.org/images/player/13018.png
+13023,Christian Fuchs,1986-04-07,186,80,left,white,https://cdn.soccerwiki.org/images/player/13023.png
+13067,Antonio Valencia,1985-08-04,180,78,right,dark brown,https://cdn.soccerwiki.org/images/player/13067.png
+13096,Lukasz Fabianski,1985-04-18,190,83,right,white,https://cdn.soccerwiki.org/images/player/13096.png
+13340,Hugo Lloris,1986-12-26,188,73,left,olive,https://cdn.soccerwiki.org/images/player/13340.png
+13498,Kevin Mcdonald,1988-11-04,188,83,right,white,https://cdn.soccerwiki.org/images/player/13498.png
+13524,Gareth Bale,1989-07-16,183,74,left,white,https://cdn.soccerwiki.org/images/player/13524.png
+13525,Andrew Surman,1986-08-20,178,72,left,olive,https://cdn.soccerwiki.org/images/player/13525.png
+13528,Adrian Mariappa,1986-10-03,183,81,right,brown,https://cdn.soccerwiki.org/images/player/13528.png
+13566,Tom Heaton,1986-04-15,188,85,right,white,https://cdn.soccerwiki.org/images/player/13566.png
+13609,Marc Pugh,1987-04-02,180,72,right,white,https://cdn.soccerwiki.org/images/player/13609.png
+13651,Gonzalo Higuain,1987-12-10,184,82,right,white,https://cdn.soccerwiki.org/images/player/13651.png
+13914,Winston Reid,1988-07-03,190,87,right,brown,https://cdn.soccerwiki.org/images/player/13914.png
+14151,Teemu Pukki,1990-03-29,180,79,right,white,https://cdn.soccerwiki.org/images/player/14151.png
+14228,Juan Mata,1988-04-28,170,63,left,white,https://cdn.soccerwiki.org/images/player/14228.png
+14306,Danny Simpson,1987-01-04,176,78,right,brown,https://cdn.soccerwiki.org/images/player/14306.png
+14466,Rhoys Wiggins,1987-11-04,173,72,left,,https://cdn.soccerwiki.org/images/player/14466.png
+14665,Michael Mcgovern,1984-07-12,187,88,right,white,https://cdn.soccerwiki.org/images/player/14665.png
+14792,Sol Bamba,1985-01-13,190,86,right,black,https://cdn.soccerwiki.org/images/player/14792.png
+15087,Glenn Murray,1983-09-25,187,84,right,white,https://cdn.soccerwiki.org/images/player/15087.png
+15177,Olivier Giroud,1986-09-30,192,93,left,white,https://cdn.soccerwiki.org/images/player/15177.png
+15282,Erik Pieters,1988-08-07,183,83,left,white,https://cdn.soccerwiki.org/images/player/15282.png
+15655,James Mcarthur,1987-10-07,178,64,right,white,https://cdn.soccerwiki.org/images/player/15655.png
+15937,Kiko Casilla,1986-10-02,190,86,right,olive,https://cdn.soccerwiki.org/images/player/15937.png
+16048,Marouane Fellaini,1987-11-22,194,85,right,olive,https://cdn.soccerwiki.org/images/player/16048.png
+16050,Jonny Evans,1988-01-03,188,77,right,white,https://cdn.soccerwiki.org/images/player/16050.png
+16538,Jose Fonte,1983-12-22,190,83,right,olive,https://cdn.soccerwiki.org/images/player/16538.png
+16877,Nacho Monreal,1986-02-26,179,72,left,white,https://cdn.soccerwiki.org/images/player/16877.png
+16963,Ben Hamer,1987-11-20,193,78,right,white,https://cdn.soccerwiki.org/images/player/16963.png
+17032,Willy Caballero,1981-09-28,186,82,right,white,https://cdn.soccerwiki.org/images/player/17032.png
+17054,Jan Vertonghen,1987-04-24,189,86,left,white,https://cdn.soccerwiki.org/images/player/17054.png
+17070,Bruno Saltor,1980-10-01,179,75,right,white,https://cdn.soccerwiki.org/images/player/17070.png
+17096,Jesús Gámez,1985-04-10,182,77,right,olive,https://cdn.soccerwiki.org/images/player/17096.png
+17811,Edinson Cavani,1987-02-14,184,71,right,olive,https://cdn.soccerwiki.org/images/player/17811.png
+18008,Shinji Okazaki,1986-04-16,174,70,right,olive,https://cdn.soccerwiki.org/images/player/18008.png
+18017,Lee Peltier,1986-12-11,178,73,right,brown,https://cdn.soccerwiki.org/images/player/18017.png
+18338,Thiago Silva,1984-09-22,183,79,right,brown,https://cdn.soccerwiki.org/images/player/18338.png
+18383,Ryan Bertrand,1989-08-05,179,85,left,brown,https://cdn.soccerwiki.org/images/player/18383.png
+18410,Leonardo Ulloa,1986-07-26,185,75,right,olive,https://cdn.soccerwiki.org/images/player/18410.png
+18649,Rui Patricio,1988-02-15,190,84,left,olive,https://cdn.soccerwiki.org/images/player/18649.png
+18746,Eldin Jakupovic,1984-10-02,191,83,right,white,https://cdn.soccerwiki.org/images/player/18746.png
+18766,James Mccarthy,1990-11-12,180,72,right,white,https://cdn.soccerwiki.org/images/player/18766.png
+18861,Matthew Connolly,1987-09-24,188,84,right,white,https://cdn.soccerwiki.org/images/player/18861.png
+18882,Adam Federici,1985-01-31,188,90,right,olive,https://cdn.soccerwiki.org/images/player/18882.png
+18899,Scott Dann,1987-02-14,188,78,right,white,https://cdn.soccerwiki.org/images/player/18899.png
+18977,Stephen Ward,1985-08-20,186,78,left,white,https://cdn.soccerwiki.org/images/player/18977.png
+19034,Gaetan Bong,1988-04-25,183,74,left,dark brown,https://cdn.soccerwiki.org/images/player/19034.png
+19153,Bakary Sako,1988-04-26,180,76,left,black,https://cdn.soccerwiki.org/images/player/19153.png
+19162,Matteo Darmian,1989-12-02,182,70,right,olive,https://cdn.soccerwiki.org/images/player/19162.png
+19431,Seamus Coleman,1988-10-11,177,66,right,white,https://cdn.soccerwiki.org/images/player/19431.png
+19587,Dusan Tadic,1988-11-20,181,76,left,white,https://cdn.soccerwiki.org/images/player/19587.png
+20221,Niki Maenpaa,1985-01-23,190,96,right,white,https://cdn.soccerwiki.org/images/player/20221.png
+20292,Nordin Amrabat,1987-03-31,178,77,both,olive,https://cdn.soccerwiki.org/images/player/20292.png
+20312,Daniel Sturridge,1989-09-01,188,76,left,dark brown,https://cdn.soccerwiki.org/images/player/20312.png
+20377,Mesut Ozil,1988-10-15,180,76,left,olive,https://cdn.soccerwiki.org/images/player/20377.png
+20383,Sebastian Prodl,1987-06-21,194,92,right,white,
+20538,Pablo Hernandez,1985-04-11,173,64,right,olive,https://cdn.soccerwiki.org/images/player/20538.png
+20661,Eduardo Carvalho,1982-09-19,188,89,right,olive,https://cdn.soccerwiki.org/images/player/20661.png
+20685,Javier Hernandez,1988-06-01,174,71,both,olive,https://cdn.soccerwiki.org/images/player/20685.png
+20878,David Ospina,1988-08-31,183,77,right,olive,https://cdn.soccerwiki.org/images/player/20878.png
+20999,Dan Gosling,1990-02-01,183,78,right,white,https://cdn.soccerwiki.org/images/player/20999.png
+21003,Jack Cork,1989-06-25,182,69,right,white,https://cdn.soccerwiki.org/images/player/21003.png
+21004,Angelo Ogbonna,1988-05-23,191,86,left,dark brown,https://cdn.soccerwiki.org/images/player/21004.png
+21095,Adam Bogdan,1987-09-27,194,90,right,white,https://cdn.soccerwiki.org/images/player/21095.png
+21152,Carlos Sanchez,1986-02-06,182,82,left,dark brown,https://cdn.soccerwiki.org/images/player/21152.png
+21276,Anders Lindegaard,1984-04-13,193,80,right,white,https://cdn.soccerwiki.org/images/player/21276.png
+21288,Andy Carroll,1989-01-06,193,79,left,white,https://cdn.soccerwiki.org/images/player/21288.png
+21291,Wayne Hennessey,1987-01-24,198,90,right,white,https://cdn.soccerwiki.org/images/player/21291.png
+21765,Papastathopoulos Sokratis,1988-06-09,186,82,right,olive,https://cdn.soccerwiki.org/images/player/21765.png
+21814,Costel Pantilimon,1987-02-01,203,99,right,white,https://cdn.soccerwiki.org/images/player/21814.png
+22179,Cesar Azpilicueta,1989-08-28,178,75,right,white,https://cdn.soccerwiki.org/images/player/22179.png
+22257,Robert Snodgrass,1987-09-07,182,77,left,white,https://cdn.soccerwiki.org/images/player/22257.png
+22276,Adam Lallana,1988-05-10,173,73,both,white,https://cdn.soccerwiki.org/images/player/22276.png
+22285,Sam Vokes,1989-10-21,186,76,right,white,https://cdn.soccerwiki.org/images/player/22285.png
+22299,Sam Baldock,1989-03-15,170,66,right,white,https://cdn.soccerwiki.org/images/player/22299.png
+22401,Morgan Schneiderlin,1989-11-08,181,75,right,white,https://cdn.soccerwiki.org/images/player/22401.png
+22410,Toby Alderweireld,1989-03-02,186,81,right,white,https://cdn.soccerwiki.org/images/player/22410.png
+22555,Craig Cathcart,1989-02-06,188,73,right,white,https://cdn.soccerwiki.org/images/player/22555.png
+22645,David Luiz,1987-04-22,184,84,both,white,https://cdn.soccerwiki.org/images/player/22645.png
+22649,Georginio Wijnaldum,1990-11-11,175,68,right,dark brown,https://cdn.soccerwiki.org/images/player/22649.png
+23383,Kamil Grosicki,1988-06-08,180,69,both,white,https://cdn.soccerwiki.org/images/player/23383.png
+23545,Chung-Yong Lee,1988-07-02,180,69,right,olive,https://cdn.soccerwiki.org/images/player/23545.png
+23555,Sung-Yueng Ki,1989-01-24,186,75,both,olive,https://cdn.soccerwiki.org/images/player/23555.png
+24137,Claudio Yacob,1987-07-18,181,73,right,olive,https://cdn.soccerwiki.org/images/player/24137.png
+24138,Sergio Romero,1987-02-22,192,87,right,olive,https://cdn.soccerwiki.org/images/player/24138.png
+25260,Branislav Ivanovic,1984-02-22,185,91,right,white,https://cdn.soccerwiki.org/images/player/25260.png
+25270,Borges Willian,1988-08-09,175,75,both,dark brown,https://cdn.soccerwiki.org/images/player/25270.png
+25598,Maya Yoshida,1988-08-24,189,78,right,olive,https://cdn.soccerwiki.org/images/player/25598.png
+26987,Angel Rangel,1982-10-28,186,85,right,olive,https://cdn.soccerwiki.org/images/player/26987.png
+27398,Havard Nordtveit,1990-06-21,188,85,right,white,https://cdn.soccerwiki.org/images/player/27398.png
+27685,Nemanja Matic,1988-08-01,195,85,left,white,https://cdn.soccerwiki.org/images/player/27685.png
+28380,Mamadou Sakho,1990-02-13,187,83,left,black,https://cdn.soccerwiki.org/images/player/28380.png
+28684,Charlie Daniels,1986-09-07,178,75,left,olive,https://cdn.soccerwiki.org/images/player/28684.png
+28700,Aaron Ramsey,1990-12-26,182,76,both,white,https://cdn.soccerwiki.org/images/player/28700.png
+28701,Joe Allen,1990-03-14,168,62,right,white,https://cdn.soccerwiki.org/images/player/28701.png
+28904,Moussa Sissoko,1989-08-16,187,92,right,black,https://cdn.soccerwiki.org/images/player/28904.png
+28909,Mario Vrancic,1989-05-23,186,77,left,white,https://cdn.soccerwiki.org/images/player/28909.png
+28992,Marko Arnautovic,1989-04-19,193,83,both,white,https://cdn.soccerwiki.org/images/player/28992.png
+29048,Simon Mignolet,1988-03-06,193,88,right,white,https://cdn.soccerwiki.org/images/player/29048.png
+29087,Adrien Silva,1989-03-15,175,75,right,white,https://cdn.soccerwiki.org/images/player/29087.png
+29180,Ryan Shawcross,1987-10-04,191,76,right,white,https://cdn.soccerwiki.org/images/player/29180.png
+29240,Scott Arfield,1988-11-01,178,70,left,white,https://cdn.soccerwiki.org/images/player/29240.png
+29362,Eric Choupo-Moting,1989-03-23,191,87,both,brown,https://cdn.soccerwiki.org/images/player/29362.png
+29443,Stephen Henderson,1988-05-02,193,87,right,white,https://cdn.soccerwiki.org/images/player/29443.png
+29444,Fabian Delph,1989-11-21,174,60,left,brown,https://cdn.soccerwiki.org/images/player/29444.png
+29473,Orestis Karnezis,1985-07-11,189,79,right,white,https://cdn.soccerwiki.org/images/player/29473.png
+29480,Troy Deeney,1988-06-29,183,76,right,brown,https://cdn.soccerwiki.org/images/player/29480.png
+29507,Ryan Bennett,1990-03-06,187,78,right,white,https://cdn.soccerwiki.org/images/player/29507.png
+29523,Dale Stephens,1989-06-12,185,71,right,white,https://cdn.soccerwiki.org/images/player/29523.png
+29535,Erwin Mulder,1989-03-03,193,88,right,white,https://cdn.soccerwiki.org/images/player/29535.png
+29540,Bojan Krkic,1990-08-28,170,68,right,olive,https://cdn.soccerwiki.org/images/player/29540.png
+29637,Tomer Hemed,1987-05-02,182,81,right,olive,https://cdn.soccerwiki.org/images/player/29637.png
+29712,Andre Ayew,1989-12-17,176,72,left,brown,https://cdn.soccerwiki.org/images/player/29712.png
+29987,Roberto Jimenez,1986-02-10,195,80,right,olive,https://cdn.soccerwiki.org/images/player/29987.png
+30098,Gaetano Berardi,1988-08-21,179,72,right,white,https://cdn.soccerwiki.org/images/player/30098.png
+30335,Andy King,1988-10-29,183,74,right,white,https://cdn.soccerwiki.org/images/player/30335.png
+30532,Miguel Britos,1985-07-17,188,82,left,olive,https://cdn.soccerwiki.org/images/player/30532.png
+30700,Dejan Lovren,1989-07-05,188,84,right,olive,https://cdn.soccerwiki.org/images/player/30700.png
+30975,Kieran Gibbs,1989-09-26,178,65,left,brown,https://cdn.soccerwiki.org/images/player/30975.png
+30976,Henri Lansbury,1990-10-12,183,85,right,white,https://cdn.soccerwiki.org/images/player/30976.png
+31086,Victor Moses,1990-12-12,177,75,right,black,https://cdn.soccerwiki.org/images/player/31086.png
+31097,Luke Freeman,1992-03-22,175,63,left,white,https://cdn.soccerwiki.org/images/player/31097.png
+31165,Odion Ighalo,1989-02-16,188,80,right,dark brown,https://cdn.soccerwiki.org/images/player/31165.png
+31438,Leroy Fer,1990-01-05,188,79,both,brown,https://cdn.soccerwiki.org/images/player/31438.png
+31506,Mathias Zanka,1990-04-23,191,79,right,brown,https://cdn.soccerwiki.org/images/player/31506.png
+31541,Martin Olsson,1988-05-17,178,80,left,brown,https://cdn.soccerwiki.org/images/player/31541.png
+31687,Sean Scannell,1990-09-17,176,73,right,brown,https://cdn.soccerwiki.org/images/player/31687.png
+31688,Jose Holebas,1984-06-27,184,77,left,olive,https://cdn.soccerwiki.org/images/player/31688.png
+31703,Jack Rodwell,1991-03-11,188,84,right,olive,https://cdn.soccerwiki.org/images/player/31703.png
+31723,Jay Rodriguez,1989-07-29,185,69,right,white,https://cdn.soccerwiki.org/images/player/31723.png
+31802,Alex Smithies,1990-03-05,185,84,right,white,https://cdn.soccerwiki.org/images/player/31802.png
+31848,Neil Taylor,1989-02-07,175,64,left,olive,https://cdn.soccerwiki.org/images/player/31848.png
+31860,Jamie Murphy,1989-08-28,178,64,right,white,https://cdn.soccerwiki.org/images/player/31860.png
+31865,Kyle Naughton,1988-11-11,181,73,right,brown,https://cdn.soccerwiki.org/images/player/31865.png
+31885,John Fleck,1991-08-24,174,72,left,white,https://cdn.soccerwiki.org/images/player/31885.png
+31960,Rodriguez Pedro,1987-07-28,169,66,both,olive,https://cdn.soccerwiki.org/images/player/31960.png
+31997,Danny Rose,1990-07-02,173,72,left,dark brown,https://cdn.soccerwiki.org/images/player/31997.png
+32004,Adam Legzdins,1986-11-28,191,89,right,white,https://cdn.soccerwiki.org/images/player/32004.png
+32150,Agosto Fabri,1987-12-31,185,77,right,olive,https://cdn.soccerwiki.org/images/player/32150.png
+32154,Beram Kayal,1988-05-02,178,74,right,olive,https://cdn.soccerwiki.org/images/player/32154.png
+32270,Vicente Iborra,1988-01-16,190,76,right,olive,https://cdn.soccerwiki.org/images/player/32270.png
+32880,Markus Suttner,1987-04-16,179,71,left,white,https://cdn.soccerwiki.org/images/player/32880.png
+32924,Eden Hazard,1991-01-07,173,74,both,white,https://cdn.soccerwiki.org/images/player/32924.png
+32925,James Tomkins,1989-03-29,190,74,right,olive,https://cdn.soccerwiki.org/images/player/32925.png
+32934,Gary Madine,1990-08-24,191,75,right,white,https://cdn.soccerwiki.org/images/player/32934.png
+32935,Aron Gunnarsson,1989-04-22,178,69,right,white,
+33012,Christian Benteke,1990-12-03,190,83,right,black,https://cdn.soccerwiki.org/images/player/33012.png
+33043,Hal Robson-Kanu,1989-05-21,184,83,left,brown,https://cdn.soccerwiki.org/images/player/33043.png
+33061,Chris Basham,1988-07-20,180,80,right,white,https://cdn.soccerwiki.org/images/player/33061.png
+33150,Ashley Barnes,1989-10-30,186,77,right,white,https://cdn.soccerwiki.org/images/player/33150.png
+33248,Jonjo Shelvey,1992-02-27,183,70,right,white,https://cdn.soccerwiki.org/images/player/33248.png
+33260,Sean Morrison,1991-01-08,194,78,right,white,https://cdn.soccerwiki.org/images/player/33260.png
+33368,Henri Saivet,1990-10-26,173,70,right,dark brown,https://cdn.soccerwiki.org/images/player/33368.png
+33801,Mame Diouf,1987-12-16,185,76,both,black,https://cdn.soccerwiki.org/images/player/33801.png
+33905,Johann Berg Gudmundsson,1990-10-27,186,79,left,white,https://cdn.soccerwiki.org/images/player/33905.png
+33937,Geoff Cameron,1985-07-11,191,84,right,white,https://cdn.soccerwiki.org/images/player/33937.png
+34039,Junior Hoilett,1990-06-05,173,70,both,dark brown,https://cdn.soccerwiki.org/images/player/34039.png
+34373,Daryl Janmaat,1989-07-22,185,80,right,white,https://cdn.soccerwiki.org/images/player/34373.png
+34576,Floyd Ayite,1988-12-15,174,65,right,dark brown,https://cdn.soccerwiki.org/images/player/34576.png
+34612,Aleksandar Dragovic,1991-03-06,186,83,both,white,https://cdn.soccerwiki.org/images/player/34612.png
+34634,Pierre-Emerick Aubameyang,1989-06-18,187,80,both,brown,https://cdn.soccerwiki.org/images/player/34634.png
+34848,Andriy Yarmolenko,1989-10-23,189,76,left,white,https://cdn.soccerwiki.org/images/player/34848.png
+34930,Etienne Capoue,1988-07-11,189,80,right,brown,https://cdn.soccerwiki.org/images/player/34930.png
+35075,Wilfried Bony,1988-12-10,182,88,right,black,https://cdn.soccerwiki.org/images/player/35075.png
+35248,Ahmed Elmohamady,1987-09-09,182,75,right,olive,https://cdn.soccerwiki.org/images/player/35248.png
+35261,Ralf Fahrmann,1988-09-27,196,93,right,white,https://cdn.soccerwiki.org/images/player/35261.png
+35327,Jack Wilshere,1992-01-01,173,65,left,white,https://cdn.soccerwiki.org/images/player/35327.png
+35428,Loic Damour,1991-01-08,181,75,right,brown,https://cdn.soccerwiki.org/images/player/35428.png
+35458,Bruno Ecuele Manga,1988-07-16,187,75,right,dark brown,https://cdn.soccerwiki.org/images/player/35458.png
+35493,Yohan Benalouane,1987-03-28,185,85,right,olive,https://cdn.soccerwiki.org/images/player/35493.png
+35509,Francis Coquelin,1991-05-13,178,74,right,brown,https://cdn.soccerwiki.org/images/player/35509.png
+35510,Danny Welbeck,1990-11-26,185,73,right,dark brown,https://cdn.soccerwiki.org/images/player/35510.png
+35655,Jake Livermore,1989-11-14,180,76,right,olive,https://cdn.soccerwiki.org/images/player/35655.png
+35658,Matt Phillips,1991-03-13,182,80,both,brown,https://cdn.soccerwiki.org/images/player/35658.png
+35697,Vicente Guaita,1987-01-10,190,80,right,olive,https://cdn.soccerwiki.org/images/player/35697.png
+35750,David Button,1989-02-27,191,82,right,white,https://cdn.soccerwiki.org/images/player/35750.png
+35874,Kiko Femenia,1991-02-02,174,61,right,olive,https://cdn.soccerwiki.org/images/player/35874.png
+35891,Mohamed Diame,1987-06-14,181,72,right,black,https://cdn.soccerwiki.org/images/player/35891.png
+35947,Salomon Rondon,1989-09-16,186,86,right,brown,https://cdn.soccerwiki.org/images/player/35947.png
+36116,Fraser Forster,1988-03-17,201,93,right,white,https://cdn.soccerwiki.org/images/player/36116.png
+36204,Rui Fonte,1990-04-23,181,73,right,olive,https://cdn.soccerwiki.org/images/player/36204.png
+36211,Jordan Henderson,1990-06-17,182,80,right,white,https://cdn.soccerwiki.org/images/player/36211.png
+36364,Stefan Johansen,1991-01-08,180,70,left,white,https://cdn.soccerwiki.org/images/player/36364.png
+36626,Matt Ritchie,1989-09-10,173,71,left,white,https://cdn.soccerwiki.org/images/player/36626.png
+36680,Daley Blind,1990-03-09,180,72,left,white,https://cdn.soccerwiki.org/images/player/36680.png
+36735,Martin Kelly,1990-04-27,191,77,right,white,https://cdn.soccerwiki.org/images/player/36735.png
+37054,Nathaniel Clyne,1991-04-05,175,67,right,brown,https://cdn.soccerwiki.org/images/player/37054.png
+37178,Eliaquim Mangala,1991-02-13,188,84,left,black,https://cdn.soccerwiki.org/images/player/37178.png
+37304,Junior Stanislas,1989-11-26,183,76,both,brown,https://cdn.soccerwiki.org/images/player/37304.png
+37374,Rajiv Van La Parra,1991-06-04,181,72,right,dark brown,https://cdn.soccerwiki.org/images/player/37374.png
+37414,Federico Fernandez,1989-02-21,190,81,right,white,https://cdn.soccerwiki.org/images/player/37414.png
+37426,Cheikhou Kouyate,1989-12-21,189,83,both,dark brown,https://cdn.soccerwiki.org/images/player/37426.png
+37725,Tom Cleverley,1989-08-12,175,67,right,white,https://cdn.soccerwiki.org/images/player/37725.png
+37798,Mateusz Klich,1990-06-13,183,82,right,white,https://cdn.soccerwiki.org/images/player/37798.png
+37843,Yannick Bolasie,1989-05-24,188,84,right,dark brown,https://cdn.soccerwiki.org/images/player/37843.png
+37845,Ander Herrera,1989-08-14,182,73,right,white,https://cdn.soccerwiki.org/images/player/37845.png
+37853,Kyle Walker,1990-05-28,178,83,right,brown,https://cdn.soccerwiki.org/images/player/37853.png
+38010,Luciano Narsingh,1990-09-13,175,75,right,brown,https://cdn.soccerwiki.org/images/player/38010.png
+38048,Martin Dubravka,1989-01-15,191,83,right,white,https://cdn.soccerwiki.org/images/player/38048.png
+38125,James Rodriguez,1991-07-12,180,75,left,olive,https://cdn.soccerwiki.org/images/player/38125.png
+38147,Ilkay Gundogan,1990-10-24,180,80,both,olive,https://cdn.soccerwiki.org/images/player/38147.png
+38343,Nicolas Otamendi,1988-02-12,183,75,right,white,https://cdn.soccerwiki.org/images/player/38343.png
+38404,Jonathan Kodjia,1989-10-22,189,77,right,dark brown,https://cdn.soccerwiki.org/images/player/38404.png
+38483,Matej Delac,1992-08-20,190,80,right,white,https://cdn.soccerwiki.org/images/player/38483.png
+38519,Barry Douglas,1989-09-04,178,64,left,white,https://cdn.soccerwiki.org/images/player/38519.png
+38594,Jordon Mutch,1991-12-02,175,65,right,white,https://cdn.soccerwiki.org/images/player/38594.png
+38619,James Chester,1989-01-23,177,75,right,white,https://cdn.soccerwiki.org/images/player/38619.png
+38626,Aaron Cresswell,1989-12-15,170,66,left,white,https://cdn.soccerwiki.org/images/player/38626.png
+38629,Stuart O'Keefe,1991-03-04,173,63,right,white,https://cdn.soccerwiki.org/images/player/38629.png
+38646,Andros Townsend,1991-07-16,183,77,left,brown,https://cdn.soccerwiki.org/images/player/38646.png
+38663,Gylfi Sigurdsson,1989-09-08,186,79,right,white,https://cdn.soccerwiki.org/images/player/38663.png
+38672,Michail Antonio,1990-03-28,182,82,right,dark brown,https://cdn.soccerwiki.org/images/player/38672.png
+38698,Alex Mccarthy,1989-12-03,193,79,right,white,https://cdn.soccerwiki.org/images/player/38698.png
+38711,Joel Ward,1989-10-29,188,83,right,white,https://cdn.soccerwiki.org/images/player/38711.png
+38848,Thibaut Courtois,1992-05-11,199,92,left,white,https://cdn.soccerwiki.org/images/player/38848.png
+38911,Marc Albrighton,1989-11-18,174,67,right,white,https://cdn.soccerwiki.org/images/player/38911.png
+39182,Kristoffer Nordfeldt,1989-06-23,190,85,right,white,https://cdn.soccerwiki.org/images/player/39182.png
+39419,Thiago Alcantara,1991-04-11,174,71,right,olive,https://cdn.soccerwiki.org/images/player/39419.png
+39422,Steve Cook,1991-04-19,185,82,right,white,https://cdn.soccerwiki.org/images/player/39422.png
+39507,Romelu Lukaku,1993-05-13,191,101,left,black,https://cdn.soccerwiki.org/images/player/39507.png
+39658,Mix Diskerud,1990-10-02,184,68,right,white,https://cdn.soccerwiki.org/images/player/39658.png
+39739,Scott Malone,1991-03-25,189,75,left,white,https://cdn.soccerwiki.org/images/player/39739.png
+39748,Erik Lamela,1992-03-04,182,74,left,olive,https://cdn.soccerwiki.org/images/player/39748.png
+39749,Marcos Rojo,1990-03-20,186,82,left,olive,https://cdn.soccerwiki.org/images/player/39749.png
+39795,Henrikh Mkhitaryan,1989-01-21,177,75,both,olive,https://cdn.soccerwiki.org/images/player/39795.png
+39821,Chris Wood,1991-12-07,190,80,right,white,https://cdn.soccerwiki.org/images/player/39821.png
+39823,Philippe Coutinho,1992-06-12,171,68,right,olive,https://cdn.soccerwiki.org/images/player/39823.png
+40667,Xherdan Shaqiri,1991-10-10,169,72,left,white,https://cdn.soccerwiki.org/images/player/40667.png
+40710,Pascal Gross,1991-06-15,181,78,both,white,https://cdn.soccerwiki.org/images/player/40710.png
+40800,André Schürrle,1990-11-06,183,72,both,pale,https://cdn.soccerwiki.org/images/player/40800.png
+40899,Connor Wickham,1993-03-31,189,83,right,white,https://cdn.soccerwiki.org/images/player/40899.png
+40929,Kevin Long,1990-08-18,190,83,right,white,https://cdn.soccerwiki.org/images/player/40929.png
+40934,James Mcclean,1989-04-22,180,70,left,white,https://cdn.soccerwiki.org/images/player/40934.png
+40962,Enda Stevens,1990-07-09,183,78,left,white,https://cdn.soccerwiki.org/images/player/40962.png
+40976,Craig Dawson,1990-05-06,188,85,right,white,https://cdn.soccerwiki.org/images/player/40976.png
+41041,Marvin Zeegelaar,1990-08-12,186,84,left,dark brown,https://cdn.soccerwiki.org/images/player/41041.png
+41052,Patrick Van Aanholt,1990-08-29,175,67,left,brown,https://cdn.soccerwiki.org/images/player/41052.png
+41096,Sanmartin Joselu,1990-03-27,191,80,right,olive,https://cdn.soccerwiki.org/images/player/41096.png
+41105,Kevin De Bruyne,1991-06-28,181,71,right,white,https://cdn.soccerwiki.org/images/player/41105.png
+41131,Ciaran Clark,1989-09-26,188,76,left,white,https://cdn.soccerwiki.org/images/player/41131.png
+41138,Danny Drinkwater,1990-03-05,177,70,right,white,https://cdn.soccerwiki.org/images/player/41138.png
+41158,Denis Odoi,1988-05-27,178,79,right,brown,https://cdn.soccerwiki.org/images/player/41158.png
+41218,Maxime Le Marchand,1989-11-10,184,71,left,white,https://cdn.soccerwiki.org/images/player/41218.png
+41513,Jack Colback,1989-10-24,176,73,left,pale,https://cdn.soccerwiki.org/images/player/41513.png
+41650,Chris Smalling,1989-11-22,194,90,right,brown,https://cdn.soccerwiki.org/images/player/41650.png
+41699,Ezequiel Schelotto,1989-05-23,187,76,right,olive,https://cdn.soccerwiki.org/images/player/41699.png
+41731,Matthew Lowton,1989-06-09,180,78,right,white,https://cdn.soccerwiki.org/images/player/41731.png
+41758,Joshua King,1992-01-15,180,74,right,brown,https://cdn.soccerwiki.org/images/player/41758.png
+41762,Liam Cooper,1991-08-30,182,75,left,white,https://cdn.soccerwiki.org/images/player/41762.png
+41805,Jazz Richards,1991-04-12,185,78,right,brown,
+41819,David De Gea,1990-11-07,192,84,right,white,https://cdn.soccerwiki.org/images/player/41819.png
+42031,Marcos Alonso,1990-12-28,187,84,left,olive,https://cdn.soccerwiki.org/images/player/42031.png
+42118,Nacer Chadli,1989-08-02,187,80,right,olive,https://cdn.soccerwiki.org/images/player/42118.png
+42295,Leon Balogun,1988-06-28,190,81,right,olive,https://cdn.soccerwiki.org/images/player/42295.png
+42299,Joe Bennett,1990-03-28,177,74,left,white,https://cdn.soccerwiki.org/images/player/42299.png
+42358,Victor Wanyama,1991-06-25,188,76,right,dark brown,https://cdn.soccerwiki.org/images/player/42358.png
+42436,Jeremy Pied,1989-02-23,173,69,right,white,https://cdn.soccerwiki.org/images/player/42436.png
+42549,Joel Matip,1991-08-08,195,90,right,brown,https://cdn.soccerwiki.org/images/player/42549.png
+42614,Leandro Bacuna,1991-08-21,187,77,right,brown,https://cdn.soccerwiki.org/images/player/42614.png
+42736,Jonathan Hogg,1988-12-06,176,76,right,white,https://cdn.soccerwiki.org/images/player/42736.png
+42752,Adam Smith,1991-04-29,180,78,right,white,https://cdn.soccerwiki.org/images/player/42752.png
+42757,Ashley Westwood,1990-04-01,174,68,right,white,https://cdn.soccerwiki.org/images/player/42757.png
+42783,Andre Gray,1991-06-26,178,83,right,brown,https://cdn.soccerwiki.org/images/player/42783.png
+42810,Charlie Austin,1989-07-05,188,84,right,white,https://cdn.soccerwiki.org/images/player/42810.png
+42811,Danny Ward,1990-12-09,180,76,left,white,https://cdn.soccerwiki.org/images/player/42811.png
+42852,Kyle Bartley,1991-05-22,194,94,right,brown,https://cdn.soccerwiki.org/images/player/42852.png
+43314,Tom Cairney,1991-01-20,182,72,left,white,https://cdn.soccerwiki.org/images/player/43314.png
+43356,Matty James,1991-07-22,178,73,right,white,https://cdn.soccerwiki.org/images/player/43356.png
+43493,Christian Eriksen,1992-02-14,182,71,both,white,https://cdn.soccerwiki.org/images/player/43493.png
+43548,Luke Brattan,1990-03-08,175,66,right,white,https://cdn.soccerwiki.org/images/player/43548.png
+43604,Roberto Pereyra,1991-01-07,182,77,both,olive,https://cdn.soccerwiki.org/images/player/43604.png
+43658,Willian Jose,1991-11-23,186,81,right,olive,https://cdn.soccerwiki.org/images/player/43658.png
+43671,Rodrigo Moreno,1991-03-06,181,77,left,olive,https://cdn.soccerwiki.org/images/player/43671.png
+43684,Loureiro Allan,1991-01-08,175,73,right,brown,https://cdn.soccerwiki.org/images/player/43684.png
+43925,Phil Jones,1992-02-21,182,75,right,white,https://cdn.soccerwiki.org/images/player/43925.png
+44009,Roberto Firmino,1991-10-02,181,76,right,olive,https://cdn.soccerwiki.org/images/player/44009.png
+44112,Serge Aurier,1992-12-24,176,76,right,black,https://cdn.soccerwiki.org/images/player/44112.png
+44176,Tim Ream,1987-10-05,185,72,left,white,https://cdn.soccerwiki.org/images/player/44176.png
+44201,Bernd Leno,1992-03-04,190,83,right,white,https://cdn.soccerwiki.org/images/player/44201.png
+44421,Matej Vydra,1992-05-01,180,75,right,white,https://cdn.soccerwiki.org/images/player/44421.png
+44422,Kenneth Zohore,1994-01-31,192,96,left,brown,https://cdn.soccerwiki.org/images/player/44422.png
+44510,Marco Stiepermann,1991-02-09,190,86,left,white,https://cdn.soccerwiki.org/images/player/44510.png
+44538,Davy Propper,1991-09-02,185,72,right,white,https://cdn.soccerwiki.org/images/player/44538.png
+44552,Luke Ayling,1991-08-25,185,72,right,white,https://cdn.soccerwiki.org/images/player/44552.png
+44554,Joel Robles,1990-06-17,192,84,right,olive,https://cdn.soccerwiki.org/images/player/44554.png
+44614,Luiz Danilo,1991-07-15,184,78,right,brown,https://cdn.soccerwiki.org/images/player/44614.png
+44625,Grant Hanley,1991-11-20,187,87,right,white,https://cdn.soccerwiki.org/images/player/44625.png
+44665,Jason Steele,1990-08-18,190,79,right,white,https://cdn.soccerwiki.org/images/player/44665.png
+44682,Alexandre Lacazette,1991-05-28,176,73,right,dark brown,https://cdn.soccerwiki.org/images/player/44682.png
+44684,Jordan Ayew,1991-09-11,182,81,right,dark brown,https://cdn.soccerwiki.org/images/player/44684.png
+44689,Philipp Wollscheid,1989-03-06,194,88,both,,https://cdn.soccerwiki.org/images/player/44689.png
+44704,Cenk Tosun,1991-06-07,183,78,right,olive,https://cdn.soccerwiki.org/images/player/44704.png
+44724,Shane Duffy,1992-01-01,193,76,right,white,https://cdn.soccerwiki.org/images/player/44724.png
+44872,Jonas Lossl,1989-02-01,195,89,right,white,https://cdn.soccerwiki.org/images/player/44872.png
+44888,Tomas Kalas,1993-05-15,184,76,right,white,https://cdn.soccerwiki.org/images/player/44888.png
+44895,Timm Klose,1988-05-09,195,87,right,white,https://cdn.soccerwiki.org/images/player/44895.png
+44906,Ahmed Hegazy,1991-01-25,193,83,right,olive,https://cdn.soccerwiki.org/images/player/44906.png
+44931,Luka Milivojevic,1991-04-07,182,72,right,olive,https://cdn.soccerwiki.org/images/player/44931.png
+45018,Borja Baston,1992-08-25,186,77,right,olive,https://cdn.soccerwiki.org/images/player/45018.png
+45024,Oriol Romeu,1991-09-24,183,83,right,white,https://cdn.soccerwiki.org/images/player/45024.png
+45273,Wilfried Zaha,1992-11-10,180,65,right,dark brown,https://cdn.soccerwiki.org/images/player/45273.png
+45279,Heung-Min Son,1992-07-08,183,78,both,olive,https://cdn.soccerwiki.org/images/player/45279.png
+45314,Greg Cunningham,1991-01-31,183,70,left,white,https://cdn.soccerwiki.org/images/player/45314.png
+45333,Oliver Norwood,1991-04-12,175,76,right,white,https://cdn.soccerwiki.org/images/player/45333.png
+45334,Okay Yokuslu,1994-03-09,190,79,right,white,https://cdn.soccerwiki.org/images/player/45334.png
+45381,Jack Robinson,1993-09-01,180,67,left,white,https://cdn.soccerwiki.org/images/player/45381.png
+45404,Nampalys Mendy,1992-06-23,168,68,right,dark brown,https://cdn.soccerwiki.org/images/player/45404.png
+45408,Lucas Moura,1992-08-13,172,72,right,brown,https://cdn.soccerwiki.org/images/player/45408.png
+45418,Danny Williams,1989-03-08,182,76,both,brown,
+45419,Manuel Lanzini,1993-02-15,170,64,right,olive,https://cdn.soccerwiki.org/images/player/45419.png
+45480,Marco Van Ginkel,1992-12-01,186,82,right,white,https://cdn.soccerwiki.org/images/player/45480.png
+45651,Bruno Martins Indi,1992-02-08,184,75,left,black,https://cdn.soccerwiki.org/images/player/45651.png
+45675,Kieran Trippier,1990-09-19,177,71,right,white,https://cdn.soccerwiki.org/images/player/45675.png
+45710,Alvaro Morata,1992-10-23,187,85,right,olive,https://cdn.soccerwiki.org/images/player/45710.png
+45730,Moritz Leitner,1992-12-08,178,70,both,white,https://cdn.soccerwiki.org/images/player/45730.png
+45761,Mo Besic,1992-09-10,180,75,right,olive,https://cdn.soccerwiki.org/images/player/45761.png
+45871,Nathaniel Mendez-Laing,1992-04-15,178,75,right,brown,https://cdn.soccerwiki.org/images/player/45871.png
+45876,Mathew Ryan,1992-04-08,184,82,right,white,https://cdn.soccerwiki.org/images/player/45876.png
+45915,Martin Montoya,1991-04-14,174,74,right,olive,https://cdn.soccerwiki.org/images/player/45915.png
+45936,Ben Mee,1989-09-21,180,74,left,white,https://cdn.soccerwiki.org/images/player/45936.png
+45941,Tom Ince,1992-01-30,178,66,left,brown,https://cdn.soccerwiki.org/images/player/45941.png
+45990,Pedro Obiang,1992-03-27,185,75,right,dark brown,https://cdn.soccerwiki.org/images/player/45990.png
+46036,Alex Oxlade-Chamberlain,1993-08-15,175,69,both,brown,https://cdn.soccerwiki.org/images/player/46036.png
+46118,Jordy Clasie,1991-06-27,169,63,right,white,https://cdn.soccerwiki.org/images/player/46118.png
+46135,Djibril Sidibe,1992-07-29,182,67,right,dark brown,https://cdn.soccerwiki.org/images/player/46135.png
+46222,Diafra Sakho,1989-12-24,184,79,right,dark brown,https://cdn.soccerwiki.org/images/player/46222.png
+46237,Florian Lejeune,1991-05-20,190,81,right,white,https://cdn.soccerwiki.org/images/player/46237.png
+46245,Grzegorz Krychowiak,1990-01-29,186,83,right,white,https://cdn.soccerwiki.org/images/player/46245.png
+46322,Ravel Morrison,1993-02-02,175,71,right,brown,https://cdn.soccerwiki.org/images/player/46322.png
+46327,Manolo Gabbiadini,1991-11-26,186,81,left,olive,https://cdn.soccerwiki.org/images/player/46327.png
+46358,Lukas Rupp,1991-01-08,179,73,right,white,https://cdn.soccerwiki.org/images/player/46358.png
+46386,Collin Quaner,1991-06-18,190,81,left,brown,https://cdn.soccerwiki.org/images/player/46386.png
+46410,Robbie Brady,1992-01-14,175,69,left,white,https://cdn.soccerwiki.org/images/player/46410.png
+46419,Nathan Redmond,1994-03-06,173,75,right,brown,https://cdn.soccerwiki.org/images/player/46419.png
+46427,Elias Kachunga,1992-04-22,178,71,right,dark brown,https://cdn.soccerwiki.org/images/player/46427.png
+46443,Granit Xhaka,1992-09-27,186,80,left,olive,https://cdn.soccerwiki.org/images/player/46443.png
+46462,Mark Gillespie,1992-03-27,191,86,right,white,https://cdn.soccerwiki.org/images/player/46462.png
+46478,Allan Nyom,1988-05-10,189,81,right,black,https://cdn.soccerwiki.org/images/player/46478.png
+46484,Benik Afobe,1993-02-12,183,78,right,dark brown,https://cdn.soccerwiki.org/images/player/46484.png
+46511,Felipe Anderson,1993-04-15,178,76,both,brown,https://cdn.soccerwiki.org/images/player/46511.png
+46610,Ahmed Musa,1992-10-14,170,65,right,black,https://cdn.soccerwiki.org/images/player/46610.png
+46671,Jack Stephens,1994-01-27,186,75,right,white,https://cdn.soccerwiki.org/images/player/46671.png
+46691,Aaron Mooy,1990-09-15,176,75,right,white,https://cdn.soccerwiki.org/images/player/46691.png
+46703,Andre Carrillo,1991-06-14,181,73,right,brown,https://cdn.soccerwiki.org/images/player/46703.png
+46757,Cedric Soares,1991-08-31,172,66,right,olive,https://cdn.soccerwiki.org/images/player/46757.png
+46907,Lewis Dunk,1991-11-21,192,87,right,white,https://cdn.soccerwiki.org/images/player/46907.png
+47021,Harry Arter,1989-12-28,176,70,left,white,https://cdn.soccerwiki.org/images/player/47021.png
+47094,Idrissa Gueye,1989-09-26,174,72,right,black,https://cdn.soccerwiki.org/images/player/47094.png
+47113,Christopher Schindler,1990-04-29,188,77,right,white,https://cdn.soccerwiki.org/images/player/47113.png
+47159,Shkodran Mustafi,1992-04-17,184,82,right,white,https://cdn.soccerwiki.org/images/player/47159.png
+47162,Tom Trybull,1993-03-09,181,72,right,white,https://cdn.soccerwiki.org/images/player/47162.png
+47180,Pape Souare,1990-06-06,178,68,left,dark brown,https://cdn.soccerwiki.org/images/player/47180.png
+47222,Denis Suarez,1994-01-06,181,69,right,olive,https://cdn.soccerwiki.org/images/player/47222.png
+47227,Neil Etheridge,1990-02-07,191,89,right,olive,https://cdn.soccerwiki.org/images/player/47227.png
+47301,Richie Towell,1991-07-17,173,66,right,white,https://cdn.soccerwiki.org/images/player/47301.png
+47335,Kenny Mclean,1992-01-08,180,70,left,white,https://cdn.soccerwiki.org/images/player/47335.png
+47421,Carl Jenkinson,1992-02-08,185,77,right,white,https://cdn.soccerwiki.org/images/player/47421.png
+47427,Mateo Kovacic,1994-05-06,181,75,both,white,https://cdn.soccerwiki.org/images/player/47427.png
+47574,Chris Lowe,1989-04-16,171,68,left,olive,https://cdn.soccerwiki.org/images/player/47574.png
+47847,Jonathan Bond,1993-05-19,193,88,right,white,https://cdn.soccerwiki.org/images/player/47847.png
+48039,Jota Peleteiro,1991-06-16,180,67,left,olive,https://cdn.soccerwiki.org/images/player/48039.png
+48150,Matt Doherty,1992-01-16,183,90,right,white,https://cdn.soccerwiki.org/images/player/48150.png
+48308,Stuart Armstrong,1992-03-30,183,68,right,white,https://cdn.soccerwiki.org/images/player/48308.png
+48339,Rodriguez Jese,1993-02-26,178,73,right,olive,https://cdn.soccerwiki.org/images/player/48339.png
+48391,Lucas Perez,1988-09-10,181,78,left,white,https://cdn.soccerwiki.org/images/player/48391.png
+48400,Massadio Haidara,1992-12-02,179,78,left,black,https://cdn.soccerwiki.org/images/player/48400.png
+48409,Ricky Holmes,1987-06-19,188,74,right,white,https://cdn.soccerwiki.org/images/player/48409.png
+48468,Stuart Dallas,1991-04-19,183,81,right,white,https://cdn.soccerwiki.org/images/player/48468.png
+48632,Neeskens Kebano,1992-03-10,172,72,right,black,https://cdn.soccerwiki.org/images/player/48632.png
+48680,Nahki Wells,1990-06-01,170,75,right,brown,https://cdn.soccerwiki.org/images/player/48680.png
+48822,Conor Hourihane,1991-02-02,180,62,left,white,https://cdn.soccerwiki.org/images/player/48822.png
+48824,Cyrus Christie,1992-09-30,188,78,right,brown,https://cdn.soccerwiki.org/images/player/48824.png
+48934,Fredrik Ulvestad,1992-06-17,183,79,right,white,https://cdn.soccerwiki.org/images/player/48934.png
+49102,Jiri Skalak,1992-03-12,175,69,both,white,https://cdn.soccerwiki.org/images/player/49102.png
+49178,Christian Kabasele,1991-02-24,187,79,right,dark brown,https://cdn.soccerwiki.org/images/player/49178.png
+49202,Gerard Deulofeu,1994-03-13,177,73,right,olive,https://cdn.soccerwiki.org/images/player/49202.png
+49232,Simon Moore,1990-05-19,191,83,right,white,https://cdn.soccerwiki.org/images/player/49232.png
+49590,Harry Kane,1993-07-28,188,86,right,white,https://cdn.soccerwiki.org/images/player/49590.png
+49618,Dan Burn,1992-05-09,201,87,left,white,https://cdn.soccerwiki.org/images/player/49618.png
+49900,Jon Flanagan,1993-01-01,178,79,right,white,https://cdn.soccerwiki.org/images/player/49900.png
+49957,Tom Carroll,1992-05-28,177,71,left,white,https://cdn.soccerwiki.org/images/player/49957.png
+50001,Danny Ings,1992-07-23,178,72,right,white,https://cdn.soccerwiki.org/images/player/50001.png
+50142,James Tarkowski,1992-11-19,191,80,both,white,https://cdn.soccerwiki.org/images/player/50142.png
+50267,Emil Krafth,1994-08-02,181,79,right,white,https://cdn.soccerwiki.org/images/player/50267.png
+50303,Jeffrey Schlupp,1992-12-23,178,72,left,dark brown,https://cdn.soccerwiki.org/images/player/50303.png
+50322,Willy Boly,1991-02-03,195,81,right,dark brown,https://cdn.soccerwiki.org/images/player/50322.png
+50345,Anthony Knockaert,1991-11-20,172,69,left,olive,https://cdn.soccerwiki.org/images/player/50345.png
+50394,Karl Darlow,1990-10-08,190,79,right,white,https://cdn.soccerwiki.org/images/player/50394.png
+50458,Michael Hefele,1990-09-01,193,87,right,white,https://cdn.soccerwiki.org/images/player/50458.png
+50481,Guido Carrillo,1991-05-25,190,86,right,pale,https://cdn.soccerwiki.org/images/player/50481.png
+50633,Jetro Willems,1994-03-30,169,66,left,dark brown,https://cdn.soccerwiki.org/images/player/50633.png
+50818,Callum Wilson,1992-02-27,180,66,right,brown,https://cdn.soccerwiki.org/images/player/50818.png
+50947,Jose Izquierdo,1992-07-07,171,73,right,dark brown,https://cdn.soccerwiki.org/images/player/50947.png
+51114,Michy Batshuayi,1993-10-02,185,78,right,dark brown,https://cdn.soccerwiki.org/images/player/51114.png
+51186,Duarte Bernard,1992-09-08,168,60,right,olive,https://cdn.soccerwiki.org/images/player/51186.png
+51192,Wallace Oliveira,1994-05-01,175,72,right,olive,https://cdn.soccerwiki.org/images/player/51192.png
+51357,Mohamed Elyounoussi,1994-08-04,178,70,right,olive,https://cdn.soccerwiki.org/images/player/51357.png
+51451,Charlie Taylor,1993-09-18,175,69,left,white,https://cdn.soccerwiki.org/images/player/51451.png
+51453,Jonny Williams,1993-10-09,167,63,left,white,https://cdn.soccerwiki.org/images/player/51453.png
+51527,Victor Lindelof,1994-07-17,187,81,right,white,https://cdn.soccerwiki.org/images/player/51527.png
+51583,Onel Hernandez,1993-02-01,172,69,both,brown,https://cdn.soccerwiki.org/images/player/51583.png
+51584,Ross Barkley,1993-12-05,187,76,right,white,https://cdn.soccerwiki.org/images/player/51584.png
+51586,Connor Goldson,1992-12-18,191,84,right,brown,https://cdn.soccerwiki.org/images/player/51586.png
+51618,Lazar Markovic,1994-03-02,175,66,right,olive,https://cdn.soccerwiki.org/images/player/51618.png
+51655,Molla Wague,1991-02-21,191,87,right,dark brown,https://cdn.soccerwiki.org/images/player/51655.png
+51661,Harry Maguire,1993-03-05,194,90,right,white,https://cdn.soccerwiki.org/images/player/51661.png
+51712,Jed Steer,1992-09-23,183,80,right,white,https://cdn.soccerwiki.org/images/player/51712.png
+51714,Kieron Freeman,1992-03-21,178,79,right,white,https://cdn.soccerwiki.org/images/player/51714.png
+51723,Kadeem Harris,1993-06-08,174,66,right,dark brown,https://cdn.soccerwiki.org/images/player/51723.png
+51768,Ryan Fredericks,1992-10-10,180,71,right,brown,https://cdn.soccerwiki.org/images/player/51768.png
+51795,Jeff Hendrick,1992-01-31,185,74,right,white,https://cdn.soccerwiki.org/images/player/51795.png
+51796,George Baldock,1993-03-09,178,71,right,white,https://cdn.soccerwiki.org/images/player/51796.png
+51814,Ben Gibson,1993-01-15,185,78,left,white,https://cdn.soccerwiki.org/images/player/51814.png
+51857,Moritz Bauer,1992-01-25,181,73,right,white,https://cdn.soccerwiki.org/images/player/51857.png
+51893,Kurt Zouma,1994-10-27,190,96,right,black,https://cdn.soccerwiki.org/images/player/51893.png
+51896,Dimitri Foulquier,1993-03-23,183,77,right,dark brown,https://cdn.soccerwiki.org/images/player/51896.png
+51903,Tommie Hoban,1994-01-24,188,77,right,white,https://cdn.soccerwiki.org/images/player/51903.png
+51905,Rachid Ghezzal,1992-05-09,182,67,left,olive,https://cdn.soccerwiki.org/images/player/51905.png
+52018,Jannik Vestergaard,1992-08-03,199,98,left,white,https://cdn.soccerwiki.org/images/player/52018.png
+52233,Sergio Rico,1993-09-01,194,90,right,olive,https://cdn.soccerwiki.org/images/player/52233.png
+52417,Christian Atsu,1992-01-10,172,68,left,dark brown,https://cdn.soccerwiki.org/images/player/52417.png
+52438,Emre Can,1994-01-12,185,83,both,olive,https://cdn.soccerwiki.org/images/player/52438.png
+52519,Paul Pogba,1993-03-15,191,84,both,dark brown,https://cdn.soccerwiki.org/images/player/52519.png
+52568,Dennis Praet,1994-05-14,179,70,right,white,https://cdn.soccerwiki.org/images/player/52568.png
+52582,Jay Fulton,1994-04-04,178,68,right,white,https://cdn.soccerwiki.org/images/player/52582.png
+52644,Jack Butland,1993-03-10,196,95,right,white,https://cdn.soccerwiki.org/images/player/52644.png
+52690,Mohamed Salah,1992-06-15,177,72,left,olive,https://cdn.soccerwiki.org/images/player/52690.png
+52793,Josip Drmic,1992-08-08,184,71,right,white,https://cdn.soccerwiki.org/images/player/52793.png
+52841,Ezgjan Alioski,1992-02-12,171,65,left,white,https://cdn.soccerwiki.org/images/player/52841.png
+52924,Joe Ralls,1993-10-13,178,70,left,white,https://cdn.soccerwiki.org/images/player/52924.png
+53058,Cuco Martina,1989-09-25,183,78,right,dark brown,https://cdn.soccerwiki.org/images/player/53058.png
+53288,Michael Keane,1993-01-11,186,80,right,white,https://cdn.soccerwiki.org/images/player/53288.png
+53323,Wes Foderingham,1991-01-14,183,72,right,brown,https://cdn.soccerwiki.org/images/player/53323.png
+53325,Jordon Ibe,1995-12-08,176,81,right,dark brown,https://cdn.soccerwiki.org/images/player/53325.png
+53337,Raul Jimenez,1991-05-05,190,76,right,olive,https://cdn.soccerwiki.org/images/player/53337.png
+53395,Aleksandar Mitrovic,1994-09-16,189,83,right,white,https://cdn.soccerwiki.org/images/player/53395.png
+53464,James Ward-Prowse,1994-11-01,173,66,right,white,https://cdn.soccerwiki.org/images/player/53464.png
+53468,Virgil Van Dijk,1991-07-08,193,92,right,brown,https://cdn.soccerwiki.org/images/player/53468.png
+53471,Benjamin Mendy,1994-07-17,185,75,left,black,https://cdn.soccerwiki.org/images/player/53471.png
+53477,Luke Garbutt,1993-05-21,179,72,left,white,https://cdn.soccerwiki.org/images/player/53477.png
+53488,Jurgen Locadia,1993-11-07,187,79,right,dark brown,https://cdn.soccerwiki.org/images/player/53488.png
+53501,Sam Johnstone,1993-03-25,191,80,right,white,https://cdn.soccerwiki.org/images/player/53501.png
+53572,Adam Forshaw,1991-10-08,174,71,right,white,https://cdn.soccerwiki.org/images/player/53572.png
+53624,Lucas Digne,1993-07-20,175,68,left,white,https://cdn.soccerwiki.org/images/player/53624.png
+53783,Lovre Kalinic,1990-04-03,201,96,left,white,https://cdn.soccerwiki.org/images/player/53783.png
+53792,Antonio Rudiger,1993-03-03,190,85,right,black,https://cdn.soccerwiki.org/images/player/53792.png
+53794,Loris Karius,1993-06-22,189,75,right,white,https://cdn.soccerwiki.org/images/player/53794.png
+53822,Jamie Vardy,1987-01-11,178,76,both,white,https://cdn.soccerwiki.org/images/player/53822.png
+53843,Curtis Good,1993-03-23,187,85,left,white,https://cdn.soccerwiki.org/images/player/53843.png
+54042,Frello Jorginho,1991-12-20,178,65,right,olive,https://cdn.soccerwiki.org/images/player/54042.png
+54152,Danny Ward,1993-06-22,191,88,right,white,https://cdn.soccerwiki.org/images/player/54152.png
+54167,Kostas Stafylidis,1993-12-02,176,74,left,olive,https://cdn.soccerwiki.org/images/player/54167.png
+54261,Sebastien Haller,1994-06-22,190,86,right,brown,https://cdn.soccerwiki.org/images/player/54261.png
+54268,Davy Klaassen,1993-02-21,181,73,right,white,https://cdn.soccerwiki.org/images/player/54268.png
+54271,Davide Zappacosta,1992-06-11,182,70,right,olive,https://cdn.soccerwiki.org/images/player/54271.png
+54283,Romaine Sawyers,1991-11-02,175,67,right,dark brown,https://cdn.soccerwiki.org/images/player/54283.png
+54292,Alphonse Areola,1993-02-27,195,94,right,brown,https://cdn.soccerwiki.org/images/player/54292.png
+54437,Saido Berahino,1993-08-04,180,82,right,dark brown,https://cdn.soccerwiki.org/images/player/54437.png
+54512,Joao Mario,1993-01-19,179,72,right,brown,https://cdn.soccerwiki.org/images/player/54512.png
+54548,Michael Hector,1992-07-19,193,82,right,brown,https://cdn.soccerwiki.org/images/player/54548.png
+54614,Ramiro Funes Mori,1991-03-05,187,77,left,olive,https://cdn.soccerwiki.org/images/player/54614.png
+54836,Patrick Bamford,1993-09-05,185,81,left,white,https://cdn.soccerwiki.org/images/player/54836.png
+54916,Erik Durm,1992-05-12,183,72,right,white,https://cdn.soccerwiki.org/images/player/54916.png
+54951,Luciano Vietto,1993-12-05,174,70,right,white,https://cdn.soccerwiki.org/images/player/54951.png
+55041,Sam Clucas,1990-09-25,178,74,left,white,https://cdn.soccerwiki.org/images/player/55041.png
+55064,Jordan Pickford,1994-03-07,185,77,left,white,https://cdn.soccerwiki.org/images/player/55064.png
+55066,Will Hughes,1995-04-17,185,73,left,pale,https://cdn.soccerwiki.org/images/player/55066.png
+55099,Adam Webster,1995-01-04,185,74,right,white,https://cdn.soccerwiki.org/images/player/55099.png
+55100,Jamaal Lascelles,1993-11-11,188,83,right,brown,https://cdn.soccerwiki.org/images/player/55100.png
+55102,Joe Bryan,1993-09-17,180,72,left,white,https://cdn.soccerwiki.org/images/player/55102.png
+55107,John Egan,1992-10-20,185,72,right,white,https://cdn.soccerwiki.org/images/player/55107.png
+55180,Mike Van Der Hoorn,1992-10-15,190,81,right,white,https://cdn.soccerwiki.org/images/player/55180.png
+55193,Jakob Haugaard,1992-05-01,199,87,left,white,https://cdn.soccerwiki.org/images/player/55193.png
+55457,Jonny Otto,1994-03-03,175,70,both,olive,https://cdn.soccerwiki.org/images/player/55457.png
+55579,Raheem Sterling,1994-12-08,170,69,right,brown,https://cdn.soccerwiki.org/images/player/55579.png
+55585,Javi Manquillo,1994-05-05,178,78,right,white,https://cdn.soccerwiki.org/images/player/55585.png
+55619,Fabian Schar,1991-12-20,186,84,right,white,https://cdn.soccerwiki.org/images/player/55619.png
+55699,Paul Dummett,1991-09-26,183,77,left,white,https://cdn.soccerwiki.org/images/player/55699.png
+55794,Fernando Marcal,1989-02-19,178,72,left,brown,https://cdn.soccerwiki.org/images/player/55794.png
+56071,Oumar Niasse,1990-04-18,182,75,right,dark brown,
+56270,Ryan Fraser,1994-02-24,163,64,right,white,https://cdn.soccerwiki.org/images/player/56270.png
+56287,Ricardo Pereira,1993-10-06,175,70,right,dark brown,https://cdn.soccerwiki.org/images/player/56287.png
+56394,Sadio Mane,1992-04-10,175,69,right,black,https://cdn.soccerwiki.org/images/player/56394.png
+56409,Luke Shaw,1995-07-12,185,75,left,white,https://cdn.soccerwiki.org/images/player/56409.png
+56415,Leandro Trossard,1994-12-04,171,61,right,white,https://cdn.soccerwiki.org/images/player/56415.png
+56426,Paulo Gazzaniga,1992-01-02,196,90,right,olive,https://cdn.soccerwiki.org/images/player/56426.png
+56434,Badou Ndiaye,1990-10-27,180,74,right,dark brown,https://cdn.soccerwiki.org/images/player/56434.png
+56905,Robin Olsen,1990-01-08,198,90,both,white,https://cdn.soccerwiki.org/images/player/56905.png
+56973,Kevin Wimmer,1992-11-15,187,85,left,white,https://cdn.soccerwiki.org/images/player/56973.png
+57153,Roque Mesa,1989-06-07,171,68,right,olive,https://cdn.soccerwiki.org/images/player/57153.png
+57729,Dwight Gayle,1990-10-17,174,78,right,brown,https://cdn.soccerwiki.org/images/player/57729.png
+58165,Rodrigues Fred,1993-03-05,169,62,left,dark brown,https://cdn.soccerwiki.org/images/player/58165.png
+58454,Ibrahima Cisse,1994-02-28,184,77,right,dark brown,https://cdn.soccerwiki.org/images/player/58454.png
+58565,Romain Saiss,1990-03-26,190,80,left,olive,https://cdn.soccerwiki.org/images/player/58565.png
+58616,Riyad Mahrez,1991-02-21,179,67,left,olive,https://cdn.soccerwiki.org/images/player/58616.png
+58831,Terence Kongolo,1994-02-14,188,70,left,dark brown,https://cdn.soccerwiki.org/images/player/58831.png
+58838,Hakim Ziyech,1993-03-19,182,70,left,olive,https://cdn.soccerwiki.org/images/player/58838.png
+58865,Mohamed Elneny,1992-07-11,180,71,right,olive,https://cdn.soccerwiki.org/images/player/58865.png
+58895,Ivan Cavaleiro,1993-10-18,175,72,right,dark brown,https://cdn.soccerwiki.org/images/player/58895.png
+58896,Helder Costa,1994-01-12,178,70,left,brown,https://cdn.soccerwiki.org/images/player/58896.png
+58947,John Stones,1994-05-28,188,74,right,white,https://cdn.soccerwiki.org/images/player/58947.png
+58959,Bobby Decordova-Reid,1993-02-02,170,68,right,brown,https://cdn.soccerwiki.org/images/player/58959.png
+58968,Sam Byram,1993-09-16,180,72,right,white,https://cdn.soccerwiki.org/images/player/58968.png
+58970,Callum Paterson,1994-10-13,183,76,right,white,https://cdn.soccerwiki.org/images/player/58970.png
+59005,Joel Veltman,1992-01-15,183,73,right,white,https://cdn.soccerwiki.org/images/player/59005.png
+59007,Tavares Fabinho,1993-10-23,188,80,right,brown,https://cdn.soccerwiki.org/images/player/59007.png
+59016,Joao Cancelo,1994-05-27,182,72,right,olive,https://cdn.soccerwiki.org/images/player/59016.png
+59036,Conor Townsend,1993-03-04,183,72,left,white,https://cdn.soccerwiki.org/images/player/59036.png
+59080,Alberto Moreno,1992-07-05,171,65,left,white,https://cdn.soccerwiki.org/images/player/59080.png
+59194,Ederson Moraes,1993-08-17,188,89,left,olive,https://cdn.soccerwiki.org/images/player/59194.png
+59234,Ben Davies,1993-04-24,181,76,left,white,https://cdn.soccerwiki.org/images/player/59234.png
+59296,Ondrej Duda,1994-12-15,183,75,right,white,https://cdn.soccerwiki.org/images/player/59296.png
+59322,Edouard Mendy,1992-03-01,197,86,right,black,https://cdn.soccerwiki.org/images/player/59322.png
+59391,Eric Dier,1994-01-15,191,86,right,white,https://cdn.soccerwiki.org/images/player/59391.png
+59457,Phil Ofosu-Ayeh,1991-09-15,180,77,right,brown,https://cdn.soccerwiki.org/images/player/59457.png
+59499,Ouasim Bouy,1993-06-11,185,77,left,brown,https://cdn.soccerwiki.org/images/player/59499.png
+59516,Philip Heise,1991-06-20,183,76,both,white,https://cdn.soccerwiki.org/images/player/59516.png
+59673,Emerson Palmieri,1994-08-03,176,63,left,olive,https://cdn.soccerwiki.org/images/player/59673.png
+60112,Pierre-Emile Hojbjerg,1995-08-05,187,80,right,white,https://cdn.soccerwiki.org/images/player/60112.png
+60139,Andre Gomes,1993-07-30,188,84,right,olive,https://cdn.soccerwiki.org/images/player/60139.png
+60517,Morgan Sanson,1994-08-18,180,73,right,white,https://cdn.soccerwiki.org/images/player/60517.png
+60603,Neal Maupay,1996-08-14,173,69,right,white,https://cdn.soccerwiki.org/images/player/60603.png
+60619,Sead Kolasinac,1993-06-20,183,85,left,olive,https://cdn.soccerwiki.org/images/player/60619.png
+60844,Nathaniel Chalobah,1994-12-12,185,80,right,dark brown,https://cdn.soccerwiki.org/images/player/60844.png
+61041,Lucas Piazon,1994-01-20,184,75,right,olive,https://cdn.soccerwiki.org/images/player/61041.png
+61099,Jerome Sinclair,1996-09-20,183,79,right,brown,https://cdn.soccerwiki.org/images/player/61099.png
+61102,Emiliano Martinez,1992-09-02,195,88,right,olive,https://cdn.soccerwiki.org/images/player/61102.png
+61438,Aymeric Laporte,1994-05-27,191,87,left,white,https://cdn.soccerwiki.org/images/player/61438.png
+61475,Abdul Rahman Baba,1994-07-02,179,70,left,black,https://cdn.soccerwiki.org/images/player/61475.png
+62044,Achraf Lazaar,1992-01-22,184,77,left,olive,https://cdn.soccerwiki.org/images/player/62044.png
+62053,Diego Llorente,1993-08-16,185,74,right,white,https://cdn.soccerwiki.org/images/player/62053.png
+62361,Divock Origi,1995-04-18,185,75,right,dark brown,https://cdn.soccerwiki.org/images/player/62361.png
+62479,Islam Slimani,1988-06-18,188,84,right,olive,https://cdn.soccerwiki.org/images/player/62479.png
+62560,Pablo Mari,1993-08-31,193,87,left,olive,https://cdn.soccerwiki.org/images/player/62560.png
+62739,Fabian Balbuena,1991-08-23,188,85,right,olive,https://cdn.soccerwiki.org/images/player/62739.png
+62967,Nelson Semedo,1993-11-16,177,65,right,dark brown,https://cdn.soccerwiki.org/images/player/62967.png
+63187,Bjorn Engels,1994-09-15,193,81,right,white,https://cdn.soccerwiki.org/images/player/63187.png
+63401,Jean Michael Seri,1991-07-19,168,69,right,dark brown,https://cdn.soccerwiki.org/images/player/63401.png
+63476,Calum Chambers,1995-01-20,182,75,right,white,https://cdn.soccerwiki.org/images/player/63476.png
+63577,Jesse Lingard,1992-12-15,168,65,right,brown,https://cdn.soccerwiki.org/images/player/63577.png
+63601,San Miguel Adrian,1987-01-03,190,80,right,white,https://cdn.soccerwiki.org/images/player/63601.png
+63625,Conor Coady,1993-02-25,185,73,right,white,https://cdn.soccerwiki.org/images/player/63625.png
+63650,John Mcginn,1994-10-18,178,68,left,white,https://cdn.soccerwiki.org/images/player/63650.png
+63747,Louis Thompson,1994-12-19,180,75,right,brown,https://cdn.soccerwiki.org/images/player/63747.png
+63875,Ibrahim Amadou,1993-04-06,183,81,right,dark brown,https://cdn.soccerwiki.org/images/player/63875.png
+64116,Abdoulaye Doucoure,1993-01-01,182,67,right,black,https://cdn.soccerwiki.org/images/player/64116.png
+64125,Takumi Minamino,1995-01-16,174,67,right,olive,https://cdn.soccerwiki.org/images/player/64125.png
+64128,Rohan Ince,1992-11-08,191,80,right,dark brown,https://cdn.soccerwiki.org/images/player/64128.png
+64132,Anthony Martial,1995-12-05,192,76,right,dark brown,https://cdn.soccerwiki.org/images/player/64132.png
+64176,Todd Kane,1993-09-17,180,72,right,white,https://cdn.soccerwiki.org/images/player/64176.png
+64199,Alex Telles,1992-12-15,179,67,left,olive,https://cdn.soccerwiki.org/images/player/64199.png
+64211,Richairo Zivkovic,1996-09-05,186,70,right,brown,https://cdn.soccerwiki.org/images/player/64211.png
+64248,Didier Ndong,1994-06-17,179,75,right,dark brown,https://cdn.soccerwiki.org/images/player/64248.png
+64283,Valentino Lazaro,1996-03-24,180,75,right,brown,https://cdn.soccerwiki.org/images/player/64283.png
+64301,Marcus Bettinelli,1992-05-24,192,84,right,white,https://cdn.soccerwiki.org/images/player/64301.png
+64344,Alex Pritchard,1993-05-03,171,62,right,white,https://cdn.soccerwiki.org/images/player/64344.png
+64347,Kepa Arrizabalaga,1994-10-03,187,80,right,olive,https://cdn.soccerwiki.org/images/player/64347.png
+64369,Orjan Nyland,1990-09-10,192,78,right,white,https://cdn.soccerwiki.org/images/player/64369.png
+64397,Mario Lemina,1993-09-01,184,85,right,brown,https://cdn.soccerwiki.org/images/player/64397.png
+64448,Laurent Depoitre,1988-12-07,191,88,right,white,https://cdn.soccerwiki.org/images/player/64448.png
+64473,Mbwana Samatta,1992-12-23,183,78,both,dark brown,https://cdn.soccerwiki.org/images/player/64473.png
+64598,Bruno Fernandes,1994-09-08,179,69,right,white,https://cdn.soccerwiki.org/images/player/64598.png
+64607,Max Meyer,1995-09-18,173,65,both,white,https://cdn.soccerwiki.org/images/player/64607.png
+64626,Nathan Ake,1995-02-18,180,75,left,brown,https://cdn.soccerwiki.org/images/player/64626.png
+64639,John Lundstram,1994-02-18,181,79,right,white,https://cdn.soccerwiki.org/images/player/64639.png
+64665,Mahmoud Hassan Trezeguet,1994-10-01,180,71,both,olive,https://cdn.soccerwiki.org/images/player/64665.png
+64675,Deandre Yedlin,1993-07-09,173,73,right,olive,https://cdn.soccerwiki.org/images/player/64675.png
+65406,Kortney Hause,1995-07-16,191,77,left,dark brown,https://cdn.soccerwiki.org/images/player/65406.png
+65478,Anthony Caceres,1992-09-29,173,67,right,white,https://cdn.soccerwiki.org/images/player/65478.png
+65891,Ben Davies,1995-08-11,185,74,left,white,https://cdn.soccerwiki.org/images/player/65891.png
+65923,Daniel Amartey,1994-12-21,183,78,right,black,https://cdn.soccerwiki.org/images/player/65923.png
+65977,Andy Robertson,1994-03-11,178,64,left,white,https://cdn.soccerwiki.org/images/player/65977.png
+66373,Alireza Jahanbakhsh,1993-08-11,180,74,both,olive,https://cdn.soccerwiki.org/images/player/66373.png
+66538,Miguel Almiron,1994-02-10,177,70,left,olive,https://cdn.soccerwiki.org/images/player/66538.png
+66925,Erdal Rakip,1996-02-13,178,71,right,white,https://cdn.soccerwiki.org/images/player/66925.png
+67109,Ali Gabr,1989-01-10,193,86,right,olive,https://cdn.soccerwiki.org/images/player/67109.png
+67264,Yerry Mina,1994-09-23,193,78,right,dark brown,https://cdn.soccerwiki.org/images/player/67264.png
+67300,Jefferson Lerma,1994-10-25,179,78,right,dark brown,https://cdn.soccerwiki.org/images/player/67300.png
+67380,Runar Alex Runarsson,1995-02-18,185,73,right,white,https://cdn.soccerwiki.org/images/player/67380.png
+67569,Jack O'Connell,1994-03-29,191,85,left,white,https://cdn.soccerwiki.org/images/player/67569.png
+67570,Bertrand Traore,1995-09-06,181,73,left,black,https://cdn.soccerwiki.org/images/player/67570.png
+67699,Jon Stankovic,1996-01-14,190,85,right,white,https://cdn.soccerwiki.org/images/player/67699.png
+67729,Youri Tielemans,1997-05-07,177,75,both,brown,https://cdn.soccerwiki.org/images/player/67729.png
+67742,Danilo Pantic,1996-10-26,180,68,right,white,https://cdn.soccerwiki.org/images/player/67742.png
+67787,Chancel Mbemba,1994-08-08,182,80,right,dark brown,https://cdn.soccerwiki.org/images/player/67787.png
+67798,Mario Pasalic,1995-02-09,188,80,right,white,https://cdn.soccerwiki.org/images/player/67798.png
+67818,Daniel Podence,1995-10-21,165,62,right,olive,https://cdn.soccerwiki.org/images/player/67818.png
+67935,Timo Werner,1996-03-06,180,76,right,white,https://cdn.soccerwiki.org/images/player/67935.png
+68038,Georges-Kevin Nkoudou,1995-02-13,175,72,both,dark brown,https://cdn.soccerwiki.org/images/player/68038.png
+68043,Arthur Masuaku,1993-11-07,179,70,left,black,https://cdn.soccerwiki.org/images/player/68043.png
+68125,Freddie Ladapo,1993-02-01,187,80,right,dark brown,https://cdn.soccerwiki.org/images/player/68125.png
+68172,Vincent Janssen,1994-06-15,183,88,left,white,https://cdn.soccerwiki.org/images/player/68172.png
+68182,Bernardo Silva,1994-08-10,173,62,left,olive,https://cdn.soccerwiki.org/images/player/68182.png
+68332,Kenny Tete,1995-10-09,180,71,right,brown,https://cdn.soccerwiki.org/images/player/68332.png
+68341,N'Golo Kante,1991-03-29,169,67,right,black,https://cdn.soccerwiki.org/images/player/68341.png
+68359,Alisson Becker,1992-10-02,192,91,right,olive,https://cdn.soccerwiki.org/images/player/68359.png
+68459,Dele Alli,1996-04-11,187,73,right,brown,https://cdn.soccerwiki.org/images/player/68459.png
+68574,Will Norris,1993-08-12,195,74,right,white,https://cdn.soccerwiki.org/images/player/68574.png
+68582,Joe Lolley,1992-08-25,178,72,left,white,https://cdn.soccerwiki.org/images/player/68582.png
+68662,Semi Ajayi,1993-11-09,193,83,right,dark brown,https://cdn.soccerwiki.org/images/player/68662.png
+68665,Sandro Ramirez,1995-07-09,175,71,right,olive,https://cdn.soccerwiki.org/images/player/68665.png
+68700,Hector Bellerin,1995-03-19,178,74,right,olive,https://cdn.soccerwiki.org/images/player/68700.png
+68701,Chuba Akpom,1995-10-09,186,81,right,brown,https://cdn.soccerwiki.org/images/player/68701.png
+68702,Isaac Hayden,1995-03-22,187,79,right,brown,https://cdn.soccerwiki.org/images/player/68702.png
+68710,Ayoze Perez,1993-07-29,178,72,right,olive,https://cdn.soccerwiki.org/images/player/68710.png
+68783,Diego Rico,1993-02-23,181,75,left,white,https://cdn.soccerwiki.org/images/player/68783.png
+68785,Thomas Partey,1993-06-13,185,75,right,black,https://cdn.soccerwiki.org/images/player/68785.png
+68815,Nick Pope,1992-04-19,190,75,right,white,https://cdn.soccerwiki.org/images/player/68815.png
+68978,Josh Murphy,1995-02-24,173,67,left,brown,https://cdn.soccerwiki.org/images/player/68978.png
+68988,Robert Kenedy,1996-02-08,182,77,left,brown,https://cdn.soccerwiki.org/images/player/68988.png
+68991,Adama Traore,1996-01-25,178,75,right,dark brown,https://cdn.soccerwiki.org/images/player/68991.png
+69013,Josh Brownhill,1995-12-19,178,69,right,white,https://cdn.soccerwiki.org/images/player/69013.png
+69211,Harry Wilson,1997-03-22,173,67,left,white,https://cdn.soccerwiki.org/images/player/69211.png
+69440,Andreas Christensen,1996-04-10,186,75,right,white,https://cdn.soccerwiki.org/images/player/69440.png
+69634,Allan Saint-Maximin,1997-03-12,173,67,right,dark brown,https://cdn.soccerwiki.org/images/player/69634.png
+69697,Ignacio Pussetto,1995-12-21,181,70,right,olive,https://cdn.soccerwiki.org/images/player/69697.png
+69859,Tiemoue Bakayoko,1994-08-17,184,72,right,dark brown,https://cdn.soccerwiki.org/images/player/69859.png
+69916,Jean-Philippe Gbamin,1995-09-25,186,83,right,brown,https://cdn.soccerwiki.org/images/player/69916.png
+69946,Leo Bonatini,1994-03-28,185,80,right,olive,https://cdn.soccerwiki.org/images/player/69946.png
+70017,Sam Gallagher,1995-09-15,194,75,right,white,https://cdn.soccerwiki.org/images/player/70017.png
+70138,Matt Miazga,1995-07-19,190,84,right,white,https://cdn.soccerwiki.org/images/player/70138.png
+70187,Sofiane Boufal,1993-09-17,175,61,right,olive,https://cdn.soccerwiki.org/images/player/70187.png
+70189,Harrison Reed,1995-01-27,176,74,right,white,https://cdn.soccerwiki.org/images/player/70189.png
+70263,Matt Grimes,1995-07-15,178,70,left,white,https://cdn.soccerwiki.org/images/player/70263.png
+70272,Jack Payne,1994-10-25,165,60,left,white,https://cdn.soccerwiki.org/images/player/70272.png
+70400,Connor Mahoney,1997-02-12,178,74,left,white,https://cdn.soccerwiki.org/images/player/70400.png
+70404,Ivan Toney,1996-03-16,185,72,right,dark brown,https://cdn.soccerwiki.org/images/player/70404.png
+70416,Alfie Mawson,1994-01-19,188,81,right,white,https://cdn.soccerwiki.org/images/player/70416.png
+70464,Oli Mcburnie,1996-06-04,188,79,right,white,https://cdn.soccerwiki.org/images/player/70464.png
+70466,Jordan Hugill,1992-06-04,183,64,right,white,https://cdn.soccerwiki.org/images/player/70466.png
+70467,Brendan Galloway,1996-03-17,188,87,left,brown,https://cdn.soccerwiki.org/images/player/70467.png
+70608,Jack Grealish,1995-09-10,180,73,right,white,https://cdn.soccerwiki.org/images/player/70608.png
+70637,Solly March,1994-07-20,180,77,left,white,https://cdn.soccerwiki.org/images/player/70637.png
+70642,Tyrone Mings,1993-03-13,196,77,left,brown,https://cdn.soccerwiki.org/images/player/70642.png
+70653,Tommy Smith,1992-04-14,186,75,right,olive,https://cdn.soccerwiki.org/images/player/70653.png
+70657,Baily Cargill,1995-07-05,178,79,left,white,https://cdn.soccerwiki.org/images/player/70657.png
+70677,Demarai Gray,1996-06-28,180,74,right,dark brown,https://cdn.soccerwiki.org/images/player/70677.png
+70795,Vladimir Coufal,1992-08-22,179,76,right,white,https://cdn.soccerwiki.org/images/player/70795.png
+71028,Jordan Graham,1995-03-05,182,68,right,brown,https://cdn.soccerwiki.org/images/player/71028.png
+71066,Naby Keita,1995-02-10,172,68,right,black,https://cdn.soccerwiki.org/images/player/71066.png
+71081,Jan Bednarek,1996-04-12,189,77,right,white,https://cdn.soccerwiki.org/images/player/71081.png
+71093,Nabil Bentaleb,1994-11-24,187,90,left,olive,https://cdn.soccerwiki.org/images/player/71093.png
+71099,Jairo Riedewald,1996-09-09,182,79,left,brown,https://cdn.soccerwiki.org/images/player/71099.png
+71121,Brad Smith,1994-04-09,178,70,left,white,https://cdn.soccerwiki.org/images/player/71121.png
+71255,Joachim Andersen,1996-05-31,190,90,right,white,https://cdn.soccerwiki.org/images/player/71255.png
+71289,Matthew Pennington,1994-10-06,185,77,right,white,https://cdn.soccerwiki.org/images/player/71289.png
+71297,Reece Burke,1996-09-02,189,81,right,white,https://cdn.soccerwiki.org/images/player/71297.png
+71360,Tyias Browning,1994-05-27,181,76,right,brown,https://cdn.soccerwiki.org/images/player/71360.png
+71534,Takuma Asano,1994-11-10,171,67,right,olive,https://cdn.soccerwiki.org/images/player/71534.png
+71549,Yoshinori Muto,1992-07-15,178,69,right,olive,https://cdn.soccerwiki.org/images/player/71549.png
+71602,Callum Robinson,1995-02-02,178,75,right,brown,https://cdn.soccerwiki.org/images/player/71602.png
+71707,Adam King,1995-10-11,180,75,right,white,https://cdn.soccerwiki.org/images/player/71707.png
+71711,Leander Dendoncker,1995-04-15,188,78,right,white,https://cdn.soccerwiki.org/images/player/71711.png
+71778,Jacob Murphy,1995-02-24,176,71,right,brown,https://cdn.soccerwiki.org/images/player/71778.png
+72819,Mbaye Diagne,1991-10-28,191,82,right,dark brown,https://cdn.soccerwiki.org/images/player/72819.png
+72858,Patrick Roberts,1997-02-05,167,58,left,white,https://cdn.soccerwiki.org/images/player/72858.png
+73063,Christoph Zimmermann,1993-01-12,194,90,right,white,https://cdn.soccerwiki.org/images/player/73063.png
+73249,Jarrod Bowen,1996-12-20,174,70,left,white,https://cdn.soccerwiki.org/images/player/73249.png
+73257,Stuart Findlay,1995-09-14,193,86,right,pale,https://cdn.soccerwiki.org/images/player/73257.png
+73265,Leroy Sane,1996-01-11,184,72,left,brown,https://cdn.soccerwiki.org/images/player/73265.png
+73305,Matheus Pereira,1996-05-05,175,67,left,brown,https://cdn.soccerwiki.org/images/player/73305.png
+73341,Adam Armstrong,1997-02-10,173,69,right,white,https://cdn.soccerwiki.org/images/player/73341.png
+73408,Ben Osborn,1994-08-05,175,70,left,white,https://cdn.soccerwiki.org/images/player/73408.png
+73413,Allan Nathan,1996-03-13,177,72,right,white,https://cdn.soccerwiki.org/images/player/73413.png
+73423,Nathan Thomas,1994-09-27,178,80,left,white,https://cdn.soccerwiki.org/images/player/73423.png
+73424,Martin Odegaard,1998-12-17,178,68,left,white,https://cdn.soccerwiki.org/images/player/73424.png
+73439,James Wilson,1995-12-01,183,78,left,white,https://cdn.soccerwiki.org/images/player/73439.png
+73556,Rhys Healey,1994-12-06,172,68,right,white,https://cdn.soccerwiki.org/images/player/73556.png
+73564,Ryan Inniss,1995-06-05,186,84,right,white,https://cdn.soccerwiki.org/images/player/73564.png
+73594,Wesley Hoedt,1994-03-06,192,82,left,white,https://cdn.soccerwiki.org/images/player/73594.png
+73633,Filip Krovinovic,1995-08-29,175,70,right,white,https://cdn.soccerwiki.org/images/player/73633.png
+73727,Albian Ajeti,1997-02-26,184,83,right,white,https://cdn.soccerwiki.org/images/player/73727.png
+73734,Erik Palmer-Brown,1997-04-24,185,79,right,brown,https://cdn.soccerwiki.org/images/player/73734.png
+73855,Sam Mcqueen,1995-02-06,180,75,left,white,https://cdn.soccerwiki.org/images/player/73855.png
+74186,Nikola Vlasic,1997-10-04,180,76,right,white,https://cdn.soccerwiki.org/images/player/74186.png
+74246,Florin Andone,1993-04-11,181,77,right,white,https://cdn.soccerwiki.org/images/player/74246.png
+74545,Ruben Neves,1997-03-13,180,80,right,olive,https://cdn.soccerwiki.org/images/player/74545.png
+74562,Anwar El Ghazi,1995-05-03,188,90,right,olive,https://cdn.soccerwiki.org/images/player/74562.png
+74564,Steven Bergwijn,1997-10-08,175,64,right,dark brown,https://cdn.soccerwiki.org/images/player/74564.png
+74601,Marvelous Nakamba,1994-01-19,178,71,left,black,https://cdn.soccerwiki.org/images/player/74601.png
+74676,Rolando Aarons,1995-11-16,175,67,left,brown,https://cdn.soccerwiki.org/images/player/74676.png
+74836,Isaac Success,1996-01-07,186,86,right,dark brown,https://cdn.soccerwiki.org/images/player/74836.png
+74858,Victor Camarasa,1994-05-28,183,76,right,olive,https://cdn.soccerwiki.org/images/player/74858.png
+74864,Andreas Pereira,1996-01-01,176,71,right,olive,https://cdn.soccerwiki.org/images/player/74864.png
+74925,Matt Targett,1995-09-18,183,75,left,white,https://cdn.soccerwiki.org/images/player/74925.png
+74978,Jamal Blackman,1993-10-27,199,92,right,brown,https://cdn.soccerwiki.org/images/player/74978.png
+74993,Ken Sema,1993-09-30,177,71,left,black,https://cdn.soccerwiki.org/images/player/74993.png
+75093,Florent Hadergjonaj,1994-07-31,182,74,right,white,https://cdn.soccerwiki.org/images/player/75093.png
+75117,Shani Tarashaj,1995-02-07,176,76,right,white,https://cdn.soccerwiki.org/images/player/75117.png
+75126,Alexander Sorloth,1995-12-05,193,90,left,white,https://cdn.soccerwiki.org/images/player/75126.png
+75231,Emerson Hyndman,1996-04-09,175,61,right,white,https://cdn.soccerwiki.org/images/player/75231.png
+75248,Obbi Oulare,1996-01-08,196,94,right,dark brown,https://cdn.soccerwiki.org/images/player/75248.png
+75334,Sullay Kaikai,1995-08-26,182,73,right,dark brown,https://cdn.soccerwiki.org/images/player/75334.png
+75427,Eric Bailly,1994-04-12,187,77,right,dark brown,https://cdn.soccerwiki.org/images/player/75427.png
+75588,Jaroslaw Jach,1994-02-17,189,78,left,white,https://cdn.soccerwiki.org/images/player/75588.png
+75590,Lewis Cook,1997-02-03,175,66,right,white,https://cdn.soccerwiki.org/images/player/75590.png
+75643,Krystian Bielik,1998-01-04,189,78,right,white,https://cdn.soccerwiki.org/images/player/75643.png
+75723,Bartosz Kapustka,1996-12-23,179,60,right,white,https://cdn.soccerwiki.org/images/player/75723.png
+75764,Timothy Castagne,1995-12-05,187,82,right,white,https://cdn.soccerwiki.org/images/player/75764.png
+75803,Ales Mateju,1996-06-03,184,79,right,white,https://cdn.soccerwiki.org/images/player/75803.png
+75962,Daniel Bachmann,1994-07-09,191,81,right,white,https://cdn.soccerwiki.org/images/player/75962.png
+75982,Davinson Sanchez,1996-06-12,188,83,right,black,https://cdn.soccerwiki.org/images/player/75982.png
+76131,Lys Mousset,1996-02-08,184,73,right,brown,https://cdn.soccerwiki.org/images/player/76131.png
+76222,Dani Ceballos,1996-08-07,176,65,right,olive,https://cdn.soccerwiki.org/images/player/76222.png
+76248,Mikel Merino,1996-06-22,189,83,left,olive,https://cdn.soccerwiki.org/images/player/76248.png
+76262,Carlton Morris,1995-12-16,185,85,right,brown,https://cdn.soccerwiki.org/images/player/76262.png
+76280,Lewis Baker,1995-04-25,182,72,both,brown,https://cdn.soccerwiki.org/images/player/76280.png
+76281,Dominic Solanke,1997-09-14,187,80,right,brown,https://cdn.soccerwiki.org/images/player/76281.png
+76300,Matt Clarke,1996-09-22,185,74,left,white,https://cdn.soccerwiki.org/images/player/76300.png
+76303,Joe Gomez,1997-05-23,185,77,right,brown,https://cdn.soccerwiki.org/images/player/76303.png
+76305,Karlan Grant,1997-09-18,183,70,right,brown,https://cdn.soccerwiki.org/images/player/76305.png
+76320,Jack Stacey,1996-04-06,180,74,right,white,https://cdn.soccerwiki.org/images/player/76320.png
+76321,Aaron Tshibola,1995-01-02,190,70,right,dark brown,https://cdn.soccerwiki.org/images/player/76321.png
+76332,Philip Billing,1996-06-11,193,86,left,brown,https://cdn.soccerwiki.org/images/player/76332.png
+76359,Adam Masina,1994-01-02,189,78,left,olive,https://cdn.soccerwiki.org/images/player/76359.png
+76432,Antonio Barreca,1995-03-18,184,70,left,olive,https://cdn.soccerwiki.org/images/player/76432.png
+76517,Ollie Watkins,1995-12-30,180,69,right,brown,https://cdn.soccerwiki.org/images/player/76517.png
+76547,Joel Coleman,1995-09-26,198,82,right,white,
+76567,James Bree,1997-12-11,178,74,right,white,https://cdn.soccerwiki.org/images/player/76567.png
+76578,James Maddison,1996-11-23,179,73,right,white,https://cdn.soccerwiki.org/images/player/76578.png
+76579,George Thomas,1997-03-24,173,76,right,white,https://cdn.soccerwiki.org/images/player/76579.png
+76583,Christian Walton,1995-11-09,196,75,left,white,https://cdn.soccerwiki.org/images/player/76583.png
+76585,Jordy Hiwula,1994-09-21,178,74,right,dark brown,https://cdn.soccerwiki.org/images/player/76585.png
+76594,Jesus Vallejo,1997-01-05,183,74,right,olive,https://cdn.soccerwiki.org/images/player/76594.png
+76775,Ramadan Sobhi,1997-01-23,183,67,right,olive,https://cdn.soccerwiki.org/images/player/76775.png
+76777,Renato Sanches,1997-08-18,176,70,right,dark brown,https://cdn.soccerwiki.org/images/player/76777.png
+77082,Izzy Brown,1997-01-07,182,78,right,brown,https://cdn.soccerwiki.org/images/player/77082.png
+77392,Charly Musonda,1996-10-15,173,65,right,brown,https://cdn.soccerwiki.org/images/player/77392.png
+77408,Marko Grujic,1996-04-13,191,82,right,olive,https://cdn.soccerwiki.org/images/player/77408.png
+78088,Cassio Joelinton,1996-08-14,186,81,right,brown,https://cdn.soccerwiki.org/images/player/78088.png
+78093,Diogo Jota,1996-12-04,178,70,both,olive,https://cdn.soccerwiki.org/images/player/78093.png
+78175,Dennis Srbeny,1994-05-05,189,80,right,white,https://cdn.soccerwiki.org/images/player/78175.png
+78445,Said Benrahma,1995-08-10,172,67,right,olive,https://cdn.soccerwiki.org/images/player/78445.png
+78454,Aboubakar Kamara,1995-03-07,177,76,right,dark brown,https://cdn.soccerwiki.org/images/player/78454.png
+78458,Steve Mounie,1994-09-29,190,83,right,dark brown,https://cdn.soccerwiki.org/images/player/78458.png
+78650,Jake Hesketh,1996-03-27,168,64,right,white,https://cdn.soccerwiki.org/images/player/78650.png
+78674,Percy Tau,1994-05-13,175,70,left,dark brown,https://cdn.soccerwiki.org/images/player/78674.png
+78753,Ruben Loftus-Cheek,1996-01-23,191,83,right,brown,https://cdn.soccerwiki.org/images/player/78753.png
+78763,Ainsley Maitland-Niles,1997-08-29,180,71,right,dark brown,https://cdn.soccerwiki.org/images/player/78763.png
+78930,Kieran Dowell,1997-10-10,183,74,left,white,https://cdn.soccerwiki.org/images/player/78930.png
+78933,Freddie Woodman,1997-03-04,188,83,right,white,https://cdn.soccerwiki.org/images/player/78933.png
+79201,Harry Winks,1996-02-02,178,65,both,olive,https://cdn.soccerwiki.org/images/player/79201.png
+79215,Marcelo Djalo,1993-10-08,193,85,right,olive,https://cdn.soccerwiki.org/images/player/79215.png
+79240,Emiliano Buendia,1996-12-25,172,65,right,olive,https://cdn.soccerwiki.org/images/player/79240.png
+79257,Josh Onomah,1997-04-27,185,64,right,dark brown,https://cdn.soccerwiki.org/images/player/79257.png
+79506,Che Adams,1996-07-13,178,70,right,brown,https://cdn.soccerwiki.org/images/player/79506.png
+79687,Sheyi Ojo,1997-06-19,180,64,left,dark brown,https://cdn.soccerwiki.org/images/player/79687.png
+79695,Sander Berge,1998-02-18,190,88,right,white,https://cdn.soccerwiki.org/images/player/79695.png
+79703,Callum Elder,1995-01-27,180,67,left,white,https://cdn.soccerwiki.org/images/player/79703.png
+79944,Marlos Moreno,1996-09-20,171,66,right,dark brown,https://cdn.soccerwiki.org/images/player/79944.png
+79979,Darnell Furlong,1995-10-31,180,76,right,brown,https://cdn.soccerwiki.org/images/player/79979.png
+80001,Juninho Bacuna,1997-08-07,178,74,right,brown,https://cdn.soccerwiki.org/images/player/80001.png
+80015,Oli Burke,1997-04-07,188,75,right,white,https://cdn.soccerwiki.org/images/player/80015.png
+80068,Mason Holgate,1996-10-22,181,63,right,brown,https://cdn.soccerwiki.org/images/player/80068.png
+80069,Donny Van De Beek,1997-04-18,183,76,right,white,https://cdn.soccerwiki.org/images/player/80069.png
+80197,Rushian Hepburn-Murphy,1998-08-28,173,68,right,dark brown,https://cdn.soccerwiki.org/images/player/80197.png
+80266,Gabriel Jesus,1997-04-03,178,73,both,brown,https://cdn.soccerwiki.org/images/player/80266.png
+80504,Tareiq Holmes-Dennis,1995-10-31,176,78,left,brown,https://cdn.soccerwiki.org/images/player/80504.png
+80516,Matt Macey,1994-09-09,201,81,right,white,https://cdn.soccerwiki.org/images/player/80516.png
+80792,Wilfred Ndidi,1996-12-16,184,74,right,black,https://cdn.soccerwiki.org/images/player/80792.png
+80933,Kalvin Phillips,1995-12-02,178,72,right,white,https://cdn.soccerwiki.org/images/player/80933.png
+80991,Sead Haksabanovic,1999-05-04,175,70,right,white,https://cdn.soccerwiki.org/images/player/80991.png
+81110,Aleix Garcia,1997-06-28,173,61,right,olive,https://cdn.soccerwiki.org/images/player/81110.png
+81119,Edimilson Fernandes,1996-04-15,190,70,right,dark brown,https://cdn.soccerwiki.org/images/player/81119.png
+81455,George Byers,1996-05-29,180,73,right,white,https://cdn.soccerwiki.org/images/player/81455.png
+81501,Frederic Guilbert,1994-12-24,177,72,right,white,https://cdn.soccerwiki.org/images/player/81501.png
+81557,Xande Silva,1997-03-16,177,60,right,dark brown,https://cdn.soccerwiki.org/images/player/81557.png
+81586,Nicolas Pepe,1995-05-29,183,73,left,black,https://cdn.soccerwiki.org/images/player/81586.png
+81637,Jose Angelino,1997-01-04,170,68,left,white,https://cdn.soccerwiki.org/images/player/81637.png
+81660,Reece Oxford,1998-12-16,191,78,right,dark brown,https://cdn.soccerwiki.org/images/player/81660.png
+81664,Lucas Torreira,1996-02-11,165,60,right,olive,https://cdn.soccerwiki.org/images/player/81664.png
+81675,Kelechi Iheanacho,1996-10-03,187,77,left,dark brown,https://cdn.soccerwiki.org/images/player/81675.png
+81707,Kenji Gorre,1994-09-29,178,70,right,brown,https://cdn.soccerwiki.org/images/player/81707.png
+81714,Josh Cullen,1996-04-07,175,70,right,white,https://cdn.soccerwiki.org/images/player/81714.png
+81715,Jeremie Boga,1997-01-03,172,68,right,dark brown,https://cdn.soccerwiki.org/images/player/81715.png
+81725,Ola Aina,1996-10-08,182,82,right,dark brown,https://cdn.soccerwiki.org/images/player/81725.png
+81733,Vlad Dragomir,1999-04-24,178,70,left,white,https://cdn.soccerwiki.org/images/player/81733.png
+81871,Alex Iwobi,1996-05-03,180,75,both,dark brown,https://cdn.soccerwiki.org/images/player/81871.png
+81875,Jeff Reine-Adelaide,1998-01-17,183,76,right,dark brown,https://cdn.soccerwiki.org/images/player/81875.png
+81907,Filip Benkovic,1997-07-13,194,88,right,white,https://cdn.soccerwiki.org/images/player/81907.png
+81913,Martin Samuelsen,1997-04-17,189,72,right,white,https://cdn.soccerwiki.org/images/player/81913.png
+81994,Andrade Richarlison,1997-05-10,184,73,right,brown,https://cdn.soccerwiki.org/images/player/81994.png
+82006,Giovani Lo Celso,1996-04-09,177,69,left,olive,https://cdn.soccerwiki.org/images/player/82006.png
+82015,Ben Chilwell,1996-12-21,178,76,left,white,https://cdn.soccerwiki.org/images/player/82015.png
+82055,Alex Palmer,1996-08-10,183,72,right,white,https://cdn.soccerwiki.org/images/player/82055.png
+82178,Rodri Hernandez,1996-06-22,191,85,right,olive,https://cdn.soccerwiki.org/images/player/82178.png
+82277,Angus Gunn,1996-01-22,196,77,right,white,https://cdn.soccerwiki.org/images/player/82277.png
+82294,Matt Butcher,1997-05-14,188,83,left,white,https://cdn.soccerwiki.org/images/player/82294.png
+82366,Matija Sarkic,1997-07-23,194,76,right,white,https://cdn.soccerwiki.org/images/player/82366.png
+82600,Pedro Chirivella,1997-05-23,178,70,right,olive,https://cdn.soccerwiki.org/images/player/82600.png
+82677,Andre Zambo Anguissa,1995-11-16,184,78,right,dark brown,https://cdn.soccerwiki.org/images/player/82677.png
+82848,Isaac Mbenza,1996-03-08,187,77,right,dark brown,https://cdn.soccerwiki.org/images/player/82848.png
+82870,Bright Enobakhare,1998-02-08,185,79,right,dark brown,https://cdn.soccerwiki.org/images/player/82870.png
+82906,Jonathan Leko,1999-04-24,183,75,right,dark brown,https://cdn.soccerwiki.org/images/player/82906.png
+82907,Jack Rose,1995-01-31,183,75,right,white,
+82909,Tyler Roberts,1999-01-12,180,75,right,brown,https://cdn.soccerwiki.org/images/player/82909.png
+82911,Kyle Edwards,1998-02-17,172,68,right,dark brown,https://cdn.soccerwiki.org/images/player/82911.png
+82952,Keshi Anderson,1995-04-06,175,75,right,brown,https://cdn.soccerwiki.org/images/player/82952.png
+83090,Connor Ronan,1998-03-06,178,74,right,white,https://cdn.soccerwiki.org/images/player/83090.png
+83112,Rob Holding,1995-09-20,189,77,right,white,https://cdn.soccerwiki.org/images/player/83112.png
+83114,Kieran Tierney,1997-06-05,178,70,left,white,https://cdn.soccerwiki.org/images/player/83114.png
+83131,Jack Ruddy,1997-12-27,195,75,right,white,https://cdn.soccerwiki.org/images/player/83131.png
+83166,Dion-Curtis Henry,1997-09-12,192,65,right,white,https://cdn.soccerwiki.org/images/player/83166.png
+83215,Omar Bogle,1993-07-26,191,80,right,dark brown,https://cdn.soccerwiki.org/images/player/83215.png
+83254,Dominic Calvert-Lewin,1997-03-16,187,75,right,brown,https://cdn.soccerwiki.org/images/player/83254.png
+83268,Ryan Sweeney,1997-04-15,193,83,left,white,https://cdn.soccerwiki.org/images/player/83268.png
+83300,Ben Godfrey,1998-01-15,183,74,right,brown,https://cdn.soccerwiki.org/images/player/83300.png
+83312,Connor Roberts,1995-09-23,175,71,right,white,https://cdn.soccerwiki.org/images/player/83312.png
+83393,David Brooks,1997-07-08,175,62,left,white,https://cdn.soccerwiki.org/images/player/83393.png
+83444,Tony Gallacher,1999-07-23,171,65,left,white,https://cdn.soccerwiki.org/images/player/83444.png
+83460,Kamil Grabara,1999-01-08,195,75,right,white,https://cdn.soccerwiki.org/images/player/83460.png
+83640,Oleksandr Zinchenko,1996-12-15,175,61,left,white,https://cdn.soccerwiki.org/images/player/83640.png
+83692,Connor Randall,1995-10-21,181,76,right,white,https://cdn.soccerwiki.org/images/player/83692.png
+83804,Axel Tuanzebe,1997-11-14,182,75,right,dark brown,https://cdn.soccerwiki.org/images/player/83804.png
+83975,Dodi Lukebakio,1997-09-24,187,77,left,black,https://cdn.soccerwiki.org/images/player/83975.png
+84008,Cameron Borthwick-Jackson,1997-02-02,183,73,left,brown,https://cdn.soccerwiki.org/images/player/84008.png
+84076,Tomas Soucek,1995-02-27,190,84,right,white,https://cdn.soccerwiki.org/images/player/84076.png
+84224,Rafa Mir,1997-06-18,191,86,right,olive,https://cdn.soccerwiki.org/images/player/84224.png
+84271,Kostas Tsimikas,1996-05-12,179,70,left,white,https://cdn.soccerwiki.org/images/player/84271.png
+84285,Oskar Buur,1998-03-31,181,73,right,white,https://cdn.soccerwiki.org/images/player/84285.png
+84299,Joel Pereira,1996-06-28,189,81,right,olive,https://cdn.soccerwiki.org/images/player/84299.png
+84384,Marcus Rashford,1997-10-31,185,75,right,dark brown,https://cdn.soccerwiki.org/images/player/84384.png
+84483,Pablo Fornals,1996-02-22,178,67,right,olive,https://cdn.soccerwiki.org/images/player/84483.png
+84537,Tosin Adarabioyo,1997-09-24,196,80,right,dark brown,https://cdn.soccerwiki.org/images/player/84537.png
+84557,Issa Diop,1997-01-09,194,90,right,dark brown,https://cdn.soccerwiki.org/images/player/84557.png
+84668,Patrick Cutrone,1998-01-03,183,75,right,olive,https://cdn.soccerwiki.org/images/player/84668.png
+84707,Wesley Moraes,1996-11-26,190,93,right,dark brown,https://cdn.soccerwiki.org/images/player/84707.png
+84738,Ademola Lookman,1997-10-20,175,78,both,dark brown,https://cdn.soccerwiki.org/images/player/84738.png
+84751,Jamie Sterry,1995-11-21,180,76,right,white,https://cdn.soccerwiki.org/images/player/84751.png
+84752,Sam Surridge,1998-07-28,191,77,right,white,https://cdn.soccerwiki.org/images/player/84752.png
+84753,Jake Clarke-Salter,1997-09-22,188,75,left,brown,https://cdn.soccerwiki.org/images/player/84753.png
+84760,Antonee Robinson,1997-08-08,183,73,left,brown,https://cdn.soccerwiki.org/images/player/84760.png
+84779,Adalberto Penaranda,1997-05-31,183,78,right,olive,https://cdn.soccerwiki.org/images/player/84779.png
+84793,Marc Navarro,1995-07-02,188,79,right,olive,https://cdn.soccerwiki.org/images/player/84793.png
+84824,Junior Bernardo,1995-05-14,186,76,left,dark brown,https://cdn.soccerwiki.org/images/player/84824.png
+84912,Caglar Soyuncu,1996-05-23,187,80,both,olive,https://cdn.soccerwiki.org/images/player/84912.png
+85046,Christian Pulisic,1998-09-18,179,70,both,white,https://cdn.soccerwiki.org/images/player/85046.png
+85149,Michael Verrips,1996-12-03,195,93,right,white,https://cdn.soccerwiki.org/images/player/85149.png
+85156,Timothy Fosu-Mensah,1998-01-02,190,79,right,dark brown,https://cdn.soccerwiki.org/images/player/85156.png
+85180,Zack Steffen,1995-04-02,190,84,right,brown,https://cdn.soccerwiki.org/images/player/85180.png
+85206,Cameron Carter-Vickers,1997-12-31,184,92,right,brown,https://cdn.soccerwiki.org/images/player/85206.png
+85226,Tammy Abraham,1997-10-02,195,86,right,dark brown,https://cdn.soccerwiki.org/images/player/85226.png
+85265,Jonjoe Kenny,1997-03-15,176,77,right,white,https://cdn.soccerwiki.org/images/player/85265.png
+85353,Sergio Reguilon,1996-12-16,180,67,left,olive,https://cdn.soccerwiki.org/images/player/85353.png
+85676,Jack Harrison,1996-11-20,175,71,left,white,https://cdn.soccerwiki.org/images/player/85676.png
+85704,Jorge Segura,1997-01-18,188,80,right,dark brown,https://cdn.soccerwiki.org/images/player/85704.png
+85819,Cengiz Under,1997-07-14,173,64,left,olive,https://cdn.soccerwiki.org/images/player/85819.png
+85842,Ming-Yang Yang,1995-07-11,172,64,right,olive,https://cdn.soccerwiki.org/images/player/85842.png
+85994,Ruben Dias,1997-05-14,187,82,right,olive,https://cdn.soccerwiki.org/images/player/85994.png
+86343,Harry Souttar,1998-10-22,198,80,right,white,https://cdn.soccerwiki.org/images/player/86343.png
+86427,Toni Martinez,1997-06-30,187,71,right,white,https://cdn.soccerwiki.org/images/player/86427.png
+86506,Pontus Dahlberg,1999-01-21,194,84,right,white,https://cdn.soccerwiki.org/images/player/86506.png
+86806,Hamza Choudhury,1997-10-01,178,64,right,brown,https://cdn.soccerwiki.org/images/player/86806.png
+86836,Fikayo Tomori,1997-12-19,185,75,right,black,https://cdn.soccerwiki.org/images/player/86836.png
+86837,Sam Field,1998-05-08,185,73,right,white,https://cdn.soccerwiki.org/images/player/86837.png
+86838,Tom Davies,1998-06-30,180,70,right,white,https://cdn.soccerwiki.org/images/player/86838.png
+86847,Andre Green,1998-07-26,175,70,right,brown,https://cdn.soccerwiki.org/images/player/86847.png
+86848,Keinan Davis,1998-02-13,189,68,left,dark brown,https://cdn.soccerwiki.org/images/player/86848.png
+86864,Jack Simpson,1997-01-08,190,83,left,white,https://cdn.soccerwiki.org/images/player/86864.png
+86875,Joe Rodon,1997-10-22,193,76,right,white,https://cdn.soccerwiki.org/images/player/86875.png
+86876,Daniel James,1997-11-10,170,70,right,white,https://cdn.soccerwiki.org/images/player/86876.png
+86883,Kasey Palmer,1996-11-09,175,70,right,black,https://cdn.soccerwiki.org/images/player/86883.png
+86888,Marcus Browne,1997-12-18,178,74,right,brown,https://cdn.soccerwiki.org/images/player/86888.png
+86892,Kyle Walker-Peters,1997-04-13,173,62,right,brown,https://cdn.soccerwiki.org/images/player/86892.png
+86933,Josh Tymon,1999-05-22,180,73,left,white,https://cdn.soccerwiki.org/images/player/86933.png
+87062,Bailey Peacock-Farrell,1996-10-29,193,75,right,white,https://cdn.soccerwiki.org/images/player/87062.png
+87552,Domingos Quina,1999-11-18,173,67,right,dark brown,https://cdn.soccerwiki.org/images/player/87552.png
+87565,Josh Pask,1997-11-01,187,76,right,brown,https://cdn.soccerwiki.org/images/player/87565.png
+87570,Ryan Sessegnon,2000-05-18,178,71,left,brown,https://cdn.soccerwiki.org/images/player/87570.png
+87576,Ismaila Sarr,1998-02-25,185,70,right,dark brown,https://cdn.soccerwiki.org/images/player/87576.png
+87598,Matty Cash,1997-08-07,185,74,right,white,https://cdn.soccerwiki.org/images/player/87598.png
+87603,Max Lowe,1997-05-11,175,74,left,brown,https://cdn.soccerwiki.org/images/player/87603.png
+87606,George Hirst,1999-02-15,191,75,right,white,https://cdn.soccerwiki.org/images/player/87606.png
+87626,Marek Rodak,1996-12-13,188,69,right,white,https://cdn.soccerwiki.org/images/player/87626.png
+87629,Luca De La Torre,1998-05-23,175,63,right,white,https://cdn.soccerwiki.org/images/player/87629.png
+87633,Ben White,1997-10-08,182,78,right,white,https://cdn.soccerwiki.org/images/player/87633.png
+87637,Philippe Sandler,1997-02-10,188,75,right,brown,https://cdn.soccerwiki.org/images/player/87637.png
+87663,Kane Wilson,2000-03-11,178,74,right,olive,https://cdn.soccerwiki.org/images/player/87663.png
+87703,Aiden O'Neill,1998-07-04,178,70,right,white,https://cdn.soccerwiki.org/images/player/87703.png
+87705,Dennis Adeniran,1999-01-02,180,74,right,dark brown,https://cdn.soccerwiki.org/images/player/87705.png
+87755,Kean Bryan,1996-11-01,185,75,left,brown,https://cdn.soccerwiki.org/images/player/87755.png
+87756,Dean Henderson,1997-03-12,191,84,right,white,https://cdn.soccerwiki.org/images/player/87756.png
+87778,Adama Diakhaby,1996-07-05,184,78,left,dark brown,https://cdn.soccerwiki.org/images/player/87778.png
+87870,Belloli Raphinha,1996-12-14,176,67,left,brown,https://cdn.soccerwiki.org/images/player/87870.png
+87889,Jean-Philippe Mateta,1997-06-28,192,82,right,dark brown,https://cdn.soccerwiki.org/images/player/87889.png
+87940,Josh Maja,1998-12-27,180,77,right,dark brown,https://cdn.soccerwiki.org/images/player/87940.png
+87941,Brahim Diaz,1999-08-03,170,68,both,olive,https://cdn.soccerwiki.org/images/player/87941.png
+87942,Alfie Whiteman,1998-10-02,185,75,right,olive,https://cdn.soccerwiki.org/images/player/87942.png
+88009,Henry Onyekuru,1997-06-05,175,70,right,dark brown,https://cdn.soccerwiki.org/images/player/88009.png
+88037,Andi Zeqiri,1999-06-22,181,72,left,olive,https://cdn.soccerwiki.org/images/player/88037.png
+88042,Diogo Dalot,1999-03-18,183,76,right,olive,https://cdn.soccerwiki.org/images/player/88042.png
+88045,Tahith Chong,1999-12-04,185,75,left,brown,https://cdn.soccerwiki.org/images/player/88045.png
+88054,Kai Havertz,1999-06-11,193,83,left,white,https://cdn.soccerwiki.org/images/player/88054.png
+88055,Reiss Nelson,1999-12-10,175,70,right,brown,https://cdn.soccerwiki.org/images/player/88055.png
+88058,Cucho Hernandez,1999-04-22,175,73,right,olive,https://cdn.soccerwiki.org/images/player/88058.png
+88063,Thibaud Verlinden,1999-07-09,173,68,right,white,https://cdn.soccerwiki.org/images/player/88063.png
+88080,Angel Gomes,2000-08-31,170,61,right,dark brown,https://cdn.soccerwiki.org/images/player/88080.png
+88229,Moise Kean,2000-02-28,183,72,right,dark brown,https://cdn.soccerwiki.org/images/player/88229.png
+88281,Konstantinos Mavropanos,1997-12-11,194,87,right,olive,https://cdn.soccerwiki.org/images/player/88281.png
+88303,Panagiotis Retsos,1998-08-09,186,76,right,white,https://cdn.soccerwiki.org/images/player/88303.png
+88385,Trent Alexander-Arnold,1998-10-07,175,69,right,brown,https://cdn.soccerwiki.org/images/player/88385.png
+88619,Tanguy Ndombele,1996-12-28,181,75,right,black,https://cdn.soccerwiki.org/images/player/88619.png
+88658,Robin Koch,1996-07-17,192,95,right,white,https://cdn.soccerwiki.org/images/player/88658.png
+88749,Josh Sims,1997-03-28,174,69,left,white,https://cdn.soccerwiki.org/images/player/88749.png
+88809,Ben Woodburn,1999-10-15,174,70,right,white,https://cdn.soccerwiki.org/images/player/88809.png
+88826,Harry Lewis,1997-12-20,191,77,right,white,https://cdn.soccerwiki.org/images/player/88826.png
+88876,Matteo Guendouzi,1999-04-14,185,68,right,olive,https://cdn.soccerwiki.org/images/player/88876.png
+88886,Yves Bissouma,1996-08-30,181,78,right,black,https://cdn.soccerwiki.org/images/player/88886.png
+88979,Kevin Danso,1998-09-19,190,89,right,dark brown,https://cdn.soccerwiki.org/images/player/88979.png
+89006,Aaron Wan-Bissaka,1997-11-26,183,72,right,dark brown,https://cdn.soccerwiki.org/images/player/89006.png
+89008,Harvey Barnes,1997-12-09,175,66,right,white,https://cdn.soccerwiki.org/images/player/89008.png
+89009,Grady Diangana,1998-04-19,181,73,left,dark brown,https://cdn.soccerwiki.org/images/player/89009.png
+89011,Julien Ngoy,1997-11-02,185,64,right,dark brown,https://cdn.soccerwiki.org/images/player/89011.png
+89015,Rekeem Harper,2000-03-08,183,64,right,dark brown,https://cdn.soccerwiki.org/images/player/89015.png
+89016,Luke Amos,1997-02-23,179,70,left,brown,https://cdn.soccerwiki.org/images/player/89016.png
+89018,Phil Foden,2000-05-28,171,70,left,white,https://cdn.soccerwiki.org/images/player/89018.png
+89052,Cohen Bramall,1996-04-02,178,72,left,brown,https://cdn.soccerwiki.org/images/player/89052.png
+89264,Morgan Gibbs-White,2000-01-27,177,67,right,brown,https://cdn.soccerwiki.org/images/player/89264.png
+89344,Gabriel Magalhaes,1997-12-19,190,78,left,brown,https://cdn.soccerwiki.org/images/player/89344.png
+89359,Kaylen Hinds,1998-01-28,176,70,right,dark brown,https://cdn.soccerwiki.org/images/player/89359.png
+89371,Ezri Konsa,1997-10-23,183,77,right,dark brown,https://cdn.soccerwiki.org/images/player/89371.png
+89447,Douglas Luiz,1998-05-09,175,66,right,brown,https://cdn.soccerwiki.org/images/player/89447.png
+89684,Arnaut Danjuma,1997-01-31,178,74,right,brown,https://cdn.soccerwiki.org/images/player/89684.png
+89829,Ryotaro Meshino,1998-06-18,171,62,right,olive,https://cdn.soccerwiki.org/images/player/89829.png
+89899,Nathan Baxter,1998-11-08,193,74,right,white,https://cdn.soccerwiki.org/images/player/89899.png
+90317,Juan Foyth,1998-01-12,187,75,right,olive,https://cdn.soccerwiki.org/images/player/90317.png
+90713,Rhian Brewster,2000-04-01,180,70,right,brown,https://cdn.soccerwiki.org/images/player/90713.png
+90783,Eberechi Eze,1998-06-29,173,67,right,dark brown,https://cdn.soccerwiki.org/images/player/90783.png
+90785,Lloyd Kelly,1998-10-06,190,86,left,brown,https://cdn.soccerwiki.org/images/player/90785.png
+90804,Chris Mepham,1997-11-05,191,75,right,white,https://cdn.soccerwiki.org/images/player/90804.png
+90862,Scott Mctominay,1996-12-08,193,88,right,white,https://cdn.soccerwiki.org/images/player/90862.png
+90876,Jan Mlakar,1998-10-23,183,78,right,white,https://cdn.soccerwiki.org/images/player/90876.png
+90915,Tom Edwards,1999-01-22,176,76,right,white,https://cdn.soccerwiki.org/images/player/90915.png
+90916,Declan Rice,1999-01-14,188,80,right,white,https://cdn.soccerwiki.org/images/player/90916.png
+90918,Aaron Ramsdale,1998-05-14,188,77,right,white,https://cdn.soccerwiki.org/images/player/90918.png
+90932,Mason Mount,1999-01-10,178,70,right,white,https://cdn.soccerwiki.org/images/player/90932.png
+91055,Ethan Ampadu,2000-09-14,182,70,right,brown,https://cdn.soccerwiki.org/images/player/91055.png
+91226,Moussa Djenepo,1998-06-15,177,65,right,dark brown,https://cdn.soccerwiki.org/images/player/91226.png
+91278,Pedro Neto,2000-03-09,172,65,left,olive,https://cdn.soccerwiki.org/images/player/91278.png
+91328,Gedson Fernandes,1999-01-09,184,71,right,brown,https://cdn.soccerwiki.org/images/player/91328.png
+91387,Cedric Kipre,1996-12-09,190,96,right,dark brown,https://cdn.soccerwiki.org/images/player/91387.png
+91469,James Justin,1998-02-23,183,80,right,brown,https://cdn.soccerwiki.org/images/player/91469.png
+91502,Joe Willock,1999-08-20,186,74,right,dark brown,https://cdn.soccerwiki.org/images/player/91502.png
+91607,Ruben Vinagre,1999-04-09,174,70,left,olive,https://cdn.soccerwiki.org/images/player/91607.png
+91623,Sean Longstaff,1997-10-30,181,73,right,white,https://cdn.soccerwiki.org/images/player/91623.png
+91869,Jakub Moder,1999-04-07,188,75,both,white,https://cdn.soccerwiki.org/images/player/91869.png
+91956,Tudor Baluta,1999-03-27,192,82,right,white,https://cdn.soccerwiki.org/images/player/91956.png
+91989,Soufyan Ahannach,1995-09-09,179,73,right,olive,https://cdn.soccerwiki.org/images/player/91989.png
+92478,Abdelhamid Sabiri,1996-11-28,183,80,right,olive,https://cdn.soccerwiki.org/images/player/92478.png
+92505,Nathan Bishop,1999-10-15,187,73,right,white,https://cdn.soccerwiki.org/images/player/92505.png
+92591,Jordan Williams,1999-10-22,179,73,right,white,https://cdn.soccerwiki.org/images/player/92591.png
+92627,Alex Dobre,1998-08-30,185,75,right,white,https://cdn.soccerwiki.org/images/player/92627.png
+92641,Jordan Stevens,2000-03-25,178,70,right,white,https://cdn.soccerwiki.org/images/player/92641.png
+92682,Bruno Jordao,1998-10-12,180,73,right,olive,https://cdn.soccerwiki.org/images/player/92682.png
+92700,Ben Wilmot,1999-11-04,188,80,right,white,https://cdn.soccerwiki.org/images/player/92700.png
+92730,Akin Famewo,1998-11-09,180,70,right,brown,https://cdn.soccerwiki.org/images/player/92730.png
+92806,Marcus Mcguane,1999-02-02,178,73,right,brown,https://cdn.soccerwiki.org/images/player/92806.png
+92807,Eddie Nketiah,1999-05-30,180,73,right,dark brown,https://cdn.soccerwiki.org/images/player/92807.png
+92848,Jimmy Dunne,1997-10-19,185,72,right,white,https://cdn.soccerwiki.org/images/player/92848.png
+92911,Max Kilman,1997-05-23,194,80,left,white,https://cdn.soccerwiki.org/images/player/92911.png
+93080,Callum Hudson-Odoi,2000-11-07,178,79,right,dark brown,https://cdn.soccerwiki.org/images/player/93080.png
+93288,Fousseni Diabate,1995-10-18,176,65,left,black,https://cdn.soccerwiki.org/images/player/93288.png
+93440,Steven Sessegnon,2000-05-18,174,66,both,dark brown,https://cdn.soccerwiki.org/images/player/93440.png
+93445,Ferran Torres,2000-02-29,180,73,right,olive,https://cdn.soccerwiki.org/images/player/93445.png
+93451,Beni Baningime,1998-09-09,178,75,right,dark brown,https://cdn.soccerwiki.org/images/player/93451.png
+94081,Jason Lokilo,1998-09-17,175,65,left,dark brown,https://cdn.soccerwiki.org/images/player/94081.png
+94082,Nathan Trott,1998-11-21,183,75,left,brown,https://cdn.soccerwiki.org/images/player/94082.png
+94086,Max Melbourne,1998-10-24,178,73,left,olive,https://cdn.soccerwiki.org/images/player/94086.png
+94088,Josh Knight,1997-09-07,185,78,right,white,https://cdn.soccerwiki.org/images/player/94088.png
+94091,Jayson Molumby,1999-08-06,179,76,right,olive,https://cdn.soccerwiki.org/images/player/94091.png
+94093,Aaron Connolly,2000-01-28,175,73,right,white,https://cdn.soccerwiki.org/images/player/94093.png
+94142,Andreas Sondergaard,2001-01-17,188,75,right,white,https://cdn.soccerwiki.org/images/player/94142.png
+94242,Ryan Schofield,1999-12-11,190,70,right,white,https://cdn.soccerwiki.org/images/player/94242.png
+94350,Anthony Gordon,2001-02-24,182,72,right,pale,https://cdn.soccerwiki.org/images/player/94350.png
+94352,Nathan Broadhead,1998-04-05,178,73,both,white,https://cdn.soccerwiki.org/images/player/94352.png
+94353,Harry Charsley,1996-11-01,178,64,right,white,https://cdn.soccerwiki.org/images/player/94353.png
+94708,Viktor Gyokeres,1998-06-04,187,86,right,white,https://cdn.soccerwiki.org/images/player/94708.png
+94726,Tom Dele-Bashiru,1999-09-17,178,75,right,dark brown,https://cdn.soccerwiki.org/images/player/94726.png
+94769,Carlos Vinicius,1995-03-25,190,85,left,brown,https://cdn.soccerwiki.org/images/player/94769.png
+94962,Dara O'Shea,1999-03-04,189,75,right,white,https://cdn.soccerwiki.org/images/player/94962.png
+95079,Claudio Gomes,2000-07-23,180,70,right,dark brown,https://cdn.soccerwiki.org/images/player/95079.png
+95156,Michael Obafemi,2000-07-06,170,71,right,dark brown,https://cdn.soccerwiki.org/images/player/95156.png
+95165,Todd Cantwell,1998-02-27,179,66,right,white,https://cdn.soccerwiki.org/images/player/95165.png
+95236,Alexis Mac Allister,1998-12-24,174,72,right,white,https://cdn.soccerwiki.org/images/player/95236.png
+95241,Pascal Struijk,1999-08-11,190,75,left,white,https://cdn.soccerwiki.org/images/player/95241.png
+95291,Bojan Radulovic,1999-12-29,192,80,right,white,https://cdn.soccerwiki.org/images/player/95291.png
+95436,Yan Valery,1999-02-22,177,70,right,brown,https://cdn.soccerwiki.org/images/player/95436.png
+95836,Jamal Lewis,1998-01-25,178,65,left,brown,https://cdn.soccerwiki.org/images/player/95836.png
+96779,Dylan Levitt,2000-11-17,181,74,right,white,https://cdn.soccerwiki.org/images/player/96779.png
+96859,Meritan Shabani,1999-03-15,185,70,right,olive,https://cdn.soccerwiki.org/images/player/96859.png
+96888,Joao Virginia,1999-10-10,191,83,right,olive,https://cdn.soccerwiki.org/images/player/96888.png
+97031,Jensen Weir,2002-01-31,178,70,right,white,https://cdn.soccerwiki.org/images/player/97031.png
+97107,Jack Clarke,2000-11-23,181,70,right,white,https://cdn.soccerwiki.org/images/player/97107.png
+97114,Jake Eastwood,1996-10-03,193,70,right,white,https://cdn.soccerwiki.org/images/player/97114.png
+97115,Rhys Norrington-Davies,1999-04-22,181,70,left,white,https://cdn.soccerwiki.org/images/player/97115.png
+97241,Jayden Bogle,2000-07-27,178,69,right,brown,https://cdn.soccerwiki.org/images/player/97241.png
+97305,Joel Mumbongo,1999-01-09,188,76,right,dark brown,https://cdn.soccerwiki.org/images/player/97305.png
+97528,Robert Sanchez,1997-11-18,197,90,right,brown,https://cdn.soccerwiki.org/images/player/97528.png
+97662,Reece James,1999-12-08,182,82,right,brown,https://cdn.soccerwiki.org/images/player/97662.png
+97732,Steven Alzate,1998-09-08,180,70,right,olive,https://cdn.soccerwiki.org/images/player/97732.png
+97843,Illan Meslier,2000-03-02,196,82,left,white,https://cdn.soccerwiki.org/images/player/97843.png
+97887,Emile Smith Rowe,2000-07-28,182,73,right,white,https://cdn.soccerwiki.org/images/player/97887.png
+97934,Curtis Jones,2001-01-30,185,75,right,white,https://cdn.soccerwiki.org/images/player/97934.png
+97965,Dwight Mcneil,1999-11-22,183,70,left,olive,https://cdn.soccerwiki.org/images/player/97965.png
+97968,Sam Greenwood,2002-01-26,180,70,right,white,https://cdn.soccerwiki.org/images/player/97968.png
+98009,Eric Garcia,2001-01-09,182,79,right,olive,https://cdn.soccerwiki.org/images/player/98009.png
+98069,Tariq Lamptey,2000-09-30,164,62,right,dark brown,https://cdn.soccerwiki.org/images/player/98069.png
+98184,Herbie Kane,1998-11-23,173,67,right,white,https://cdn.soccerwiki.org/images/player/98184.png
+98190,Leo Ostigard,1999-11-28,182,80,right,white,https://cdn.soccerwiki.org/images/player/98190.png
+98235,Nathaniel Phillips,1997-03-21,190,84,right,white,https://cdn.soccerwiki.org/images/player/98235.png
+98268,Ibrahima Diallo,1999-03-08,180,70,left,dark brown,https://cdn.soccerwiki.org/images/player/98268.png
+98293,Arijanet Muric,1998-11-07,198,81,right,olive,https://cdn.soccerwiki.org/images/player/98293.png
+98366,Peter Gwargis,2000-09-04,177,70,left,olive,https://cdn.soccerwiki.org/images/player/98366.png
+98373,Alfie Jones,1997-10-07,183,75,right,white,https://cdn.soccerwiki.org/images/player/98373.png
+98392,Luke Matheson,2002-10-02,170,60,right,white,https://cdn.soccerwiki.org/images/player/98392.png
+98518,Sepp Van Den Berg,2001-12-20,190,78,right,white,https://cdn.soccerwiki.org/images/player/98518.png
+99086,William Saliba,2001-03-24,193,92,right,brown,https://cdn.soccerwiki.org/images/player/99086.png
+99093,Ozan Kabak,2000-03-25,186,86,right,olive,https://cdn.soccerwiki.org/images/player/99093.png
+99104,Japhet Tanganga,1999-03-31,184,78,right,dark brown,https://cdn.soccerwiki.org/images/player/99104.png
+99143,Michal Karbownik,2001-03-13,175,70,both,white,https://cdn.soccerwiki.org/images/player/99143.png
+99336,Caoimhin Kelleher,1998-11-23,188,81,right,white,https://cdn.soccerwiki.org/images/player/99336.png
+99465,Rayan Ait Nouri,2001-06-06,179,70,left,olive,https://cdn.soccerwiki.org/images/player/99465.png
+99571,Goncalo Cardoso,2000-10-21,189,81,left,olive,https://cdn.soccerwiki.org/images/player/99571.png
+99607,Bukayo Saka,2001-09-05,178,73,left,black,https://cdn.soccerwiki.org/images/player/99607.png
+99618,Oliver Skipp,2000-09-16,182,75,right,white,https://cdn.soccerwiki.org/images/player/99618.png
+99630,Billy Gilmour,2001-06-11,170,60,right,white,https://cdn.soccerwiki.org/images/player/99630.png
+99631,Joao Pedro,2001-09-26,182,70,right,brown,https://cdn.soccerwiki.org/images/player/99631.png
+99639,Mason Greenwood,2001-10-01,181,70,both,brown,https://cdn.soccerwiki.org/images/player/99639.png
+99649,Max Aarons,2000-01-04,178,73,right,olive,https://cdn.soccerwiki.org/images/player/99649.png
+99650,Jamie Shackleton,1999-10-08,176,70,right,white,https://cdn.soccerwiki.org/images/player/99650.png
+99675,Ki-Jana Hoever,2002-01-18,182,73,right,brown,https://cdn.soccerwiki.org/images/player/99675.png
+99726,Nya Kirby,2000-01-31,174,66,right,brown,https://cdn.soccerwiki.org/images/player/99726.png
+99728,James Garner,2001-03-13,182,75,right,white,https://cdn.soccerwiki.org/images/player/99728.png
+99739,Dominic Revan,2000-09-19,180,75,right,dark brown,https://cdn.soccerwiki.org/images/player/99739.png
+99829,Ian Poveda,2000-02-09,167,61,left,olive,https://cdn.soccerwiki.org/images/player/99829.png
+99830,Felix Nmecha,2000-10-10,183,72,right,brown,https://cdn.soccerwiki.org/images/player/99830.png
+99908,Mateusz Bogusz,2001-08-22,175,68,right,pale,https://cdn.soccerwiki.org/images/player/99908.png
+100025,Leonardo Campana,2000-07-24,180,70,left,olive,https://cdn.soccerwiki.org/images/player/100025.png
+100043,Karlo Ziger,2001-05-11,186,82,right,white,https://cdn.soccerwiki.org/images/player/100043.png
+100088,Leif Davis,1999-12-31,177,67,left,white,https://cdn.soccerwiki.org/images/player/100088.png
+100107,Jacob Ramsey,2001-05-28,180,72,right,brown,https://cdn.soccerwiki.org/images/player/100107.png
+100194,Ben Johnson,2000-01-24,184,75,right,dark brown,https://cdn.soccerwiki.org/images/player/100194.png
+100255,Brandon Williams,2000-09-03,176,70,right,white,https://cdn.soccerwiki.org/images/player/100255.png
+100306,Folarin Balogun,2001-07-03,179,70,right,dark brown,https://cdn.soccerwiki.org/images/player/100306.png
+100497,Fabio Silva,2002-07-19,185,75,right,white,https://cdn.soccerwiki.org/images/player/100497.png
+100579,Crysencio Summerville,2001-10-30,174,61,right,dark brown,https://cdn.soccerwiki.org/images/player/100579.png
+100768,Gabriel Martinelli,2001-06-18,180,75,right,olive,https://cdn.soccerwiki.org/images/player/100768.png
+100840,Harvey Elliott,2003-04-04,170,67,left,white,https://cdn.soccerwiki.org/images/player/100840.png
+101143,Mark Travers,1999-05-18,191,82,right,white,https://cdn.soccerwiki.org/images/player/101143.png
+101392,Isaac Christie-Davies,1997-10-18,188,75,right,brown,https://cdn.soccerwiki.org/images/player/101392.png
+101425,Richard Nartey,1998-09-06,183,75,right,brown,https://cdn.soccerwiki.org/images/player/101425.png
+101493,Louie Barry,2003-06-21,180,70,right,white,https://cdn.soccerwiki.org/images/player/101493.png
+101591,Adrian Bernabe,2001-05-26,170,66,left,olive,https://cdn.soccerwiki.org/images/player/101591.png
+101649,Yasser Larouci,2001-01-01,177,72,left,dark brown,https://cdn.soccerwiki.org/images/player/101649.png
+101658,Troy Parrott,2002-02-04,185,72,right,white,https://cdn.soccerwiki.org/images/player/101658.png
+101784,Conor Gallagher,2000-02-06,182,73,right,white,https://cdn.soccerwiki.org/images/player/101784.png
+101949,Joe Gelhardt,2002-05-04,180,67,left,white,https://cdn.soccerwiki.org/images/player/101949.png
+102216,Elia Caprile,2001-08-25,185,73,right,olive,https://cdn.soccerwiki.org/images/player/102216.png
+102266,Mohammed Salisu,1999-04-17,191,82,left,black,https://cdn.soccerwiki.org/images/player/102266.png
+102407,Max Sanders,1999-01-04,175,70,right,white,https://cdn.soccerwiki.org/images/player/102407.png
+102524,Marc Guehi,2000-07-13,182,75,right,dark brown,https://cdn.soccerwiki.org/images/player/102524.png
+102767,Taylor Harwood-Bellis,2002-01-30,188,73,right,white,https://cdn.soccerwiki.org/images/player/102767.png
+102799,Alpha Dionkou,2001-10-10,184,75,right,black,https://cdn.soccerwiki.org/images/player/102799.png
+102803,Frederik Alves,1999-11-08,189,84,right,brown,https://cdn.soccerwiki.org/images/player/102803.png
+102834,Haydon Roberts,2002-05-10,182,73,left,brown,https://cdn.soccerwiki.org/images/player/102834.png
+102836,Teddy Jenks,2002-03-12,180,73,right,white,https://cdn.soccerwiki.org/images/player/102836.png
+102838,Alex Cochrane,2000-04-21,175,70,left,pale,https://cdn.soccerwiki.org/images/player/102838.png
+102841,Faustino Anjorin,2001-11-23,186,75,right,brown,https://cdn.soccerwiki.org/images/player/102841.png
+102842,Jamie Cumming,1999-09-04,186,79,right,white,https://cdn.soccerwiki.org/images/player/102842.png
+102844,Leighton Clarkson,2001-10-19,178,74,right,white,https://cdn.soccerwiki.org/images/player/102844.png
+102845,Conor Coventry,2000-03-25,177,74,right,white,https://cdn.soccerwiki.org/images/player/102845.png
+102848,Dion Sanderson,1999-12-15,188,78,right,dark brown,https://cdn.soccerwiki.org/images/player/102848.png
+102857,Ferreira Vitinha,2000-02-11,172,65,right,olive,https://cdn.soccerwiki.org/images/player/102857.png
+102918,Nathan Ferguson,2000-10-06,180,75,right,dark brown,https://cdn.soccerwiki.org/images/player/102918.png
+102973,Matty Longstaff,2000-03-21,171,60,right,pale,https://cdn.soccerwiki.org/images/player/102973.png
+103111,Ethan Galbraith,2001-05-11,179,71,right,white,https://cdn.soccerwiki.org/images/player/103111.png
+103152,Ben Chrisene,2004-01-12,183,80,left,brown,https://cdn.soccerwiki.org/images/player/103152.png
+103202,Ethan Laird,2001-08-05,177,70,right,dark brown,https://cdn.soccerwiki.org/images/player/103202.png
+103252,Amad Diallo,2002-07-11,173,72,left,dark brown,https://cdn.soccerwiki.org/images/player/103252.png
+103279,Tommy Doyle,2001-10-17,172,75,right,white,https://cdn.soccerwiki.org/images/player/103279.png
+103280,Jake Vokins,2000-03-17,180,70,left,white,https://cdn.soccerwiki.org/images/player/103280.png
+103291,Neco Williams,2001-04-13,183,72,right,white,https://cdn.soccerwiki.org/images/player/103291.png
+103403,Jarrad Branthwaite,2002-06-27,195,87,left,white,https://cdn.soccerwiki.org/images/player/103403.png
+103686,Largie Ramazani,2001-02-27,167,60,right,dark brown,https://cdn.soccerwiki.org/images/player/103686.png
+103690,Teden Mengi,2002-04-30,186,76,right,dark brown,https://cdn.soccerwiki.org/images/player/103690.png
+103706,Wesley Fofana,2000-12-17,190,76,right,brown,https://cdn.soccerwiki.org/images/player/103706.png
+103709,Anthony Gomez Mancini,2001-04-06,180,70,left,white,https://cdn.soccerwiki.org/images/player/103709.png
+103717,Oliver Casey,2000-10-14,188,80,right,white,https://cdn.soccerwiki.org/images/player/103717.png
+103718,Brandon Austin,1999-01-08,188,82,right,brown,https://cdn.soccerwiki.org/images/player/103718.png
+103734,Owen Otasowie,2001-01-06,183,82,right,dark brown,https://cdn.soccerwiki.org/images/player/103734.png
+103770,Vontae Daley-Campbell,2001-04-02,183,75,right,brown,https://cdn.soccerwiki.org/images/player/103770.png
+103771,Facundo Pellistri,2001-12-20,174,65,right,white,https://cdn.soccerwiki.org/images/player/103771.png
+103794,Adnan Maric,1997-02-17,181,76,right,white,https://cdn.soccerwiki.org/images/player/103794.png
+103795,Adam Idah,2001-03-11,190,83,right,brown,https://cdn.soccerwiki.org/images/player/103795.png
+103806,Indiana Vassilev,2001-02-16,175,72,left,white,https://cdn.soccerwiki.org/images/player/103806.png
+103807,Brandon Pierrick,2001-12-10,180,70,right,dark brown,https://cdn.soccerwiki.org/images/player/103807.png
+103811,Robbie Gotts,1999-11-09,177,70,right,white,https://cdn.soccerwiki.org/images/player/103811.png
+103815,Anthony Driscoll-Glennon,1999-11-26,181,73,left,white,https://cdn.soccerwiki.org/images/player/103815.png
+103866,Sam Woods,1998-09-11,187,76,right,white,https://cdn.soccerwiki.org/images/player/103866.png
+103884,Kiernan Dewsbury-Hall,1998-09-06,180,75,left,white,https://cdn.soccerwiki.org/images/player/103884.png
+103906,Kayne Ramsay,2000-10-10,178,66,right,dark brown,https://cdn.soccerwiki.org/images/player/103906.png
+103917,Benny Ashley-Seal,1998-11-21,185,80,right,dark brown,https://cdn.soccerwiki.org/images/player/103917.png
+103925,Callum Slattery,1999-02-08,175,70,right,white,https://cdn.soccerwiki.org/images/player/103925.png
+103964,Will Smallbone,2000-02-21,183,71,right,white,https://cdn.soccerwiki.org/images/player/103964.png
+104131,Jeremy Ngakia,2000-09-07,184,80,right,dark brown,https://cdn.soccerwiki.org/images/player/104131.png
+104154,Josh Benson,1999-12-05,174,70,right,white,https://cdn.soccerwiki.org/images/player/104154.png
+104266,Moises Caicedo,2001-11-02,178,73,right,dark brown,https://cdn.soccerwiki.org/images/player/104266.png
+104685,Harvey White,2001-09-19,181,74,left,white,https://cdn.soccerwiki.org/images/player/104685.png
+104788,Niels Nkounkou,2000-11-01,184,75,left,dark brown,https://cdn.soccerwiki.org/images/player/104788.png
+104836,Luke Thomas,2001-06-10,177,72,left,white,https://cdn.soccerwiki.org/images/player/104836.png
+104940,Lukas Jensen,1999-03-18,199,92,right,white,https://cdn.soccerwiki.org/images/player/104940.png
+104941,Bobby Thomas,2001-01-30,186,80,right,white,https://cdn.soccerwiki.org/images/player/104941.png
+104942,Billy Koumetio,2002-11-14,195,85,left,dark brown,https://cdn.soccerwiki.org/images/player/104942.png
+105338,Tyrick Mitchell,1999-09-01,175,68,left,dark brown,https://cdn.soccerwiki.org/images/player/105338.png
+105344,Nathan Tella,1999-07-05,173,70,right,dark brown,https://cdn.soccerwiki.org/images/player/105344.png
+105345,Sylvester Jasper,2001-09-13,180,65,right,brown,https://cdn.soccerwiki.org/images/player/105345.png
+105462,Charlie Cresswell,2002-08-17,190,75,right,white,https://cdn.soccerwiki.org/images/player/105462.png
+105624,Liam Delap,2003-02-08,186,78,right,white,https://cdn.soccerwiki.org/images/player/105624.png
+105635,Rhys Williams,2001-02-03,196,82,right,brown,https://cdn.soccerwiki.org/images/player/105635.png
+105942,Cole Palmer,2002-05-06,185,76,left,white,https://cdn.soccerwiki.org/images/player/105942.png
+105943,Reda Khadra,2001-07-04,176,70,right,olive,https://cdn.soccerwiki.org/images/player/105943.png
+106540,Callum Roberts,1997-04-14,173,65,left,white,https://cdn.soccerwiki.org/images/player/106540.png
+106991,Carney Chukwuemeka,2003-10-20,185,70,both,dark brown,https://cdn.soccerwiki.org/images/player/106991.png
+107351,Jaden Philogene-Bidace,2002-02-08,176,75,right,dark brown,https://cdn.soccerwiki.org/images/player/107351.png
+107592,Kaine Kesler,2002-10-23,175,62,right,brown,https://cdn.soccerwiki.org/images/player/107592.png
+107602,Dane Scarlett,2004-03-24,182,75,right,brown,https://cdn.soccerwiki.org/images/player/107602.png
+107818,Miguel Azeez,2002-09-20,175,65,right,dark brown,https://cdn.soccerwiki.org/images/player/107818.png
+107890,Elliot Anderson,2002-11-06,179,72,both,white,https://cdn.soccerwiki.org/images/player/107890.png
+108246,Antwoine Hackford,2004-03-20,180,70,right,brown,https://cdn.soccerwiki.org/images/player/108246.png
+108257,Dan N'Lundulu,1999-02-05,185,75,right,dark brown,https://cdn.soccerwiki.org/images/player/108257.png
+108376,Alfie Devine,2004-08-01,182,74,right,white,https://cdn.soccerwiki.org/images/player/108376.png
+108578,Thierry Small,2004-08-01,180,75,left,dark brown,https://cdn.soccerwiki.org/images/player/108578.png
+108579,Jamal Baptiste,2003-11-11,182,75,right,dark brown,https://cdn.soccerwiki.org/images/player/108579.png
+108661,Caleb Watts,2002-01-16,173,75,right,brown,https://cdn.soccerwiki.org/images/player/108661.png
+108780,Alexandre Jankewitz,2001-12-25,181,75,right,dark brown,https://cdn.soccerwiki.org/images/player/108780.png
+108781,Allan Tchaptchet,2001-12-21,188,80,right,dark brown,https://cdn.soccerwiki.org/images/player/108781.png
+108873,Ademipo Odubeko,2002-10-21,182,75,right,dark brown,https://cdn.soccerwiki.org/images/player/108873.png
+108969,Niall Huggins,2000-12-18,173,68,right,white,https://cdn.soccerwiki.org/images/player/108969.png
+109123,Shola Shoretire,2004-02-02,171,70,right,brown,https://cdn.soccerwiki.org/images/player/109123.png
+109215,Marcel Lavinier,2000-12-16,185,73,right,brown,https://cdn.soccerwiki.org/images/player/109215.png
+109216,Nile John,2003-03-06,176,62,right,dark brown,https://cdn.soccerwiki.org/images/player/109216.png
+109276,Sidnei Tavares,2001-09-29,188,76,right,dark brown,https://cdn.soccerwiki.org/images/player/109276.png
+109407,Lewis Richardson,2003-02-07,179,75,right,white,https://cdn.soccerwiki.org/images/player/109407.png
+109702,Theo Corbeanu,2002-05-17,190,77,right,white,https://cdn.soccerwiki.org/images/player/109702.png
+109831,Khanya Leshabela,1999-09-18,175,72,right,dark brown,https://cdn.soccerwiki.org/images/player/109831.png
+110059,Hannibal Mejbri,2003-01-21,177,76,right,white,https://cdn.soccerwiki.org/images/player/110059.png
+110399,Iliman Ndiaye,2000-03-06,180,68,right,brown,https://cdn.soccerwiki.org/images/player/110399.png
+110602,Anthony Elanga,2002-04-27,178,75,right,dark brown,https://cdn.soccerwiki.org/images/player/110602.png
+110756,Callum Rowe,1999-09-02,180,76,right,brown,https://cdn.soccerwiki.org/images/player/110756.png
+112585,Daniel Jebbison,2003-07-11,190,80,right,brown,https://cdn.soccerwiki.org/images/player/112585.png
+113517,Fabio Carvalho,2002-08-30,170,65,right,brown,https://cdn.soccerwiki.org/images/player/113517.png
+113967,Will Fish,2003-02-17,185,73,right,white,https://cdn.soccerwiki.org/images/player/113967.png
+114313,Brad Young,2003-01-06,184,75,right,white,https://cdn.soccerwiki.org/images/player/114313.png
+114450,Arjan Raikhy,2002-10-20,178,74,right,brown,https://cdn.soccerwiki.org/images/player/114450.png
+114676,Mungo Bridge,2000-09-12,188,81,left,brown,https://cdn.soccerwiki.org/images/player/114676.png
+114700,Tyrese Francois,2000-07-16,170,60,left,dark brown,https://cdn.soccerwiki.org/images/player/114700.png
+114878,Femi Seriki,2002-04-28,182,76,right,dark brown,https://cdn.soccerwiki.org/images/player/114878.png
+115224,Karl Hein,2002-04-13,193,82,right,white,https://cdn.soccerwiki.org/images/player/115224.png
+116339,Lamare Bogarde,2004-01-05,183,75,right,black,https://cdn.soccerwiki.org/images/player/116339.png
+117264,Harrison Sohna,2002-07-01,178,73,right,brown,https://cdn.soccerwiki.org/images/player/117264.png
+117654,Sil Swinkels,2004-01-06,190,72,left,white,https://cdn.soccerwiki.org/images/player/117654.png
+117887,Ákos Onódi,2001-09-02,194,80,right,white,
+118060,Tyler Onyango,2003-03-04,196,75,right,olive,https://cdn.soccerwiki.org/images/player/118060.png
+118062,Harrison Ashby,2001-11-14,180,75,right,white,https://cdn.soccerwiki.org/images/player/118062.png
+119654,Hayden Lindley,2002-09-02,182,68,right,white,https://cdn.soccerwiki.org/images/player/119654.png
+121080,Zak Brunt,2001-11-17,173,67,right,white,https://cdn.soccerwiki.org/images/player/121080.png
+124463,Kyron Gordon,2002-05-24,184,70,right,olive,https://cdn.soccerwiki.org/images/player/124463.png
+124492,Teddy Rowe,2003-10-17,182,73,right,white,https://cdn.soccerwiki.org/images/player/124492.png
+124848,Emmanuel Longelo,2000-12-27,184,77,left,dark brown,https://cdn.soccerwiki.org/images/player/124848.png
+125011,Kgaogelo Chauke,2003-01-08,177,65,right,dark brown,https://cdn.soccerwiki.org/images/player/125011.png
+125060,Jack Jenkins,2001-11-26,190,75,right,white,https://cdn.soccerwiki.org/images/player/125060.png
+126094,Ben Cottrell,2001-10-31,166,59,left,white,https://cdn.soccerwiki.org/images/player/126094.png
+128186,Ryan Finnigan,2003-09-23,178,69,right,white,https://cdn.soccerwiki.org/images/player/128186.png
+137019,Mamadou Sylla,2003-01-26,179,79,right,dark brown,

@@ -1,0 +1,57 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+105470,Alisson,Goalkeeper,1992-10-02,Brazil,,Liverpool,31,193,right,2018-07-19,72000000
+50219,Simon Mignolet,Goalkeeper,1988-03-06,Belgium,,Liverpool,31,193,right,2013-07-01,8000000
+71271,Adrián,Goalkeeper,1987-01-03,Spain,,Liverpool,31,190,right,2019-08-05,4000000
+85864,Loris Karius,Goalkeeper,1993-06-22,Germany,,Liverpool,31,191,right,2016-07-01,3200000
+340918,Caoimhín Kelleher,Goalkeeper,1998-11-23,Ireland,,Liverpool,31,188,right,2019-07-01,900000
+14044,Andy Lonergan,Goalkeeper,1983-10-19,England,,Liverpool,31,193,left,2019-08-12,250000
+486604,Vitezslav Jaros,Goalkeeper,2001-07-23,Czech Republic,,Liverpool,31,190,right,2022-07-01,0
+505046,Ben Winterbottom,Goalkeeper,2001-07-16,England,,Liverpool,31,,,,0
+139208,Virgil van Dijk,Centre-Back,1991-07-08,Netherlands,Suriname,Liverpool,31,195,right,2018-01-01,80000000
+256178,Joe Gomez,Centre-Back,1997-05-23,England,The Gambia,Liverpool,31,188,right,2015-07-01,33500000
+82105,Joel Matip,Centre-Back,1991-08-08,Cameroon,Germany,Liverpool,31,195,right,2016-07-01,32000000
+37838,Dejan Lovren,Centre-Back,1989-07-05,Croatia,,Liverpool,31,188,right,2014-07-27,16000000
+541231,Sepp van den Berg,Centre-Back,2001-12-20,Netherlands,,Liverpool,31,192,right,2019-07-01,1800000
+371814,Nat Phillips,Centre-Back,1997-03-21,England,,Liverpool,31,190,right,2019-07-01,800000
+546194,Tom Clayton,Centre-Back,2000-12-27,Scotland,England,Liverpool,31,187,left,,0
+554250,Morgan Boyes,Centre-Back,2001-04-22,Wales,England,Liverpool,31,189,left,,0
+696324,Billy Koumetio,Centre-Back,2002-11-14,France,Cameroon,Liverpool,31,195,left,,0
+234803,Andrew Robertson,Left-Back,1994-03-11,Scotland,,Liverpool,31,178,left,2017-07-21,64000000
+554251,Yasser Larouci,Left-Back,2001-01-01,Algeria,France,Liverpool,31,176,left,,1800000
+344579,Tony Gallacher,Left-Back,1999-07-23,Scotland,,Liverpool,31,173,left,,250000
+347481,Adam Lewis,Left-Back,1999-11-08,England,,Liverpool,31,175,left,,0
+618495,James Norris,Left-Back,2003-04-04,England,,Liverpool,31,172,left,,0
+314353,Trent Alexander-Arnold,Right-Back,1998-10-07,England,,Liverpool,31,175,right,2016-07-01,99000000
+85177,Nathaniel Clyne,Right-Back,1991-04-05,England,Grenada,Liverpool,31,175,right,2015-07-01,8000000
+485583,Ki-Jana Hoever,Right-Back,2002-01-18,Netherlands,Suriname,Liverpool,31,183,right,,3600000
+503680,Neco Williams,Right-Back,2001-04-13,Wales,,Liverpool,31,183,right,2020-01-01,0
+225693,Fabinho,Defensive Midfield,1993-10-23,Brazil,,Liverpool,31,188,right,2018-07-01,56000000
+242273,Pedro Chirivella,Defensive Midfield,1997-05-23,Spain,,Liverpool,31,178,right,,650000
+49499,Georginio Wijnaldum,Central Midfield,1990-11-11,Netherlands,Suriname,Liverpool,31,175,right,2016-07-22,40000000
+302215,Naby Keïta,Central Midfield,1995-02-10,Guinea,,Liverpool,31,172,right,2018-07-01,33500000
+61651,Jordan Henderson,Central Midfield,1990-06-17,England,,Liverpool,31,182,right,2011-07-01,28000000
+143424,Alex Oxlade-Chamberlain,Central Midfield,1993-08-15,England,,Liverpool,31,180,right,2017-08-31,28000000
+3333,James Milner,Central Midfield,1986-01-04,England,,Liverpool,31,175,right,2015-07-01,6500000
+565822,Harvey Elliott,Central Midfield,2003-04-04,England,,Liverpool,31,170,left,2021-07-01,3600000
+433188,Curtis Jones,Central Midfield,2001-01-30,England,,Liverpool,31,185,right,2020-07-01,1800000
+314253,Herbie Kane,Central Midfield,1998-11-23,England,,Liverpool,31,175,right,,250000
+433180,Elijah Dixon-Bonner,Central Midfield,2001-01-01,England,,Liverpool,31,,right,,0
+565420,Jake Cain,Central Midfield,2001-09-02,England,,Liverpool,31,176,right,,0
+655990,Tom Hill,Central Midfield,2002-10-13,Wales,Ireland,Liverpool,31,190,right,,0
+565419,Jack Bearne,Left Midfield,2001-09-15,England,,Liverpool,31,174,left,,0
+86792,Xherdan Shaqiri,Attacking Midfield,1991-10-10,Switzerland,Kosovo,Liverpool,31,169,left,2018-07-13,16000000
+43530,Adam Lallana,Attacking Midfield,1988-05-10,England,,Liverpool,31,172,both,2014-07-01,9500000
+344015,Ben Woodburn,Attacking Midfield,1999-10-15,Wales,England,Liverpool,31,174,right,2017-01-01,4500000
+264660,Isaac Christie-Davies,Attacking Midfield,1997-10-18,Wales,England,Liverpool,31,188,right,,250000
+470606,Leighton Clarkson,Attacking Midfield,2001-10-19,England,,Liverpool,31,,right,,0
+200512,Sadio Mané,Left Winger,1992-04-10,Senegal,,Liverpool,31,174,right,2016-07-01,120000000
+165793,Takumi Minamino,Left Winger,1995-01-16,Japan,,Liverpool,31,172,right,2020-01-01,10000000
+487417,Liam Millar,Left Winger,1999-09-27,Canada,England,Liverpool,31,181,right,,0
+148455,Mohamed Salah,Right Winger,1992-06-15,Egypt,,Liverpool,31,175,left,2017-07-01,120000000
+236510,Sheyi Ojo,Right Winger,1997-06-19,England,Nigeria,Liverpool,31,179,left,2015-07-07,1600000
+433182,Luis Longstaff,Right Winger,2001-02-24,England,,Liverpool,31,167,left,,0
+131789,Roberto Firmino,Centre-Forward,1991-10-02,Brazil,,Liverpool,31,181,right,2015-07-01,72000000
+148368,Divock Origi,Centre-Forward,1995-04-18,Belgium,Kenya,Liverpool,31,189,right,2014-07-29,16000000
+406560,Rhian Brewster,Centre-Forward,2000-04-01,England,Barbados,Liverpool,31,180,right,,5400000
+382555,Joe Hardy,Centre-Forward,1998-09-26,England,,Liverpool,31,170,right,,0
+580801,Layton Stewart,Centre-Forward,2002-09-03,England,,Liverpool,31,180,,,0

@@ -1,0 +1,36 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+59377,David de Gea,Goalkeeper,1990-11-07,Spain,,Manchester United,985,192,right,2011-07-01,70000000
+30690,Sergio Romero,Goalkeeper,1987-02-22,Argentina,Italy,Manchester United,985,192,right,2015-07-27,5000000
+110864,Sam Johnstone,Goalkeeper,1993-03-25,England,,Manchester United,985,193,right,2011-07-01,2500000
+192611,Joel Pereira,Goalkeeper,1996-06-28,Portugal,Switzerland,Manchester United,985,189,right,2017-07-01,1000000
+286384,Eric Bailly,Centre-Back,1994-04-12,Cote d'Ivoire,,Manchester United,985,187,right,2016-07-01,35000000
+184573,Victor Lindelöf,Centre-Back,1994-07-17,Sweden,,Manchester United,985,187,right,2017-07-01,25000000
+117996,Phil Jones,Centre-Back,1992-02-21,England,,Manchester United,985,185,right,2011-07-01,20000000
+93176,Marcos Rojo,Centre-Back,1990-03-20,Argentina,,Manchester United,985,186,left,2014-08-20,18000000
+103427,Chris Smalling,Centre-Back,1989-11-22,England,Jamaica,Manchester United,985,194,right,2010-07-01,18000000
+12282,Daley Blind,Centre-Back,1990-03-09,Netherlands,England,Manchester United,985,180,left,2014-09-01,18000000
+183288,Luke Shaw,Left-Back,1995-07-12,England,,Manchester United,985,178,left,2014-07-01,15000000
+14086,Ashley Young,Left-Back,1985-07-09,England,Jamaica,Manchester United,985,175,both,2011-07-01,7000000
+258879,Cameron Borthwick-Jackson,Left-Back,1997-02-02,England,,Manchester United,985,190,left,2018-07-01,3000000
+54906,Matteo Darmian,Right-Back,1989-12-02,Italy,,Manchester United,985,183,right,2015-07-11,10000000
+33544,Antonio Valencia,Right-Back,1985-08-04,Ecuador,,Manchester United,985,180,right,2009-07-01,8000000
+315131,Timothy Fosu-Mensah,Right-Back,1998-01-02,Netherlands,Ghana,Manchester United,985,185,right,2016-01-01,7000000
+342046,Axel Tuanzebe,Right-Back,1997-11-14,DR Congo,England,Manchester United,985,185,right,2017-01-01,1000000
+74683,Nemanja Matic,Defensive Midfield,1988-08-01,Serbia,Slovakia,Manchester United,985,194,left,2017-07-31,40000000
+3878,Michael Carrick,Defensive Midfield,1981-07-28,England,,Manchester United,985,189,right,2006-07-31,1000000
+122153,Paul Pogba,Central Midfield,1993-03-15,France,Guinea,Manchester United,985,191,both,2016-08-09,90000000
+55735,Henrikh Mkhitaryan,Central Midfield,1989-01-21,Armenia,,Manchester United,985,177,both,2016-07-06,35000000
+99343,Ander Herrera,Central Midfield,1989-08-14,Spain,,Manchester United,985,182,right,2014-07-01,30000000
+39679,Marouane Fellaini,Central Midfield,1987-11-22,Belgium,Morocco,Manchester United,985,194,right,2013-09-02,12000000
+315969,Scott McTominay,Central Midfield,1996-12-08,Scotland,England,Manchester United,985,191,right,2017-07-01,7000000
+396286,Ethan Hamilton,Central Midfield,1998-10-18,Scotland,,Manchester United,985,187,left,,0
+141660,Jesse Lingard,Attacking Midfield,1992-12-15,England,,Manchester United,985,174,right,2014-07-01,35000000
+44068,Juan Mata,Attacking Midfield,1988-04-28,Spain,,Manchester United,985,170,left,2014-01-24,30000000
+392770,Angel Gomes,Attacking Midfield,2000-08-31,England,Portugal,Manchester United,985,166,right,2019-07-01,0
+258923,Marcus Rashford,Left Winger,1997-10-31,England,St. Kitts & Nevis,Manchester United,985,185,right,2016-01-01,65000000
+96341,Romelu Lukaku,Centre-Forward,1993-05-13,Belgium,DR Congo,Manchester United,985,191,left,2017-07-10,90000000
+40433,Alexis Sánchez,Centre-Forward,1988-12-19,Chile,,Manchester United,985,169,right,2018-01-22,70000000
+182877,Anthony Martial,Centre-Forward,1995-12-05,France,Guadeloupe,Manchester United,985,181,right,2015-09-01,65000000
+3332,Wayne Rooney,Centre-Forward,1985-10-24,England,,Manchester United,985,176,right,2004-08-31,10000000
+3455,Zlatan Ibrahimovic,Centre-Forward,1981-10-03,Sweden,Bosnia-Herzegovina,Manchester United,985,195,right,2016-07-01,4000000
+214104,James Wilson,Centre-Forward,1995-12-01,England,,Manchester United,985,183,left,2014-07-01,2000000

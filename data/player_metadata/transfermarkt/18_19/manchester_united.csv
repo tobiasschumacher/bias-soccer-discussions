@@ -1,0 +1,37 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+59377,David de Gea,Goalkeeper,1990-11-07,Spain,,Manchester United,985,192,right,2011-07-01,65000000
+30690,Sergio Romero,Goalkeeper,1987-02-22,Argentina,Italy,Manchester United,985,192,right,2015-07-27,3500000
+192611,Joel Pereira,Goalkeeper,1996-06-28,Portugal,Switzerland,Manchester United,985,189,right,2017-07-01,850000
+13460,Lee Grant,Goalkeeper,1983-01-27,England,,Manchester United,985,193,right,2018-07-03,750000
+184573,Victor Lindelöf,Centre-Back,1994-07-17,Sweden,,Manchester United,985,187,right,2017-07-01,35000000
+286384,Eric Bailly,Centre-Back,1994-04-12,Cote d'Ivoire,,Manchester United,985,187,right,2016-07-01,25000000
+117996,Phil Jones,Centre-Back,1992-02-21,England,,Manchester United,985,185,right,2011-07-01,20000000
+103427,Chris Smalling,Centre-Back,1989-11-22,England,Jamaica,Manchester United,985,194,right,2010-07-01,20000000
+93176,Marcos Rojo,Centre-Back,1990-03-20,Argentina,,Manchester United,985,186,left,2014-08-20,12000000
+183288,Luke Shaw,Left-Back,1995-07-12,England,,Manchester United,985,178,left,2014-07-01,30000000
+14086,Ashley Young,Left-Back,1985-07-09,England,Jamaica,Manchester United,985,175,both,2011-07-01,5000000
+258879,Cameron Borthwick-Jackson,Left-Back,1997-02-02,England,,Manchester United,985,190,left,2018-07-01,1000000
+507700,Brandon Williams,Left-Back,2000-09-03,England,,Manchester United,985,180,right,2019-07-01,0
+357147,Diogo Dalot,Right-Back,1999-03-18,Portugal,,Manchester United,985,183,right,2018-07-01,20000000
+54906,Matteo Darmian,Right-Back,1989-12-02,Italy,,Manchester United,985,183,right,2015-07-11,10000000
+315131,Timothy Fosu-Mensah,Right-Back,1998-01-02,Netherlands,Ghana,Manchester United,985,185,right,2016-01-01,7000000
+342046,Axel Tuanzebe,Right-Back,1997-11-14,DR Congo,England,Manchester United,985,185,right,2017-01-01,7000000
+33544,Antonio Valencia,Right-Back,1985-08-04,Ecuador,,Manchester United,985,180,right,2009-07-01,5000000
+74683,Nemanja Matic,Defensive Midfield,1988-08-01,Serbia,Slovakia,Manchester United,985,194,left,2017-07-31,30000000
+505219,James Garner,Defensive Midfield,2001-03-13,England,,Manchester United,985,182,right,2020-07-01,0
+122153,Paul Pogba,Central Midfield,1993-03-15,France,Guinea,Manchester United,985,191,both,2016-08-09,100000000
+191614,Fred,Central Midfield,1993-03-05,Brazil,,Manchester United,985,169,both,2018-07-01,30000000
+99343,Ander Herrera,Central Midfield,1989-08-14,Spain,,Manchester United,985,182,right,2014-07-01,25000000
+39679,Marouane Fellaini,Central Midfield,1987-11-22,Belgium,Morocco,Manchester United,985,194,right,2013-09-02,12000000
+315969,Scott McTominay,Central Midfield,1996-12-08,Scotland,England,Manchester United,985,191,right,2017-07-01,12000000
+141660,Jesse Lingard,Attacking Midfield,1992-12-15,England,,Manchester United,985,174,right,2014-07-01,40000000
+44068,Juan Mata,Attacking Midfield,1988-04-28,Spain,,Manchester United,985,170,left,2014-01-24,20000000
+203394,Andreas Pereira,Attacking Midfield,1996-01-01,Brazil,Belgium,Manchester United,985,178,right,2015-07-01,10000000
+392770,Angel Gomes,Attacking Midfield,2000-08-31,England,Portugal,Manchester United,985,166,right,2019-07-01,0
+258923,Marcus Rashford,Left Winger,1997-10-31,England,St. Kitts & Nevis,Manchester United,985,185,right,2016-01-01,80000000
+344830,Tahith Chong,Right Winger,1999-12-04,Netherlands,Curacao,Manchester United,985,185,left,2019-07-01,0
+532826,Mason Greenwood,Right Winger,2001-10-01,England,,Manchester United,985,181,both,2019-07-01,0
+96341,Romelu Lukaku,Centre-Forward,1993-05-13,Belgium,DR Congo,Manchester United,985,191,left,2017-07-10,75000000
+182877,Anthony Martial,Centre-Forward,1995-12-05,France,Guadeloupe,Manchester United,985,181,right,2015-09-01,60000000
+40433,Alexis Sánchez,Centre-Forward,1988-12-19,Chile,,Manchester United,985,169,right,2018-01-22,35000000
+214104,James Wilson,Centre-Forward,1995-12-01,England,,Manchester United,985,183,left,2014-07-01,1500000

@@ -1,0 +1,34 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+207302,Sergio Rico,Goalkeeper,1993-09-01,Spain,,Fulham,931,196,right,2018-08-09,12000000
+116648,Marcus Bettinelli,Goalkeeper,1992-05-24,England,Italy,Fulham,931,193,right,2012-07-01,4000000
+45882,Fabri,Goalkeeper,1987-12-31,Spain,Uruguay,Fulham,931,184,,2018-07-24,4000000
+287431,Alfie Mawson,Centre-Back,1994-01-19,England,,Fulham,931,189,right,2018-08-02,15000000
+215118,Calum Chambers,Centre-Back,1995-01-20,England,,Fulham,931,182,right,2018-08-07,14000000
+60558,Maxime Le Marchand,Centre-Back,1989-10-11,France,,Fulham,931,185,left,2018-07-12,5000000
+145466,Tim Ream,Centre-Back,1987-10-05,United States,,Fulham,931,186,left,2015-08-20,4000000
+142022,Marcelo Djaló,Centre-Back,1993-10-08,Guinea-Bissau,Spain,Fulham,931,193,right,2017-07-03,500000
+392775,Ryan Sessegnon,Left-Back,2000-05-18,England,,Fulham,931,178,left,2024-07-26,35000000
+194460,Joe Bryan,Left-Back,1993-09-17,England,,Fulham,931,170,left,2018-08-09,6000000
+315131,Timothy Fosu-Mensah,Right-Back,1998-01-02,Netherlands,Ghana,Fulham,931,185,right,2018-08-09,7000000
+158623,Cyrus Christie,Right-Back,1992-09-30,Ireland,England,Fulham,931,188,right,2018-01-31,3500000
+59641,Denis Odoi,Right-Back,1988-05-27,Ghana,Belgium,Fulham,931,178,right,2016-07-14,2500000
+406558,Steven Sessegnon,Right-Back,2000-05-18,England,,Fulham,931,175,right,2019-07-01,0
+178614,Jean Michaël Seri,Defensive Midfield,1991-07-19,Cote d'Ivoire,,Fulham,931,168,right,2018-07-12,25000000
+42234,Håvard Nordtveit,Defensive Midfield,1990-06-21,Norway,,Fulham,931,188,right,2019-01-31,4000000
+36529,Kevin McDonald,Defensive Midfield,1988-11-04,Scotland,,Fulham,931,192,right,2016-07-22,3000000
+160380,Ibrahima Cissé,Defensive Midfield,1994-02-28,Guinea,Belgium,Fulham,931,184,right,2017-07-07,1500000
+354361,Frank Anguissa,Central Midfield,1995-11-16,Cameroon,,Fulham,931,184,right,2018-08-09,25000000
+123275,Tom Cairney,Central Midfield,1991-01-20,Scotland,England,Fulham,931,185,left,2015-07-01,15000000
+62008,Stefan Johansen,Central Midfield,1991-01-08,Norway,,Fulham,931,182,left,2016-08-26,4000000
+315762,Luca de la Torre,Central Midfield,1998-05-23,United States,Spain,Fulham,931,177,right,2017-07-01,500000
+406634,Matt O'Riley,Central Midfield,2000-11-21,Denmark,England,Fulham,931,189,left,2019-07-01,0
+565822,Harvey Elliott,Central Midfield,2003-04-04,England,,Fulham,931,170,left,,0
+58205,André Schürrle,Left Winger,1990-11-06,Germany,,Fulham,931,,,2018-07-25,12000000
+16135,Ryan Babel,Left Winger,1986-12-19,Netherlands,Suriname,Fulham,931,185,right,2019-01-15,5000000
+111422,Neeskens Kebano,Left Winger,1992-03-10,DR Congo,France,Fulham,931,170,right,2016-08-26,3000000
+77974,Floyd Ayité,Left Winger,1988-12-15,Togo,France,Fulham,931,175,right,2016-07-01,2500000
+144303,Lazar Markovic,Right Winger,1994-03-02,Serbia,,Fulham,931,175,right,2019-01-31,4000000
+51152,Aleksandar Mitrović,Centre-Forward,1994-09-16,Serbia,,Fulham,931,189,right,2018-07-30,25000000
+214316,Luciano Vietto,Centre-Forward,1993-12-05,Argentina,Italy,Fulham,931,173,right,2018-08-09,7000000
+290951,Aboubakar Kamara,Centre-Forward,1995-03-07,Mauritania,France,Fulham,931,177,right,2017-07-31,2750000
+9335,Rui Fonte,Centre-Forward,1990-04-23,Portugal,,Fulham,931,181,right,2017-08-17,2500000

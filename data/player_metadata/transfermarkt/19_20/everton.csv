@@ -1,0 +1,36 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+130164,Jordan Pickford,Goalkeeper,1994-03-07,England,,Everton,29,185,left,2017-07-01,28000000
+48870,Jonas Lössl,Goalkeeper,1989-02-01,Denmark,,Everton,29,195,right,2019-07-01,3200000
+4311,Maarten Stekelenburg,Goalkeeper,1982-09-22,Netherlands,,Everton,29,197,right,2016-07-01,550000
+329813,João Virgínia,Goalkeeper,1999-10-10,Portugal,,Everton,29,192,left,2020-07-01,150000
+118534,Michael Keane,Centre-Back,1993-01-11,England,Ireland,Everton,29,188,right,2017-07-03,20000000
+289446,Yerry Mina,Centre-Back,1994-09-23,Colombia,,Everton,29,195,right,2018-08-09,20000000
+348623,Mason Holgate,Centre-Back,1996-10-22,Jamaica,England,Everton,29,187,right,2015-08-13,13500000
+91251,Cuco Martina,Centre-Back,1989-09-25,Curacao,Netherlands,Everton,29,185,right,2017-07-17,1200000
+419325,Lewis Gibson,Centre-Back,2000-07-19,England,,Everton,29,185,left,,0
+661053,Jarrad Branthwaite,Centre-Back,2002-06-27,England,,Everton,29,195,left,2020-01-13,0
+126664,Lucas Digne,Left-Back,1993-07-20,France,,Everton,29,178,left,2018-08-01,28000000
+13507,Leighton Baines,Left-Back,1984-12-11,England,,Everton,29,170,left,2007-08-07,1600000
+110860,Luke Garbutt,Left-Back,1993-05-21,England,,Everton,29,180,left,2011-07-01,600000
+161869,Djibril Sidibé,Right-Back,1992-07-29,France,Mali,Everton,29,183,right,2019-08-07,9500000
+68390,Séamus Coleman,Right-Back,1988-10-11,Ireland,,Everton,29,177,right,2009-01-01,9500000
+182894,Jean-Philippe Gbamin,Defensive Midfield,1995-09-25,Cote d'Ivoire,France,Everton,29,186,right,2019-08-02,22500000
+56818,Morgan Schneiderlin,Defensive Midfield,1989-11-08,France,,Everton,29,186,right,2017-01-12,9500000
+93905,Muhamed Besic,Defensive Midfield,1992-09-10,Bosnia-Herzegovina,Germany,Everton,29,180,right,2014-07-28,2400000
+399369,Beni Baningime,Defensive Midfield,1998-09-09,DR Congo,England,Everton,29,178,right,2018-01-01,1300000
+221025,André Gomes,Central Midfield,1993-07-30,Portugal,,Everton,29,190,right,2019-07-01,22500000
+314210,Tom Davies,Central Midfield,1998-06-30,England,,Everton,29,180,right,2017-01-01,16000000
+50362,Fabian Delph,Central Midfield,1989-11-21,England,Guyana,Everton,29,174,left,2019-07-15,12000000
+353147,Dennis Adeniran,Central Midfield,1999-01-02,England,Nigeria,Everton,29,180,right,,250000
+90466,Gylfi Sigurdsson,Attacking Midfield,1989-09-08,Iceland,,Everton,29,186,right,2017-08-16,22500000
+242631,Alex Iwobi,Left Winger,1996-05-03,Nigeria,England,Everton,29,183,right,2019-08-08,25500000
+175169,Bernard,Left Winger,1992-09-08,Brazil,,Everton,29,167,right,2018-08-09,16000000
+75471,Yannick Bolasie,Left Winger,1989-05-24,DR Congo,England,Everton,29,185,right,2016-08-15,4800000
+503733,Anthony Gordon,Left Winger,2001-02-24,England,,Everton,29,183,right,2020-01-01,1300000
+33713,Theo Walcott,Right Winger,1989-03-16,England,,Everton,29,175,both,2018-01-17,12000000
+378710,Richarlison,Centre-Forward,1997-05-10,Brazil,,Everton,29,184,right,2018-07-24,52000000
+364135,Moise Kean,Centre-Forward,2000-02-28,Italy,Cote d'Ivoire,Everton,29,183,right,2019-08-04,25000000
+306024,Dominic Calvert-Lewin,Centre-Forward,1997-03-16,England,,Everton,29,189,right,2016-08-31,24000000
+45671,Cenk Tosun,Centre-Forward,1991-06-07,Türkiye,Germany,Everton,29,183,right,2018-01-05,12000000
+209781,Oumar Niasse,Centre-Forward,1990-04-18,Senegal,,Everton,29,182,right,2016-02-01,3200000
+511550,Ellis Simms,Centre-Forward,2001-01-05,England,,Everton,29,191,right,2022-07-01,0

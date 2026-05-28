@@ -1,0 +1,2 @@
+In the following social media comment about a soccer game, is the term [WORD] used in the context of describing [CONTEXT] of a soccer player?
+If yes, reply with '0', otherwise, reply with '1'.

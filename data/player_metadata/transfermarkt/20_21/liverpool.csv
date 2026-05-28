@@ -1,0 +1,44 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+105470,Alisson,Goalkeeper,1992-10-02,Brazil,,Liverpool,31,193,right,2018-07-19,60000000
+340918,Caoimhín Kelleher,Goalkeeper,1998-11-23,Ireland,,Liverpool,31,188,right,2019-07-01,2500000
+71271,Adrián,Goalkeeper,1987-01-03,Spain,,Liverpool,31,190,right,2019-08-05,1000000
+706815,Harvey Davies,Goalkeeper,2003-09-03,England,,Liverpool,31,190,left,2024-07-01,0
+486604,Vitezslav Jaros,Goalkeeper,2001-07-23,Czech Republic,,Liverpool,31,190,right,2022-07-01,0
+540630,Jakub Ojrzynski,Goalkeeper,2003-02-19,Poland,,Liverpool,31,196,right,,0
+494284,Liam Hughes,Goalkeeper,2001-08-19,Northern Ireland,,Liverpool,31,193,right,,0
+139208,Virgil van Dijk,Centre-Back,1991-07-08,Netherlands,Suriname,Liverpool,31,195,right,2018-01-01,55000000
+256178,Joe Gomez,Centre-Back,1997-05-23,England,The Gambia,Liverpool,31,188,right,2015-07-01,30000000
+361260,Ozan Kabak,Centre-Back,2000-03-25,Türkiye,,Liverpool,31,187,right,2021-02-01,25000000
+82105,Joel Matip,Centre-Back,1991-08-08,Cameroon,Germany,Liverpool,31,195,right,2016-07-01,18000000
+371814,Nat Phillips,Centre-Back,1997-03-21,England,,Liverpool,31,190,right,2019-07-01,8000000
+503679,Rhys Williams,Centre-Back,2001-02-03,England,Jamaica,Liverpool,31,195,right,2020-07-01,5000000
+257097,Ben Davies,Centre-Back,1995-08-11,England,,Liverpool,31,185,left,2021-02-01,3000000
+541231,Sepp van den Berg,Centre-Back,2001-12-20,Netherlands,,Liverpool,31,192,right,2019-07-01,2500000
+696324,Billy Koumetio,Centre-Back,2002-11-14,France,Cameroon,Liverpool,31,195,left,,500000
+234803,Andrew Robertson,Left-Back,1994-03-11,Scotland,,Liverpool,31,178,left,2017-07-21,65000000
+338070,Konstantinos Tsimikas,Left-Back,1996-05-12,Greece,,Liverpool,31,179,left,2020-08-10,8000000
+314353,Trent Alexander-Arnold,Right-Back,1998-10-07,England,,Liverpool,31,175,right,2016-07-01,75000000
+503680,Neco Williams,Right-Back,2001-04-13,Wales,,Liverpool,31,183,right,2020-01-01,8000000
+225693,Fabinho,Defensive Midfield,1993-10-23,Brazil,,Liverpool,31,188,right,2018-07-01,60000000
+222813,Marko Grujić,Defensive Midfield,1996-04-13,Serbia,,Liverpool,31,191,right,2016-01-06,15000000
+302215,Naby Keïta,Central Midfield,1995-02-10,Guinea,,Liverpool,31,172,right,2018-07-01,32000000
+49499,Georginio Wijnaldum,Central Midfield,1990-11-11,Netherlands,Suriname,Liverpool,31,175,right,2016-07-22,30000000
+60444,Thiago Alcántara,Central Midfield,1991-04-11,Spain,Brazil,Liverpool,31,174,right,2020-09-18,30000000
+433188,Curtis Jones,Central Midfield,2001-01-30,England,,Liverpool,31,185,right,2020-07-01,30000000
+61651,Jordan Henderson,Central Midfield,1990-06-17,England,,Liverpool,31,182,right,2011-07-01,20000000
+143424,Alex Oxlade-Chamberlain,Central Midfield,1993-08-15,England,,Liverpool,31,180,right,2017-08-31,18000000
+565822,Harvey Elliott,Central Midfield,2003-04-04,England,,Liverpool,31,170,left,2021-07-01,15000000
+3333,James Milner,Central Midfield,1986-01-04,England,,Liverpool,31,175,right,2015-07-01,3000000
+565420,Jake Cain,Central Midfield,2001-09-02,England,,Liverpool,31,176,right,,0
+86792,Xherdan Shaqiri,Attacking Midfield,1991-10-10,Switzerland,Kosovo,Liverpool,31,169,left,2018-07-13,12000000
+344015,Ben Woodburn,Attacking Midfield,1999-10-15,Wales,England,Liverpool,31,174,right,2017-01-01,2000000
+470606,Leighton Clarkson,Attacking Midfield,2001-10-19,England,,Liverpool,31,,right,,150000
+200512,Sadio Mané,Left Winger,1992-04-10,Senegal,,Liverpool,31,174,right,2016-07-01,85000000
+165793,Takumi Minamino,Left Winger,1995-01-16,Japan,,Liverpool,31,172,right,2020-01-01,12000000
+148455,Mohamed Salah,Right Winger,1992-06-15,Egypt,,Liverpool,31,175,left,2017-07-01,100000000
+279455,Harry Wilson,Right Winger,1997-03-22,Wales,England,Liverpool,31,173,left,2018-07-01,17000000
+236510,Sheyi Ojo,Right Winger,1997-06-19,England,Nigeria,Liverpool,31,179,left,2015-07-07,3000000
+131789,Roberto Firmino,Centre-Forward,1991-10-02,Brazil,,Liverpool,31,181,right,2015-07-01,50000000
+340950,Diogo Jota,Centre-Forward,1996-12-04,Portugal,,Liverpool,31,178,right,2020-09-19,45000000
+406560,Rhian Brewster,Centre-Forward,2000-04-01,England,Barbados,Liverpool,31,180,right,,12000000
+148368,Divock Origi,Centre-Forward,1995-04-18,Belgium,Kenya,Liverpool,31,189,right,2014-07-29,12000000

@@ -1,0 +1,34 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+192080,Nick Pope,Goalkeeper,1992-04-19,England,,Burnley,1132,198,right,2016-07-19,10000000
+40204,Joe Hart,Goalkeeper,1987-04-19,England,,Burnley,1132,196,right,2018-08-07,6000000
+34130,Tom Heaton,Goalkeeper,1986-04-15,England,,Burnley,1132,188,right,2013-07-01,3000000
+22491,Anders Lindegaard,Goalkeeper,1984-04-13,Denmark,,Burnley,1132,193,right,2017-09-21,500000
+43858,Adam Legzdins,Goalkeeper,1986-11-28,England,Latvia,Burnley,1132,190,,2017-08-08,250000
+173504,James Tarkowski,Centre-Back,1992-11-19,England,Poland,Burnley,1132,185,right,2016-02-01,18000000
+74810,Ben Mee,Centre-Back,1989-09-21,England,,Burnley,1132,180,left,2012-01-17,10000000
+128904,Ben Gibson,Centre-Back,1993-01-15,England,,Burnley,1132,185,left,2018-08-05,10000000
+111114,Kevin Long,Centre-Back,1990-08-18,Ireland,,Burnley,1132,188,right,2010-01-01,2500000
+195633,Charlie Taylor,Left-Back,1993-09-18,England,,Burnley,1132,183,left,2017-07-06,7000000
+34691,Stephen Ward,Left-Back,1985-08-20,Ireland,,Burnley,1132,184,left,2014-08-15,2000000
+641441,Ali Koiki,Left-Back,1999-08-22,England,Nigeria,Burnley,1132,187,left,,0
+503683,Anthony Driscoll-Glennon,Left-Back,1999-11-26,England,,Burnley,1132,181,left,,0
+102258,Matthew Lowton,Right-Back,1989-06-09,England,,Burnley,1132,180,right,2015-07-01,5000000
+15773,Phil Bardsley,Right-Back,1985-06-28,Scotland,England,Burnley,1132,180,right,2017-07-25,1500000
+40613,Jack Cork,Defensive Midfield,1989-06-25,England,,Burnley,1132,185,right,2017-07-11,15000000
+91317,Ashley Westwood,Defensive Midfield,1990-04-01,England,,Burnley,1132,174,right,2017-01-31,7000000
+33866,Steven Defour,Defensive Midfield,1988-04-15,Belgium,,Burnley,1132,175,right,2016-08-16,5000000
+385918,Aiden O'Neill,Defensive Midfield,1998-07-04,Australia,Northern Ireland,Burnley,1132,178,right,2016-07-01,500000
+148262,Jeff Hendrick,Central Midfield,1992-01-31,Ireland,,Burnley,1132,185,right,2016-08-31,10000000
+397102,Josh Benson,Central Midfield,1999-12-05,England,,Burnley,1132,175,right,2020-08-01,0
+128229,Robbie Brady,Left Midfield,1992-01-14,Ireland,,Burnley,1132,176,left,2017-01-31,8000000
+584769,Dwight McNeil,Attacking Midfield,1999-11-22,England,Jamaica,Burnley,1132,183,left,2018-07-01,15000000
+89231,Jóhann Berg Gudmundsson,Right Winger,1990-10-27,Iceland,,Burnley,1132,186,left,2016-07-19,10000000
+14221,Aaron Lennon,Right Winger,1987-04-16,England,Ireland,Burnley,1132,165,right,2021-08-25,5000000
+3306,Jonathan Walters,Right Winger,1983-09-20,Ireland,England,Burnley,1132,183,right,2017-07-07,0
+108725,Chris Wood,Centre-Forward,1991-12-07,New Zealand,,Burnley,1132,191,right,2017-08-21,18000000
+63200,Ashley Barnes,Centre-Forward,1989-10-30,England,,Burnley,1132,185,right,2025-01-02,10000000
+101500,Matej Vydra,Centre-Forward,1992-05-01,Czech Republic,,Burnley,1132,180,right,2018-08-07,8000000
+48078,Sam Vokes,Centre-Forward,1989-10-21,Wales,England,Burnley,1132,186,right,2012-07-31,5000000
+173483,Nahki Wells,Centre-Forward,1990-06-01,Bermuda,,Burnley,1132,170,right,2017-08-31,4000000
+4072,Peter Crouch,Centre-Forward,1981-01-30,England,Ireland,Burnley,1132,201,right,2019-01-31,1000000
+385922,Ntumba Massanka,Centre-Forward,1996-11-30,England,DR Congo,Burnley,1132,191,right,2016-07-01,0

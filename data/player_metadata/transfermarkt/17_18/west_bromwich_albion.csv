@@ -1,0 +1,34 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+13572,Ben Foster,Goalkeeper,1983-04-03,England,,West Bromwich Albion,984,193,left,2012-07-01,3000000
+3838,Boaz Myhill,Goalkeeper,1982-11-09,Wales,United States,West Bromwich Albion,984,191,right,2010-07-30,1000000
+245625,Alex Palmer,Goalkeeper,1996-08-10,England,,West Bromwich Albion,984,191,right,2017-07-01,0
+42412,Jonny Evans,Centre-Back,1988-01-03,Northern Ireland,,West Bromwich Albion,984,188,both,2015-08-29,15000000
+121477,Craig Dawson,Centre-Back,1990-05-06,England,,West Bromwich Albion,984,188,right,2010-08-31,8000000
+111524,Ahmed Hegazy,Centre-Back,1991-01-25,Egypt,,West Bromwich Albion,984,193,right,2018-01-01,5000000
+122980,Ali Gabr,Centre-Back,1989-01-10,Egypt,,West Bromwich Albion,984,193,right,2018-01-29,1500000
+40567,Gareth McAuley,Centre-Back,1979-12-05,Northern Ireland,,West Bromwich Albion,984,191,right,2011-07-01,1000000
+494684,Kyle Jameson,Centre-Back,1998-09-11,England,,West Bromwich Albion,984,183,left,,0
+507254,Nathan Ferguson,Centre-Back,2000-10-06,England,Jamaica,West Bromwich Albion,984,184,right,2019-07-01,0
+44792,Kieran Gibbs,Left-Back,1989-09-26,England,,West Bromwich Albion,984,181,left,2017-08-30,8000000
+460255,Max Melbourne,Left-Back,1998-10-24,England,Wales,West Bromwich Albion,984,178,left,,100000
+111508,Allan Nyom,Right-Back,1988-05-10,Cameroon,France,West Bromwich Albion,984,189,right,2016-08-31,4500000
+392774,Kane Wilson,Right-Back,2000-03-11,England,,West Bromwich Albion,984,178,right,,250000
+45184,Grzegorz Krychowiak,Defensive Midfield,1990-01-29,Poland,,West Bromwich Albion,984,187,right,2017-08-30,18000000
+61832,Jake Livermore,Defensive Midfield,1989-11-14,England,,West Bromwich Albion,984,180,right,2017-01-20,9000000
+45330,Claudio Yacob,Defensive Midfield,1987-07-18,Argentina,Italy,West Bromwich Albion,984,182,right,2012-07-24,3500000
+387331,Sam Field,Defensive Midfield,1998-05-08,England,,West Bromwich Albion,984,191,left,2016-07-01,1500000
+3291,Gareth Barry,Defensive Midfield,1981-02-23,England,,West Bromwich Albion,984,184,left,2017-08-15,1000000
+27614,James Morrison,Central Midfield,1986-05-25,Scotland,England,West Bromwich Albion,984,183,right,2007-08-07,4000000
+36814,Chris Brunt,Central Midfield,1984-12-14,Northern Ireland,,West Bromwich Albion,984,187,left,2007-08-15,3000000
+456877,Rekeem Harper,Central Midfield,2000-03-08,England,Jamaica,West Bromwich Albion,984,183,right,2018-07-01,100000
+85935,James McClean,Left Midfield,1989-04-22,Ireland,Northern Ireland,West Bromwich Albion,984,180,left,2015-07-01,3000000
+59631,Nacer Chadli,Left Winger,1989-08-02,Belgium,Morocco,West Bromwich Albion,984,187,right,2016-08-29,10000000
+433184,Rayhaan Tulloch,Left Winger,2001-01-20,England,,West Bromwich Albion,984,178,right,,0
+341317,Oliver Burke,Right Winger,1997-04-07,Scotland,,West Bromwich Albion,984,188,right,2017-08-25,10000000
+77274,Matt Phillips,Right Winger,1991-03-13,Scotland,England,West Bromwich Albion,984,183,right,2016-07-06,9000000
+314266,Jonathan Leko,Right Winger,1999-04-24,England,DR Congo,West Bromwich Albion,984,182,right,2016-07-01,1500000
+47082,Daniel Sturridge,Centre-Forward,1989-09-01,England,,West Bromwich Albion,984,188,left,2018-01-29,15000000
+80197,Salomón Rondón,Centre-Forward,1989-09-16,Venezuela,,West Bromwich Albion,984,189,right,2015-08-10,13000000
+53360,Jay Rodríguez,Centre-Forward,1989-07-29,England,Spain,West Bromwich Albion,984,185,right,2017-07-02,12000000
+296986,Tyler Roberts,Centre-Forward,1999-01-12,Wales,England,West Bromwich Albion,984,180,right,,2500000
+65976,Hal Robson-Kanu,Centre-Forward,1989-05-21,Wales,England,West Bromwich Albion,984,183,left,2016-08-31,2500000

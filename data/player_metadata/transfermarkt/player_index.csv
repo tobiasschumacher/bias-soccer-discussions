@@ -1,0 +1,1508 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,height,strong_foot
+73396,David Ospina,Goalkeeper,1988-08-31,Colombia,France,183,right
+5658,Petr Cech,Goalkeeper,1982-05-20,Czech Republic,,196,left
+220491,Matt Macey,Goalkeeper,1994-09-09,England,,201,right
+205757,Dejan Iliev,Goalkeeper,1995-02-25,North Macedonia,England,195,right
+88590,Shkodran Mustafi,Centre-Back,1992-04-17,Germany,Albania,184,right
+94005,Sead Kolasinac,Centre-Back,1993-06-20,Bosnia-Herzegovina,Germany,183,left
+76277,Laurent Koscielny,Centre-Back,1985-09-10,France,Poland,186,right
+215118,Calum Chambers,Centre-Back,1995-01-20,England,,182,right
+253341,Rob Holding,Centre-Back,1995-09-20,England,,189,right
+415912,Konstantinos Mavropanos,Centre-Back,1997-12-11,Greece,,194,right
+287247,Krystian Bielik,Centre-Back,1998-01-04,Poland,,192,right
+6710,Per Mertesacker,Centre-Back,1984-09-29,Germany,,200,right
+43003,Nacho Monreal,Left-Back,1986-02-26,Spain,,179,left
+480191,Cohen Bramall,Left-Back,1996-04-02,England,,178,left
+191217,Héctor Bellerín,Right-Back,1995-03-19,Spain,,178,right
+285845,Ainsley Maitland-Niles,Right-Back,1997-08-29,England,Jamaica,180,right
+27306,Mathieu Debuchy,Right-Back,1985-07-28,France,,177,right
+126321,Carl Jenkinson,Right-Back,1992-02-08,England,Finland,185,right
+397099,Jordi Osei-Tutu,Right-Back,1998-10-02,England,Ghana,176,right
+111455,Granit Xhaka,Defensive Midfield,1992-09-27,Switzerland,,186,left
+74869,Francis Coquelin,Defensive Midfield,1991-05-13,France,Réunion,177,right
+160438,Mohamed Elneny,Defensive Midfield,1992-07-11,Egypt,,179,right
+340320,Marcus McGuane,Defensive Midfield,1999-02-02,England,Ireland,178,right
+293726,Charlie Gilmour,Defensive Midfield,1999-02-11,Scotland,England,187,right
+314384,Ben Sheaf,Defensive Midfield,1998-02-05,England,,185,right
+50057,Aaron Ramsey,Central Midfield,1990-12-26,Wales,,178,right
+143424,Alex Oxlade-Chamberlain,Central Midfield,1993-08-15,England,,180,right
+55735,Henrikh Mkhitaryan,Central Midfield,1989-01-21,Armenia,,177,both
+74223,Jack Wilshere,Central Midfield,1992-01-01,England,,172,left
+15799,Santi Cazorla,Central Midfield,1984-12-13,Spain,,168,both
+319213,Vlad Dragomir,Central Midfield,1999-04-24,Romania,,178,left
+340321,Josh Dasilva,Central Midfield,1998-10-23,England,Angola,184,left
+340329,Joe Willock,Central Midfield,1999-08-20,England,Montserrat,186,right
+35664,Mesut Özil,Attacking Midfield,1988-10-15,Germany,,180,left
+326300,Jeff Reine-Adélaïde,Attacking Midfield,1998-01-17,France,Martinique,184,right
+242631,Alex Iwobi,Left Winger,1996-05-03,Nigeria,England,183,right
+33713,Theo Walcott,Right Winger,1989-03-16,England,,175,both
+340325,Reiss Nelson,Right Winger,1999-12-10,England,Jamaica,175,right
+58864,Pierre-Emerick Aubameyang,Centre-Forward,1989-06-18,Gabon,France,187,right
+40433,Alexis Sánchez,Centre-Forward,1988-12-19,Chile,,169,right
+93720,Alexandre Lacazette,Centre-Forward,1991-05-28,France,Guadeloupe,175,right
+82442,Olivier Giroud,Centre-Forward,1986-09-30,France,,192,left
+67063,Danny Welbeck,Centre-Forward,1990-11-26,England,Ghana,185,right
+197642,Chuba Akpom,Centre-Forward,1995-10-09,England,Nigeria,183,right
+340324,Eddie Nketiah,Centre-Forward,1999-05-30,England,Ghana,175,right
+33873,Asmir Begovic,Goalkeeper,1987-06-20,Bosnia-Herzegovina,Canada,199,right
+15220,Artur Boruc,Goalkeeper,1980-02-20,Poland,,193,right
+4233,Adam Federici,Goalkeeper,1985-01-31,Australia,Italy,188,right
+427568,Aaron Ramsdale,Goalkeeper,1998-05-14,England,,190,right
+111073,Ryan Allsop,Goalkeeper,1992-06-17,England,,189,right
+177476,Nathan Aké,Centre-Back,1995-02-18,Netherlands,Cote d'Ivoire,180,left
+90836,Steve Cook,Centre-Back,1991-04-19,England,,185,right
+253677,Tyrone Mings,Centre-Back,1993-03-13,England,,196,left
+293450,Baily Cargill,Centre-Back,1995-07-05,England,,189,left
+419930,Jack Simpson,Centre-Back,1996-12-18,England,,190,left
+562257,Shaun Hobson,Centre-Back,1998-06-29,England,,188,right
+61819,Charlie Daniels,Left-Back,1986-09-07,England,,178,left
+175745,Brad Smith,Left-Back,1994-04-09,Australia,England,177,left
+42298,Rhoys Wiggins,Left-Back,1987-11-04,Wales,England,173,left
+61841,Adam Smith,Right-Back,1991-04-29,England,,174,right
+13573,Simon Francis,Right-Back,1985-02-16,England,,191,right
+391132,Matt Butcher,Defensive Midfield,1997-05-14,England,,188,left
+249089,Lewis Cook,Central Midfield,1997-02-03,England,,175,right
+55742,Harry Arter,Central Midfield,1989-12-28,Ireland,England,177,left
+44983,Dan Gosling,Central Midfield,1990-02-01,England,,180,right
+29975,Andrew Surman,Central Midfield,1986-08-20,England,South Africa,178,left
+223047,Emerson Hyndman,Central Midfield,1996-04-09,United States,Portugal,170,right
+562254,Kyle Taylor,Central Midfield,1999-08-28,Switzerland,England,167,right
+146795,Ryan Fraser,Left Winger,1994-02-24,Scotland,,163,right
+87672,Junior Stanislas,Left Winger,1989-11-26,England,St. Lucia,183,right
+36939,Marc Pugh,Left Winger,1987-04-02,England,,180,right
+195652,Jordon Ibe,Right Winger,1995-12-08,England,Nigeria,176,right
+287528,Connor Mahoney,Right Winger,1997-02-12,England,Ireland,175,left
+110858,Benik Afobe,Centre-Forward,1993-02-12,DR Congo,England,183,right
+123682,Callum Wilson,Centre-Forward,1992-02-27,England,,180,right
+91059,Joshua King,Centre-Forward,1992-01-15,Norway,,180,right
+291422,Lys Mousset,Centre-Forward,1996-02-08,France,Senegal,186,right
+35413,Lewis Grabban,Centre-Forward,1988-01-12,Jamaica,England,183,right
+3875,Jermain Defoe,Centre-Forward,1982-10-07,England,St. Lucia,171,right
+562256,Mikael Ndjoli,Centre-Forward,1998-12-16,England,DR Congo,183,right
+128969,Mathew Ryan,Goalkeeper,1992-04-08,Australia,Scotland,184,right
+33027,Tim Krul,Goalkeeper,1988-04-03,Netherlands,,193,left
+208379,Christian Walton,Goalkeeper,1995-11-09,England,,195,left
+12359,Niki Mäenpää,Goalkeeper,1985-01-23,Finland,,187,right
+119269,Shane Duffy,Centre-Back,1992-01-01,Ireland,Northern Ireland,193,right
+148153,Lewis Dunk,Centre-Back,1991-11-21,England,,192,right
+10503,Uwe Hünemeier,Centre-Back,1986-01-09,Germany,,189,right
+163656,Connor Goldson,Centre-Back,1992-12-18,England,,191,right
+31514,Markus Suttner,Left-Back,1987-04-16,Austria,,179,left
+36291,Gaëtan Bong,Left-Back,1988-04-25,Cameroon,France,183,left
+242078,Ales Mateju,Right-Back,1996-06-03,Czech Republic,,185,right
+15166,Liam Rosenior,Right-Back,1984-07-09,England,Sierra Leone,178,right
+51528,Bruno Saltor,Right-Back,1980-10-01,Spain,,180,right
+141568,Rohan Ince,Defensive Midfield,1992-11-08,Montserrat,England,194,right
+335595,Dessie Hutchinson,Defensive Midfield,1996-12-05,Ireland,England,,right
+79027,Davy Pröpper,Central Midfield,1991-09-02,Netherlands,,185,right
+82873,Pascal Groß,Central Midfield,1991-06-15,Germany,,181,right
+49755,Dale Stephens,Central Midfield,1989-06-12,England,,185,right
+73547,Oliver Norwood,Central Midfield,1991-04-12,Northern Ireland,England,175,right
+44741,Beram Kayal,Central Midfield,1988-05-02,Israel,,178,right
+13427,Steve Sidwell,Central Midfield,1982-12-14,England,,183,right
+114116,Richie Towell,Central Midfield,1991-07-17,Ireland,,179,right
+357656,Jayson Molumby,Central Midfield,1999-08-06,Ireland,,176,right
+411495,Max Sanders,Central Midfield,1999-01-04,England,,175,right
+119164,Ezequiel Schelotto,Right Midfield,1989-05-23,Italy,Argentina,187,right
+147094,José Izquierdo,Left Winger,1992-07-07,Colombia,,171,right
+245805,Izzy Brown,Left Winger,1997-01-07,England,Jamaica,182,right
+51730,Jamie Murphy,Left Winger,1989-08-28,Scotland,,178,right
+148734,Jiri Skalak,Left Winger,1992-03-12,Czech Republic,,177,right
+262895,Soufyan Ahannach,Left Winger,1995-09-09,Netherlands,Morocco,179,right
+149237,Anthony Knockaert,Right Winger,1991-11-20,France,Belgium,172,left
+209212,Solly March,Right Winger,1994-07-20,England,,180,left
+359693,James Tilley,Right Winger,1998-06-13,England,,174,left
+166240,Jürgen Locadia,Centre-Forward,1993-11-07,Curacao,Netherlands,193,right
+54890,Leonardo Ulloa,Centre-Forward,1986-07-26,Argentina,Spain,188,right
+67211,Sam Baldock,Centre-Forward,1989-03-15,England,Greece,170,right
+45693,Glenn Murray,Centre-Forward,1983-09-25,England,,186,right
+112668,Tomer Hemed,Centre-Forward,1987-05-02,Israel,Poland,182,right
+434207,Aaron Connolly,Centre-Forward,2000-01-28,Ireland,,174,right
+192080,Nick Pope,Goalkeeper,1992-04-19,England,,198,right
+34130,Tom Heaton,Goalkeeper,1986-04-15,England,,188,right
+22491,Anders Lindegaard,Goalkeeper,1984-04-13,Denmark,,193,right
+43858,Adam Legzdins,Goalkeeper,1986-11-28,England,Latvia,190,
+173504,James Tarkowski,Centre-Back,1992-11-19,England,Poland,185,right
+74810,Ben Mee,Centre-Back,1989-09-21,England,,180,left
+111114,Kevin Long,Centre-Back,1990-08-18,Ireland,,188,right
+195633,Charlie Taylor,Left-Back,1993-09-18,England,,183,left
+34691,Stephen Ward,Left-Back,1985-08-20,Ireland,,184,left
+102258,Matthew Lowton,Right-Back,1989-06-09,England,,180,right
+15773,Phil Bardsley,Right-Back,1985-06-28,Scotland,England,180,right
+40613,Jack Cork,Defensive Midfield,1989-06-25,England,,185,right
+33866,Steven Defour,Defensive Midfield,1988-04-15,Belgium,,175,right
+91317,Ashley Westwood,Defensive Midfield,1990-04-01,England,,174,right
+158022,Fredrik Ulvestad,Defensive Midfield,1992-06-17,Norway,,183,right
+385918,Aiden O'Neill,Defensive Midfield,1998-07-04,Australia,Northern Ireland,178,right
+148262,Jeff Hendrick,Central Midfield,1992-01-31,Ireland,,185,right
+55291,Scott Arfield,Central Midfield,1988-11-01,Canada,Scotland,178,right
+4055,Dean Marney,Central Midfield,1984-01-31,England,,183,right
+128229,Robbie Brady,Left Midfield,1992-01-14,Ireland,,176,left
+584769,Dwight McNeil,Attacking Midfield,1999-11-22,England,Jamaica,183,left
+215679,Georges-Kevin N'Koudou,Left Winger,1995-02-13,Cameroon,France,172,right
+89231,Jóhann Berg Gudmundsson,Right Winger,1990-10-27,Iceland,,186,left
+14221,Aaron Lennon,Right Winger,1987-04-16,England,Ireland,165,right
+3306,Jonathan Walters,Right Winger,1983-09-20,Ireland,England,183,right
+108725,Chris Wood,Centre-Forward,1991-12-07,New Zealand,,191,right
+63200,Ashley Barnes,Centre-Forward,1989-10-30,England,,185,right
+48078,Sam Vokes,Centre-Forward,1989-10-21,Wales,England,186,right
+173483,Nahki Wells,Centre-Forward,1990-06-01,Bermuda,,170,right
+183298,Chris Long,Centre-Forward,1995-02-25,England,,179,right
+108390,Thibaut Courtois,Goalkeeper,1992-05-11,Belgium,,200,left
+19948,Willy Caballero,Goalkeeper,1981-09-28,Argentina,Spain,186,right
+34159,Eduardo,Goalkeeper,1982-09-19,Portugal,,188,right
+60220,Matej Delac,Goalkeeper,1992-08-20,Croatia,,190,right
+128898,Jamal Blackman,Goalkeeper,1993-10-27,England,Barbados,199,right
+86202,Antonio Rüdiger,Centre-Back,1993-03-03,Germany,Sierra Leone,190,right
+196948,Andreas Christensen,Centre-Back,1996-04-10,Denmark,,187,right
+57500,César Azpilicueta,Centre-Back,1989-08-28,Spain,,178,right
+46741,David Luiz,Centre-Back,1987-04-22,Brazil,Portugal,189,right
+157509,Kurt Zouma,Centre-Back,1994-10-27,France,Central African Republic,190,right
+27511,Gary Cahill,Centre-Back,1985-12-19,England,,193,right
+148657,Tomas Kalas,Centre-Back,1993-05-15,Czech Republic,,184,right
+157490,Michael Hector,Centre-Back,1992-07-19,Jamaica,England,193,right
+303254,Fikayo Tomori,Centre-Back,1997-12-19,England,Canada,185,right
+316551,Jake Clarke-Salter,Centre-Back,1997-09-22,England,Ireland,188,left
+346314,Trevoh Chalobah,Centre-Back,1999-07-05,England,Sierra Leone,192,right
+112515,Marcos Alonso,Left-Back,1990-12-28,Spain,,188,left
+181778,Emerson,Left-Back,1994-08-03,Italy,Brazil,176,left
+236490,Ola Aina,Right-Back,1996-10-08,Nigeria,England,184,right
+154287,Todd Kane,Right-Back,1993-09-17,England,Scotland,180,right
+181779,Wallace Oliveira,Right-Back,1994-05-01,Brazil,,175,right
+346315,Dujon Sterling,Right-Back,1999-10-24,England,Jamaica,186,right
+225083,N'Golo Kanté,Defensive Midfield,1991-03-29,France,Mali,168,right
+182618,Tiemoué Bakayoko,Defensive Midfield,1994-08-17,France,Cote d'Ivoire,189,right
+392771,Ethan Ampadu,Defensive Midfield,2000-09-14,Wales,England,182,right
+8806,Cesc Fàbregas,Central Midfield,1987-05-04,Spain,,179,right
+131978,Ross Barkley,Central Midfield,1993-12-05,England,,189,right
+73491,Danny Drinkwater,Central Midfield,1990-03-05,England,,178,right
+202886,Ruben Loftus-Cheek,Central Midfield,1996-01-23,England,Guyana,191,right
+147034,Marco van Ginkel,Central Midfield,1992-12-01,Netherlands,,186,right
+198589,Lewis Baker,Central Midfield,1995-04-25,England,Jamaica,182,right
+258888,Kyle Scott,Central Midfield,1997-12-22,United States,England,172,right
+173859,Davide Zappacosta,Right Midfield,1992-06-11,Italy,,182,right
+176485,Lucas Piazón,Attacking Midfield,1994-01-20,Brazil,Italy,182,right
+50202,Eden Hazard,Left Winger,1991-01-07,Belgium,,175,right
+52769,Willian,Left Winger,1988-08-09,Brazil,,175,right
+281404,Kenedy,Left Winger,1996-02-08,Brazil,,180,left
+177862,Charly Musonda Jr.,Left Winger,1996-10-15,Belgium,Zambia,173,right
+216569,Jérémie Boga,Left Winger,1997-01-03,Cote d'Ivoire,France,172,right
+392768,Callum Hudson-Odoi,Left Winger,2000-11-07,England,Ghana,178,right
+65278,Pedro,Right Winger,1987-07-28,Spain,,167,both
+59866,Victor Moses,Right Winger,1990-12-12,Nigeria,England,177,right
+128223,Álvaro Morata,Centre-Forward,1992-10-23,Spain,,189,right
+179184,Michy Batshuayi,Centre-Forward,1993-10-02,Belgium,DR Congo,185,right
+331726,Tammy Abraham,Centre-Forward,1997-10-02,England,Nigeria,194,right
+45494,Wayne Hennessey,Goalkeeper,1987-01-24,Wales,,198,right
+53231,Diego Cavalieri,Goalkeeper,1982-12-01,Brazil,Italy,189,left
+12814,Julián Speroni,Goalkeeper,1979-05-18,Argentina,Italy,186,right
+345899,Dion Henry,Goalkeeper,1997-09-12,England,Jamaica,190,right
+47713,Mamadou Sakho,Centre-Back,1990-02-13,France,Senegal,187,left
+61592,James Tomkins,Centre-Back,1989-03-29,England,,192,right
+62688,Scott Dann,Centre-Back,1987-02-14,England,,194,right
+327755,Jaroslaw Jach,Centre-Back,1994-02-17,Poland,,192,left
+36861,Damien Delaney,Centre-Back,1981-07-20,Ireland,,190,left
+183284,Ryan Inniss,Centre-Back,1995-06-05,England,Trinidad and Tobago,197,right
+52119,Patrick van Aanholt,Left-Back,1990-08-29,Netherlands,Curacao,176,left
+125868,Pape Souaré,Left-Back,1990-06-06,Senegal,,178,left
+315131,Timothy Fosu-Mensah,Right-Back,1998-01-02,Netherlands,Ghana,185,right
+92572,Joel Ward,Right-Back,1989-10-29,England,,186,right
+78959,Martin Kelly,Right-Back,1990-04-27,England,,191,right
+477758,Aaron Wan-Bissaka,Right-Back,1997-11-26,England,DR Congo,183,right
+74300,Luka Milivojevic,Defensive Midfield,1991-04-07,Serbia,,186,right
+241481,Jaïro Riedewald,Defensive Midfield,1996-09-09,Netherlands,Suriname,182,left
+378629,Michael Phillips,Defensive Midfield,1997-09-22,England,,174,right
+29434,Yohan Cabaye,Central Midfield,1986-01-14,France,,173,right
+41416,James McArthur,Central Midfield,1987-10-07,Scotland,,178,both
+47995,Jason Puncheon,Central Midfield,1986-06-18,England,Jamaica,173,left
+57207,Jordon Mutch,Central Midfield,1991-12-02,England,,184,right
+230746,Erdal Rakip,Central Midfield,1996-02-13,North Macedonia,Sweden,179,right
+406633,Nya Kirby,Central Midfield,2000-01-31,England,St. Vincent & Grenadinen,174,right
+157506,Jeffrey Schlupp,Left Midfield,1992-12-23,Ghana,Germany,178,left
+170322,Jonny Williams,Attacking Midfield,1993-10-09,Wales,England,168,both
+145988,Wilfried Zaha,Left Winger,1992-11-10,Cote d'Ivoire,England,180,right
+46791,Bakary Sako,Left Winger,1988-04-26,Mali,France,183,left
+244130,Sullay Kaikai,Left Winger,1995-08-26,Sierra Leone,England,182,right
+353674,Keshi Anderson,Left Winger,1995-04-06,England,Nigeria,175,right
+537182,Levi Lumeka,Left Winger,1998-09-05,England,DR Congo,170,right
+577779,James Daly,Left Winger,2000-01-12,England,,178,left
+61842,Andros Townsend,Right Winger,1991-07-16,England,,181,left
+81801,Chung-yong Lee,Right Winger,1988-07-02,"Korea, South",,180,right
+325200,Jason Lokilo,Right Winger,1998-09-17,DR Congo,Belgium,175,left
+50201,Christian Benteke,Centre-Forward,1990-12-03,Belgium,DR Congo,190,right
+238407,Alexander Sørloth,Centre-Forward,1995-12-05,Norway,,195,left
+95435,Connor Wickham,Centre-Forward,1993-03-31,England,Northern Ireland,189,right
+233998,Freddie Ladapo,Centre-Forward,1993-02-01,England,Nigeria,183,right
+130164,Jordan Pickford,Goalkeeper,1994-03-07,England,,185,left
+101118,Joel Robles,Goalkeeper,1990-06-17,Spain,,194,right
+4311,Maarten Stekelenburg,Goalkeeper,1982-09-22,Netherlands,,197,right
+318547,Mateusz Hewelt,Goalkeeper,1996-09-23,Poland,Ireland,191,right
+118534,Michael Keane,Centre-Back,1993-01-11,England,Ireland,188,right
+90681,Eliaquim Mangala,Centre-Back,1991-02-13,France,Belgium,187,left
+11111,Ramiro Funes Mori,Centre-Back,1991-03-05,Argentina,United States,187,left
+348623,Mason Holgate,Centre-Back,1996-10-22,Jamaica,England,187,right
+67355,Ashley Williams,Centre-Back,1984-08-23,Wales,England,183,right
+208244,Brendan Galloway,Centre-Back,1996-03-17,Zimbabwe,England,186,left
+91251,Cuco Martina,Centre-Back,1989-09-25,Curacao,Netherlands,185,right
+13520,Phil Jagielka,Centre-Back,1982-08-17,England,Poland,180,right
+156934,Tyias Browning,Centre-Back,1994-05-27,China,England,188,right
+220755,Matthew Pennington,Centre-Back,1994-10-06,England,,185,right
+399373,Morgan Feeney,Centre-Back,1999-02-08,England,,190,right
+504508,Michael Collins,Centre-Back,2000-09-22,England,Ireland,,
+13507,Leighton Baines,Left-Back,1984-12-11,England,,170,left
+110860,Luke Garbutt,Left-Back,1993-05-21,England,,180,left
+68390,Séamus Coleman,Right-Back,1988-10-11,Ireland,,177,right
+258883,Jonjoe Kenny,Right-Back,1997-03-15,England,Ireland,176,right
+56818,Morgan Schneiderlin,Defensive Midfield,1989-11-08,France,,186,right
+93905,Muhamed Besic,Defensive Midfield,1992-09-10,Bosnia-Herzegovina,Germany,180,right
+399369,Beni Baningime,Defensive Midfield,1998-09-09,DR Congo,England,178,right
+3291,Gareth Barry,Defensive Midfield,1981-02-23,England,,184,left
+465950,Alex Denny,Defensive Midfield,2000-04-12,England,,186,
+126665,Idrissa Gueye,Central Midfield,1989-09-26,Senegal,,174,right
+182932,Davy Klaassen,Central Midfield,1993-02-21,Netherlands,,179,right
+314210,Tom Davies,Central Midfield,1998-06-30,England,,180,right
+45333,James McCarthy,Central Midfield,1990-11-12,Ireland,Scotland,180,right
+264191,Harry Charsley,Central Midfield,1996-11-01,Ireland,England,178,right
+503731,Stephen Duke-McKenna,Right Midfield,2000-08-17,Guyana,England,170,right
+90466,Gylfi Sigurdsson,Attacking Midfield,1989-09-08,Iceland,,186,right
+293200,Nikola Vlašić,Attacking Midfield,1997-10-04,Croatia,,179,right
+75471,Yannick Bolasie,Left Winger,1989-05-24,DR Congo,England,185,right
+344009,Nathan Broadhead,Left Winger,1998-04-05,Wales,,178,right
+503733,Anthony Gordon,Left Winger,2001-02-24,England,,183,right
+33639,Kevin Mirallas,Right Winger,1987-10-05,Belgium,Spain,182,right
+406040,Ademola Lookman,Second Striker,1997-10-20,Nigeria,England,174,right
+184381,Shani Tarashaj,Second Striker,1995-02-07,Switzerland,Kosovo,176,right
+45671,Cenk Tosun,Centre-Forward,1991-06-07,Türkiye,Germany,183,right
+306024,Dominic Calvert-Lewin,Centre-Forward,1997-03-16,England,,189,right
+199369,Sandro Ramírez,Centre-Forward,1995-07-09,Spain,,174,right
+3332,Wayne Rooney,Centre-Forward,1985-10-24,England,,176,right
+209781,Oumar Niasse,Centre-Forward,1990-04-18,Senegal,,182,right
+351597,Shayne Lavery,Centre-Forward,1998-12-08,Northern Ireland,,180,right
+388160,Fraser Hornby,Centre-Forward,1999-09-13,Scotland,England,195,right
+48870,Jonas Lössl,Goalkeeper,1989-02-01,Denmark,,195,right
+285551,Joel Coleman,Goalkeeper,1995-09-26,England,,198,right
+11680,Rob Green,Goalkeeper,1980-01-18,England,,191,right
+495441,Ryan Schofield,Goalkeeper,1999-12-11,England,,190,right
+152651,Terence Kongolo,Centre-Back,1994-02-14,Netherlands,DR Congo,188,left
+57842,Christopher Schindler,Centre-Back,1990-04-29,Germany,,188,right
+52059,Zanka,Centre-Back,1990-04-23,Denmark,,189,right
+102382,Michael Hefele,Centre-Back,1990-09-01,Germany,,192,right
+27659,Martin Cranie,Centre-Back,1986-09-26,England,Scotland,183,right
+101682,Scott Malone,Left-Back,1991-03-25,England,,189,left
+55125,Chris Löwe,Left-Back,1989-04-16,Germany,,173,left
+261739,Tareiq Holmes-Dennis,Left-Back,1995-10-31,England,Jamaica,175,left
+238809,Florent Hadergjonaj,Right-Back,1994-07-31,Kosovo,Switzerland,182,right
+121398,Tommy Smith,Right-Back,1992-04-14,England,,185,right
+346468,Jordan Williams,Right-Back,1999-10-22,England,,179,right
+61573,Jonathan Hogg,Defensive Midfield,1988-12-06,England,,176,right
+38383,Danny Williams,Defensive Midfield,1989-03-08,United States,Germany,,
+245034,Jon Gorenc Stankovic,Defensive Midfield,1996-01-14,Slovenia,,190,right
+123951,Aaron Mooy,Central Midfield,1990-09-15,Australia,Netherlands,174,right
+320411,Philip Billing,Central Midfield,1996-06-11,Denmark,Nigeria,193,left
+13683,Dean Whitehead,Central Midfield,1982-01-12,England,,183,right
+560694,Lewis O'Brien,Central Midfield,1998-10-14,England,,173,left
+200777,Alex Pritchard,Attacking Midfield,1993-05-03,England,,168,right
+258216,Kasey Palmer,Attacking Midfield,1996-11-09,Jamaica,England,182,right
+340394,Abdelhamid Sabiri,Attacking Midfield,1996-11-28,Morocco,Germany,186,right
+278092,Jack Payne,Attacking Midfield,1994-10-25,England,,165,left
+77001,Rajiv van La Parra,Left Winger,1991-06-04,Netherlands,Suriname,181,right
+157368,Tom Ince,Right Winger,1992-01-30,England,Barbados,178,left
+287167,Joe Lolley,Right Winger,1992-08-25,England,,179,left
+61549,Sean Scannell,Right Winger,1990-09-17,Ireland,England,176,right
+238639,Steve Mounié,Centre-Forward,1994-09-29,Benin,France,189,right
+90583,Laurent Depoitre,Centre-Forward,1988-12-07,Belgium,,191,right
+49501,Elias Kachunga,Centre-Forward,1992-04-22,DR Congo,Germany,178,right
+123397,Collin Quaner,Centre-Forward,1991-06-18,Germany,Ghana,,
+201576,Jordy Hiwula,Centre-Forward,1994-09-21,England,Angola,178,right
+16911,Kasper Schmeichel,Goalkeeper,1986-11-05,Denmark,,189,right
+2857,Eldin Jakupović,Goalkeeper,1984-10-02,Switzerland,Bosnia-Herzegovina,191,right
+67283,Ben Hamer,Goalkeeper,1987-11-20,England,,193,right
+177907,Harry Maguire,Centre-Back,1993-03-05,England,,194,right
+59032,Aleksandar Dragovic,Centre-Back,1991-03-06,Austria,Serbia,186,right
+214056,Daniel Amartey,Centre-Back,1994-12-21,Ghana,,186,right
+10003,Wes Morgan,Centre-Back,1984-01-21,Jamaica,England,185,right
+2998,Robert Huth,Centre-Back,1984-08-18,Germany,,191,right
+50477,Yohan Benalouane,Centre-Back,1987-03-28,Tunisia,France,185,right
+395797,Sam Hughes,Centre-Back,1997-04-15,England,,,right
+425026,Josh Knight,Centre-Back,1997-09-07,England,,192,right
+316125,Ben Chilwell,Left-Back,1996-12-21,England,New Zealand,180,left
+6636,Christian Fuchs,Left-Back,1986-04-07,Austria,,187,left
+37442,Danny Simpson,Right-Back,1987-01-04,England,Jamaica,176,right
+274839,Wilfred Ndidi,Defensive Midfield,1996-12-16,Nigeria,England,183,right
+65467,Vicente Iborra,Defensive Midfield,1988-01-16,Spain,,190,right
+111051,Nampalys Mendy,Defensive Midfield,1992-06-23,Senegal,France,168,right
+341501,Hamza Choudhury,Defensive Midfield,1997-10-01,Bangladesh,England,178,right
+56810,Adrien Silva,Central Midfield,1989-03-15,Portugal,France,175,right
+56872,Andy King,Central Midfield,1988-10-29,Wales,England,184,right
+73522,Matty James,Central Midfield,1991-07-22,England,,181,right
+61560,Marc Albrighton,Right Midfield,1989-11-18,England,,175,right
+298240,George Thomas,Attacking Midfield,1997-03-24,Wales,England,173,right
+314284,Layton Ndukwu,Attacking Midfield,1998-09-07,England,Nigeria,177,left
+292417,Demarai Gray,Left Winger,1996-06-28,Jamaica,England,183,right
+168337,Ahmed Musa,Left Winger,1992-10-14,Nigeria,,171,right
+398065,Harvey Barnes,Left Winger,1997-12-09,England,Scotland,182,right
+171424,Riyad Mahrez,Right Winger,1991-02-21,Algeria,France,179,left
+364861,Fousseni Diabaté,Right Winger,1995-10-18,Mali,France,178,left
+197838,Jamie Vardy,Centre-Forward,1987-01-11,England,,179,right
+174915,Islam Slimani,Centre-Forward,1988-06-18,Algeria,,188,right
+295330,Kelechi Iheanacho,Centre-Forward,1996-10-03,Nigeria,,185,left
+79642,Shinji Okazaki,Centre-Forward,1986-04-16,Japan,,175,right
+85864,Loris Karius,Goalkeeper,1993-06-22,Germany,,191,right
+50219,Simon Mignolet,Goalkeeper,1988-03-06,Belgium,,193,right
+203026,Danny Ward,Goalkeeper,1993-06-22,Wales,,191,right
+55247,Ádám Bogdán,Goalkeeper,1987-09-27,Hungary,,194,right
+139208,Virgil van Dijk,Centre-Back,1991-07-08,Netherlands,Suriname,195,right
+82105,Joel Matip,Centre-Back,1991-08-08,Cameroon,Germany,195,right
+256178,Joe Gomez,Centre-Back,1997-05-23,England,The Gambia,188,right
+37838,Dejan Lovren,Centre-Back,1989-07-05,Croatia,,188,right
+26669,Ragnar Klavan,Centre-Back,1985-10-30,Estonia,,187,left
+293784,Conor Masterson,Centre-Back,1998-09-08,Ireland,,185,right
+234803,Andrew Robertson,Left-Back,1994-03-11,Scotland,,178,left
+207917,Alberto Moreno,Left-Back,1992-07-05,Spain,,171,left
+314353,Trent Alexander-Arnold,Right-Back,1998-10-07,England,,175,right
+85177,Nathaniel Clyne,Right-Back,1991-04-05,England,Grenada,175,right
+145922,Jon Flanagan,Right-Back,1993-01-01,England,Ireland,181,right
+262545,Connor Randall,Right-Back,1995-10-21,England,,180,right
+119296,Emre Can,Defensive Midfield,1994-01-12,Germany,Türkiye,186,right
+222813,Marko Grujić,Defensive Midfield,1996-04-13,Serbia,,191,right
+49499,Georginio Wijnaldum,Central Midfield,1990-11-11,Netherlands,Suriname,175,right
+61651,Jordan Henderson,Central Midfield,1990-06-17,England,,182,right
+3333,James Milner,Central Midfield,1986-01-04,England,,175,right
+433188,Curtis Jones,Central Midfield,2001-01-30,England,,185,right
+80444,Philippe Coutinho,Attacking Midfield,1992-06-12,Brazil,Portugal,172,right
+43530,Adam Lallana,Attacking Midfield,1988-05-10,England,,172,both
+344015,Ben Woodburn,Attacking Midfield,1999-10-15,Wales,England,174,right
+200512,Sadio Mané,Left Winger,1992-04-10,Senegal,,174,right
+148455,Mohamed Salah,Right Winger,1992-06-15,Egypt,,175,left
+144303,Lazar Markovic,Right Winger,1994-03-02,Serbia,,175,right
+236510,Sheyi Ojo,Right Winger,1997-06-19,England,Nigeria,179,left
+131789,Roberto Firmino,Centre-Forward,1991-10-02,Brazil,,181,right
+47082,Daniel Sturridge,Centre-Forward,1989-09-01,England,,188,left
+148368,Divock Origi,Centre-Forward,1995-04-18,Belgium,Kenya,189,right
+258889,Dominic Solanke,Centre-Forward,1997-09-14,England,Nigeria,186,right
+134294,Danny Ings,Centre-Forward,1992-07-23,England,,177,right
+238223,Ederson,Goalkeeper,1993-08-17,Brazil,Portugal,188,left
+40204,Joe Hart,Goalkeeper,1987-04-19,England,,196,right
+40423,Claudio Bravo,Goalkeeper,1983-04-13,Chile,Spain,184,right
+201574,Angus Gunn,Goalkeeper,1996-01-22,Scotland,England,196,right
+186590,John Stones,Centre-Back,1994-05-28,England,,188,right
+176553,Aymeric Laporte,Centre-Back,1994-05-27,Spain,France,191,left
+54781,Nicolás Otamendi,Centre-Back,1988-02-12,Argentina,,183,right
+145707,Danilo,Centre-Back,1991-07-15,Brazil,,184,right
+9594,Vincent Kompany,Centre-Back,1986-04-10,Belgium,DR Congo,190,right
+258878,Tosin Adarabioyo,Centre-Back,1997-09-24,England,Nigeria,197,right
+157495,Benjamin Mendy,Left-Back,1994-07-17,France,Senegal,185,left
+203853,Oleksandr Zinchenko,Left-Back,1996-12-15,Ukraine,,175,left
+95424,Kyle Walker,Right-Back,1990-05-28,England,,183,right
+380913,Demeaco Duhaney,Right-Back,1998-10-13,England,Jamaica,180,right
+26267,Fernandinho,Defensive Midfield,1985-05-04,Brazil,,179,right
+53622,İlkay Gündoğan,Central Midfield,1990-10-24,Germany,,180,right
+50362,Fabian Delph,Central Midfield,1989-11-21,England,Guyana,174,left
+13091,Yaya Touré,Central Midfield,1983-05-13,Cote d'Ivoire,England,188,right
+346472,Tom Dele-Bashiru,Central Midfield,1999-09-17,Nigeria,England,178,right
+88755,Kevin De Bruyne,Attacking Midfield,1991-06-28,Belgium,,181,right
+241641,Bernardo Silva,Attacking Midfield,1994-08-10,Portugal,,173,left
+35518,David Silva,Attacking Midfield,1986-01-08,Spain,,170,left
+134425,Raheem Sterling,Right Winger,1994-12-08,England,Jamaica,170,right
+192565,Leroy Sané,Right Winger,1996-01-11,Germany,France,183,left
+225452,Patrick Roberts,Right Winger,1997-02-05,England,,167,left
+406635,Phil Foden,Right Winger,2000-05-28,England,,171,left
+314678,Brahim Díaz,Right Winger,1999-08-03,Morocco,Spain,170,both
+417346,Jack Harrison,Right Winger,1996-11-20,England,,175,left
+26399,Sergio Agüero,Centre-Forward,1988-06-02,Argentina,Spain,173,right
+363205,Gabriel Jesus,Centre-Forward,1997-04-03,Brazil,,175,right
+314288,Lukas Nmecha,Centre-Forward,1998-12-14,Germany,England,185,right
+59377,David de Gea,Goalkeeper,1990-11-07,Spain,,192,right
+30690,Sergio Romero,Goalkeeper,1987-02-22,Argentina,Italy,192,right
+110864,Sam Johnstone,Goalkeeper,1993-03-25,England,,193,right
+192611,Joel Pereira,Goalkeeper,1996-06-28,Portugal,Switzerland,189,right
+286384,Eric Bailly,Centre-Back,1994-04-12,Cote d'Ivoire,,187,right
+184573,Victor Lindelöf,Centre-Back,1994-07-17,Sweden,,187,right
+117996,Phil Jones,Centre-Back,1992-02-21,England,,185,right
+93176,Marcos Rojo,Centre-Back,1990-03-20,Argentina,,186,left
+103427,Chris Smalling,Centre-Back,1989-11-22,England,Jamaica,194,right
+12282,Daley Blind,Centre-Back,1990-03-09,Netherlands,England,180,left
+183288,Luke Shaw,Left-Back,1995-07-12,England,,178,left
+14086,Ashley Young,Left-Back,1985-07-09,England,Jamaica,175,both
+258879,Cameron Borthwick-Jackson,Left-Back,1997-02-02,England,,190,left
+54906,Matteo Darmian,Right-Back,1989-12-02,Italy,,183,right
+33544,Antonio Valencia,Right-Back,1985-08-04,Ecuador,,180,right
+342046,Axel Tuanzebe,Right-Back,1997-11-14,DR Congo,England,185,right
+74683,Nemanja Matic,Defensive Midfield,1988-08-01,Serbia,Slovakia,194,left
+3878,Michael Carrick,Defensive Midfield,1981-07-28,England,,189,right
+122153,Paul Pogba,Central Midfield,1993-03-15,France,Guinea,191,both
+99343,Ander Herrera,Central Midfield,1989-08-14,Spain,,182,right
+39679,Marouane Fellaini,Central Midfield,1987-11-22,Belgium,Morocco,194,right
+315969,Scott McTominay,Central Midfield,1996-12-08,Scotland,England,191,right
+396286,Ethan Hamilton,Central Midfield,1998-10-18,Scotland,,187,left
+141660,Jesse Lingard,Attacking Midfield,1992-12-15,England,,174,right
+44068,Juan Mata,Attacking Midfield,1988-04-28,Spain,,170,left
+392770,Angel Gomes,Attacking Midfield,2000-08-31,England,Portugal,166,right
+258923,Marcus Rashford,Left Winger,1997-10-31,England,St. Kitts & Nevis,185,right
+96341,Romelu Lukaku,Centre-Forward,1993-05-13,Belgium,DR Congo,191,left
+182877,Anthony Martial,Centre-Forward,1995-12-05,France,Guadeloupe,181,right
+3455,Zlatan Ibrahimovic,Centre-Forward,1981-10-03,Sweden,Bosnia-Herzegovina,195,right
+214104,James Wilson,Centre-Forward,1995-12-01,England,,183,left
+99397,Karl Darlow,Goalkeeper,1990-10-08,Wales,England,190,right
+74960,Martin Dúbravka,Goalkeeper,1989-01-15,Slovakia,,191,right
+39037,Rob Elliot,Goalkeeper,1986-04-30,Ireland,England,190,left
+226049,Freddie Woodman,Goalkeeper,1997-03-04,England,,188,right
+183318,Jamaal Lascelles,Centre-Back,1993-11-11,England,Barbados,188,right
+127108,Florian Lejeune,Centre-Back,1991-05-20,France,,190,right
+98240,Ciaran Clark,Centre-Back,1989-09-26,Ireland,England,185,left
+203348,Chancel Mbemba,Centre-Back,1994-08-08,DR Congo,,182,right
+121385,Grant Hanley,Centre-Back,1991-11-20,Scotland,,188,right
+165334,Stuart Findlay,Centre-Back,1995-09-14,Scotland,,191,left
+179471,Curtis Good,Centre-Back,1993-03-23,Australia,England,195,left
+170321,Paul Dummett,Left-Back,1991-09-26,Wales,England,183,left
+170929,Massadio Haidara,Left-Back,1992-12-02,Mali,France,179,left
+255916,DeAndre Yedlin,Right-Back,1993-07-09,United States,Latvia,173,right
+162029,Javier Manquillo,Right-Back,1994-05-05,Spain,,178,right
+29055,Jesús Gámez,Right-Back,1985-04-10,Spain,,177,right
+250431,Jamie Sterry,Right-Back,1995-11-21,England,Italy,180,right
+206225,Isaac Hayden,Defensive Midfield,1995-03-22,Jamaica,England,187,right
+61644,Jack Colback,Defensive Midfield,1989-10-24,England,,177,left
+256773,Dan Barlaser,Defensive Midfield,1997-01-18,England,Türkiye,184,right
+71292,Jonjo Shelvey,Central Midfield,1992-02-27,England,Ireland,184,right
+338424,Mikel Merino,Central Midfield,1996-06-22,Spain,,189,left
+70950,Mohamed Diamé,Central Midfield,1987-06-14,Senegal,France,184,right
+92469,Matt Ritchie,Right Midfield,1989-09-10,Scotland,England,173,left
+139173,Achraf Lazaar,Left Midfield,1992-01-22,Morocco,Italy,184,left
+51540,Henri Saivet,Attacking Midfield,1990-10-26,Senegal,France,175,right
+186997,Christian Atsu,Left Winger,1992-01-10,Ghana,,165,left
+258188,Rolando Aarons,Left Winger,1995-11-16,Jamaica,England,178,left
+199527,Jacob Murphy,Right Winger,1995-02-24,England,Ireland,179,right
+51152,Aleksandar Mitrović,Centre-Forward,1994-09-16,Serbia,,189,right
+196522,Dwight Gayle,Centre-Forward,1989-10-17,England,Jamaica,174,right
+246968,Ayoze Pérez,Centre-Forward,1993-07-29,Spain,,178,right
+81999,Joselu,Centre-Forward,1990-03-27,Spain,Germany,191,right
+250426,Adam Armstrong,Centre-Forward,1997-02-10,England,,173,right
+251664,Ivan Toney,Centre-Forward,1996-03-16,England,Jamaica,185,right
+52570,Fraser Forster,Goalkeeper,1988-03-17,England,,201,right
+95976,Alex McCarthy,Goalkeeper,1989-12-03,England,,193,right
+3190,Stuart Taylor,Goalkeeper,1980-11-28,England,,198,right
+253765,Wesley Hoedt,Centre-Back,1994-03-06,Netherlands,,193,left
+163744,Jack Stephens,Centre-Back,1994-01-27,England,,185,right
+81789,Maya Yoshida,Centre-Back,1988-08-24,Japan,,189,right
+243028,Jan Bednarek,Centre-Back,1996-04-12,Poland,,189,right
+40611,Ryan Bertrand,Left-Back,1989-08-05,England,,179,left
+250478,Matt Targett,Left-Back,1995-09-18,England,Scotland,183,left
+226968,Sam McQueen,Left-Back,1995-02-06,England,,181,left
+112988,Cédric Soares,Right-Back,1991-08-31,Portugal,Germany,171,right
+60583,Jérémy Pied,Right-Back,1989-02-23,France,,173,right
+170934,Mario Lemina,Defensive Midfield,1993-09-01,Gabon,France,184,right
+66100,Oriol Romeu,Defensive Midfield,1991-09-24,Spain,,183,right
+167799,Pierre-Emile Højbjerg,Defensive Midfield,1995-08-05,Denmark,France,185,right
+181579,James Ward-Prowse,Central Midfield,1994-11-01,England,,177,right
+28973,Steven Davis,Central Midfield,1985-01-01,Northern Ireland,,172,right
+226973,Harrison Reed,Central Midfield,1995-01-27,England,,181,right
+232271,Sofiane Boufal,Left Winger,1993-09-17,Morocco,France,175,right
+129078,Nathan Redmond,Right Winger,1994-03-06,England,Jamaica,173,right
+36139,Dusan Tadic,Right Winger,1988-11-20,Serbia,,181,left
+286919,Josh Sims,Right Winger,1997-03-28,England,,174,right
+184672,Guido Carrillo,Centre-Forward,1991-05-25,Argentina,Italy,187,right
+112343,Manolo Gabbiadini,Centre-Forward,1991-11-26,Italy,,186,left
+129627,Charlie Austin,Centre-Forward,1989-07-05,England,,188,right
+37304,Shane Long,Centre-Forward,1987-01-22,Ireland,,180,both
+227183,Sam Gallagher,Centre-Forward,1995-09-15,England,Scotland,193,right
+444208,Michael Obafemi,Centre-Forward,2000-07-06,Ireland,Nigeria,170,right
+128899,Jack Butland,Goalkeeper,1993-03-10,England,,196,right
+13460,Lee Grant,Goalkeeper,1983-01-27,England,,193,right
+138335,Jakob Haugaard,Goalkeeper,1992-05-01,Denmark,,199,right
+122675,Kevin Wimmer,Centre-Back,1992-11-15,Austria,,187,left
+112052,Bruno Martins Indi,Centre-Back,1992-02-08,Netherlands,Portugal,185,left
+45861,Ryan Shawcross,Centre-Back,1987-10-04,England,Wales,191,right
+43763,Erik Pieters,Centre-Back,1988-08-07,Netherlands,,183,left
+53173,Philipp Wollscheid,Centre-Back,1989-03-06,Germany,,,
+31642,Geoff Cameron,Centre-Back,1985-07-11,United States,,190,right
+347666,Ryan Sweeney,Centre-Back,1997-04-15,Ireland,England,193,left
+298091,Harry Souttar,Centre-Back,1998-10-22,Australia,Scotland,198,right
+148967,Konstantinos Stafylidis,Left-Back,1993-12-02,Greece,,178,left
+419929,Josh Tymon,Left-Back,1999-05-22,England,,180,left
+159692,Moritz Bauer,Right-Back,1992-01-25,Austria,Switzerland,181,right
+3881,Glen Johnson,Right-Back,1984-08-23,England,,182,both
+430788,Tom Edwards,Right-Back,1999-01-22,England,,176,right
+51452,Joe Allen,Central Midfield,1990-03-14,Wales,,170,right
+211325,Badou Ndiaye,Central Midfield,1990-10-27,Senegal,,180,right
+28990,Charlie Adam,Central Midfield,1985-12-10,Scotland,,185,left
+3547,Darren Fletcher,Central Midfield,1984-02-01,Scotland,,184,right
+357967,Lasse Sørensen,Right Midfield,1999-10-21,Denmark,,185,right
+86792,Xherdan Shaqiri,Attacking Midfield,1991-10-10,Switzerland,Kosovo,169,left
+312017,Ramadan Sobhi,Attacking Midfield,1997-01-23,Egypt,,183,right
+15760,Ibrahim Afellay,Attacking Midfield,1986-04-02,Netherlands,Morocco,181,right
+34838,Stephen Ireland,Attacking Midfield,1986-08-22,Ireland,,173,right
+134936,Jesé,Left Winger,1993-02-26,Spain,,178,right
+338673,Thibaud Verlinden,Left Winger,1999-07-09,Belgium,France,174,right
+44675,Bojan Krkic,Second Striker,1990-08-28,Spain,Serbia,170,right
+128897,Saido Berahino,Centre-Forward,1993-08-04,Burundi,England,180,right
+45660,Eric-Maxim Choupo-Moting,Centre-Forward,1989-03-23,Cameroon,Germany,191,right
+62049,Mame Diouf,Centre-Forward,1987-12-16,Senegal,,185,right
+4072,Peter Crouch,Centre-Forward,1981-01-30,England,Ireland,201,right
+286005,Julien Ngoy,Centre-Forward,1997-11-02,Belgium,DR Congo,185,right
+382554,Tyrese Campbell,Centre-Forward,1999-12-28,England,Jamaica,185,left
+29692,Lukasz Fabianski,Goalkeeper,1985-04-18,Poland,,190,right
+56631,Erwin Mulder,Goalkeeper,1989-03-03,Netherlands,,193,right
+75890,Kristoffer Nordfeldt,Goalkeeper,1989-06-23,Sweden,,190,right
+287431,Alfie Mawson,Centre-Back,1994-01-19,England,,189,right
+85475,Federico Fernández,Centre-Back,1989-02-21,Argentina,Italy,189,right
+67421,Kyle Bartley,Centre-Back,1991-05-22,England,Jamaica,194,right
+187105,Mike van der Hoorn,Centre-Back,1992-10-15,Netherlands,,190,right
+297212,Joe Rodon,Centre-Back,1997-10-22,Wales,,193,right
+38073,Martin Olsson,Left-Back,1988-05-17,Sweden,,178,left
+66219,Kyle Naughton,Right-Back,1988-11-17,England,Ireland,181,right
+66550,Ángel Rangel,Right-Back,1982-11-28,Spain,,188,right
+214666,Connor Roberts,Right-Back,1995-09-23,Wales,,175,right
+63342,Leroy Fer,Defensive Midfield,1990-01-05,Netherlands,Curacao,188,right
+81796,Sung-yueng Ki,Defensive Midfield,1989-01-24,"Korea, South",,189,right
+265471,Matt Grimes,Defensive Midfield,1995-07-15,England,,178,left
+256652,Adnan Maric,Defensive Midfield,1997-02-17,Sweden,Bosnia-Herzegovina,181,
+258027,Renato Sanches,Central Midfield,1997-08-18,Portugal,Sao Tome and Principe,176,right
+122223,Sam Clucas,Central Midfield,1990-09-25,England,,178,left
+202984,Roque Mesa,Central Midfield,1989-06-07,Spain,,172,right
+121279,Tom Carroll,Central Midfield,1992-05-28,England,,177,left
+40043,Leon Britton,Central Midfield,1982-09-16,England,,167,right
+171260,Jay Fulton,Central Midfield,1994-04-01,Scotland,England,185,right
+169566,Adam King,Central Midfield,1995-10-11,Scotland,,180,right
+240083,George Byers,Central Midfield,1996-05-29,Scotland,England,180,right
+45403,André Ayew,Left Winger,1989-12-17,Ghana,France,175,left
+14066,Wayne Routledge,Left Winger,1985-01-07,England,Jamaica,170,right
+374889,Kenji Gorré,Left Winger,1994-09-29,Curacao,Netherlands,174,right
+108354,Jordan Ayew,Right Winger,1991-09-11,Ghana,France,182,right
+72462,Luciano Narsingh,Right Winger,1990-09-13,Netherlands,Suriname,175,right
+37011,Nathan Dyer,Right Winger,1987-11-29,England,Jamaica,165,right
+319301,Daniel James,Right Winger,1997-11-10,Wales,England,171,right
+81808,Wilfried Bony,Centre-Forward,1988-12-10,Cote d'Ivoire,United Kingdom,183,right
+298477,Oli McBurnie,Centre-Forward,1996-06-04,Scotland,England,188,right
+298231,Courtney Baker-Richardson,Centre-Forward,1995-12-05,England,,185,right
+17965,Hugo Lloris,Goalkeeper,1986-12-26,France,,188,left
+26276,Michel Vorm,Goalkeeper,1983-10-20,Netherlands,Suriname,183,right
+195488,Paulo Gazzaniga,Goalkeeper,1992-01-02,Argentina,Italy,195,right
+282823,Alfie Whiteman,Goalkeeper,1998-10-02,England,,188,right
+42710,Toby Alderweireld,Centre-Back,1989-03-02,Belgium,,187,right
+341429,Davinson Sánchez,Centre-Back,1996-06-12,Colombia,,187,right
+175722,Eric Dier,Centre-Back,1994-01-15,England,Portugal,191,right
+43250,Jan Vertonghen,Centre-Back,1987-04-24,Belgium,,189,left
+192765,Ben Davies,Centre-Back,1993-04-24,Wales,,181,left
+341049,Cameron Carter-Vickers,Centre-Back,1997-12-31,United States,England,183,right
+50174,Danny Rose,Left-Back,1990-07-02,England,Jamaica,173,left
+95810,Kieran Trippier,Right-Back,1990-09-19,England,,173,right
+127032,Serge Aurier,Right-Back,1992-12-24,Cote d'Ivoire,,176,right
+480763,Juan Foyth,Right-Back,1998-01-12,Argentina,Spain,187,right
+341051,Kyle Walker-Peters,Right-Back,1997-04-13,England,Jamaica,173,right
+77760,Victor Wanyama,Defensive Midfield,1991-06-25,Kenya,,184,right
+249126,Harry Winks,Defensive Midfield,1996-02-02,England,,178,right
+69633,Christian Eriksen,Central Midfield,1992-02-14,Denmark,,182,right
+46001,Moussa Sissoko,Central Midfield,1989-08-16,France,Mali,187,right
+19368,Mousa Dembélé,Central Midfield,1987-07-16,Belgium,Mali,185,left
+243589,Josh Onomah,Central Midfield,1997-04-27,England,Nigeria,185,right
+258912,Luke Amos,Central Midfield,1997-02-23,England,Nigeria,179,right
+406637,Tashan Oakley-Boothe,Central Midfield,2000-02-14,England,Jamaica,182,right
+320913,Anthony Georgiou,Left Midfield,1997-02-24,Cyprus,England,179,left
+207929,Dele Alli,Attacking Midfield,1996-04-11,England,Nigeria,188,right
+91845,Heung-min Son,Left Winger,1992-07-08,"Korea, South",,184,both
+77100,Lucas Moura,Right Winger,1992-08-13,Brazil,,172,right
+111630,Erik Lamela,Right Winger,1992-03-04,Argentina,Spain,184,left
+132098,Harry Kane,Centre-Forward,1993-07-28,England,,188,right
+207015,Vincent Janssen,Centre-Forward,1994-06-15,Netherlands,,185,left
+35564,Fernando Llorente,Centre-Forward,1985-02-26,Spain,,195,right
+357397,Kazaiah Sterling,Centre-Forward,1998-11-09,England,Jamaica,175,right
+16408,Orestis Karnezis,Goalkeeper,1985-07-11,Greece,,190,right
+47659,Costel Pantilimon,Goalkeeper,1987-02-01,Romania,,203,right
+19059,Heurelho Gomes,Goalkeeper,1981-02-15,Brazil,,191,right
+120186,Daniel Bachmann,Goalkeeper,1994-07-09,Austria,,191,right
+81512,Christian Kabasele,Centre-Back,1991-02-24,Belgium,DR Congo,187,right
+37981,Sebastian Prödl,Centre-Back,1987-06-21,Austria,,194,right
+76799,Miguel Britos,Centre-Back,1985-07-17,Uruguay,,189,left
+59606,Craig Cathcart,Centre-Back,1989-02-06,Northern Ireland,,189,right
+27114,Younès Kaboul,Centre-Back,1986-01-04,France,Morocco,192,right
+38145,Adrian Mariappa,Centre-Back,1986-10-03,Jamaica,England,179,right
+129893,Molla Wagué,Centre-Back,1991-02-21,Mali,France,191,right
+183161,Tommie Hoban,Centre-Back,1994-01-24,Ireland,England,188,right
+506213,Joy Mukena,Centre-Back,1999-07-03,England,DR Congo,190,
+92899,Marvin Zeegelaar,Left-Back,1990-08-12,Netherlands,Suriname,186,left
+41112,Jose Cholevas,Left-Back,1984-06-27,Greece,Germany,,
+60744,Daryl Janmaat,Right-Back,1989-07-22,Netherlands,,185,right
+76467,Kiko Femenía,Right-Back,1991-02-02,Spain,,174,right
+210081,Didier Ndong,Defensive Midfield,1994-06-17,Gabon,,179,right
+63494,Étienne Capoue,Defensive Midfield,1988-07-11,France,Guadeloupe,189,right
+128900,Nathaniel Chalobah,Defensive Midfield,1994-12-12,England,Sierra Leone,185,right
+127187,Abdoulaye Doucouré,Central Midfield,1993-01-01,Mali,France,183,right
+207014,Will Hughes,Central Midfield,1995-04-17,England,,185,left
+112302,Roberto Pereyra,Central Midfield,1991-01-07,Argentina,,182,both
+73484,Tom Cleverley,Central Midfield,1989-08-12,England,,175,right
+14081,Ben Watson,Central Midfield,1985-07-09,England,,178,right
+479945,Carl Stewart,Central Midfield,1997-05-02,England,,175,right
+135057,André Carrillo,Attacking Midfield,1991-06-14,Peru,Portugal,180,right
+55619,Nordin Amrabat,Right Winger,1987-03-31,Morocco,Netherlands,179,right
+303259,Dodi Lukébakio,Right Winger,1997-09-24,Belgium,DR Congo,187,left
+378710,Richarlison,Centre-Forward,1997-05-10,Brazil,,184,right
+120565,Andre Gray,Centre-Forward,1991-06-26,Jamaica,England,178,right
+129476,Gerard Deulofeu,Centre-Forward,1994-03-13,Spain,,177,right
+65477,Troy Deeney,Centre-Forward,1988-06-29,England,Jamaica,184,right
+35249,Stefano Okaka,Centre-Forward,1989-08-09,Italy,Nigeria,186,right
+295331,Isaac Success,Centre-Forward,1996-01-07,Nigeria,,182,right
+236513,Jerome Sinclair,Centre-Forward,1996-09-20,England,,181,right
+479939,Michael Folivi,Centre-Forward,1998-02-25,England,Ghana,180,right
+13572,Ben Foster,Goalkeeper,1983-04-03,England,,193,left
+3838,Boaz Myhill,Goalkeeper,1982-11-09,Wales,United States,191,right
+245625,Alex Palmer,Goalkeeper,1996-08-10,England,,191,right
+42412,Jonny Evans,Centre-Back,1988-01-03,Northern Ireland,,188,both
+121477,Craig Dawson,Centre-Back,1990-05-06,England,,188,right
+111524,Ahmed Hegazy,Centre-Back,1991-01-25,Egypt,,193,right
+122980,Ali Gabr,Centre-Back,1989-01-10,Egypt,,193,right
+40567,Gareth McAuley,Centre-Back,1979-12-05,Northern Ireland,,191,right
+494684,Kyle Jameson,Centre-Back,1998-09-11,England,,183,left
+507254,Nathan Ferguson,Centre-Back,2000-10-06,England,Jamaica,184,right
+44792,Kieran Gibbs,Left-Back,1989-09-26,England,,181,left
+460255,Max Melbourne,Left-Back,1998-10-24,England,Wales,178,left
+111508,Allan Nyom,Right-Back,1988-05-10,Cameroon,France,189,right
+392774,Kane Wilson,Right-Back,2000-03-11,England,,178,right
+45184,Grzegorz Krychowiak,Defensive Midfield,1990-01-29,Poland,,187,right
+61832,Jake Livermore,Defensive Midfield,1989-11-14,England,,180,right
+45330,Claudio Yacob,Defensive Midfield,1987-07-18,Argentina,Italy,182,right
+387331,Sam Field,Defensive Midfield,1998-05-08,England,,191,left
+27614,James Morrison,Central Midfield,1986-05-25,Scotland,England,183,right
+36814,Chris Brunt,Central Midfield,1984-12-14,Northern Ireland,,187,left
+456877,Rekeem Harper,Central Midfield,2000-03-08,England,Jamaica,183,right
+85935,James McClean,Left Midfield,1989-04-22,Ireland,Northern Ireland,180,left
+59631,Nacer Chadli,Left Winger,1989-08-02,Belgium,Morocco,187,right
+433184,Rayhaan Tulloch,Left Winger,2001-01-20,England,,178,right
+341317,Oliver Burke,Right Winger,1997-04-07,Scotland,,188,right
+77274,Matt Phillips,Right Winger,1991-03-13,Scotland,England,183,right
+314266,Jonathan Leko,Right Winger,1999-04-24,England,DR Congo,182,right
+80197,Salomón Rondón,Centre-Forward,1989-09-16,Venezuela,,189,right
+53360,Jay Rodríguez,Centre-Forward,1989-07-29,England,Spain,185,right
+296986,Tyler Roberts,Centre-Forward,1999-01-12,Wales,England,180,right
+65976,Hal Robson-Kanu,Centre-Forward,1989-05-21,Wales,England,183,left
+71271,Adrián,Goalkeeper,1987-01-03,Spain,,190,right
+431422,Nathan Trott,Goalkeeper,1998-11-21,England,Bermuda,188,left
+48002,Angelo Ogbonna,Centre-Back,1988-05-23,Italy,Nigeria,191,left
+37526,Winston Reid,Centre-Back,1988-07-03,New Zealand,Denmark,191,right
+314295,Reece Oxford,Centre-Back,1998-12-16,England,Jamaica,190,right
+33829,José Fonte,Centre-Back,1983-12-22,Portugal,,191,right
+264220,Reece Burke,Centre-Back,1996-09-02,England,,189,right
+12691,James Collins,Centre-Back,1983-08-23,Wales,,188,right
+339789,Josh Pask,Centre-Back,1997-11-01,England,,187,right
+92571,Aaron Cresswell,Left-Back,1989-12-15,England,,170,left
+181380,Arthur Masuaku,Left-Back,1993-11-07,DR Congo,France,179,left
+5285,Patrice Evra,Left-Back,1981-05-15,France,Senegal,174,left
+332338,Vashon Neufville,Left-Back,1999-07-18,England,,172,
+20007,Pablo Zabaleta,Right-Back,1985-01-16,Argentina,Spain,176,right
+236953,Sam Byram,Right-Back,1993-09-16,England,,183,right
+468002,Ben Johnson,Right-Back,2000-01-24,England,,184,right
+66934,Cheikhou Kouyaté,Defensive Midfield,1989-12-21,Senegal,Belgium,189,right
+247555,Edimilson Fernandes,Defensive Midfield,1996-04-15,Switzerland,Portugal,187,right
+242606,Josh Cullen,Defensive Midfield,1996-04-07,Ireland,England,175,right
+149729,João Mário,Central Midfield,1993-01-19,Portugal,Angola,179,right
+357662,Declan Rice,Central Midfield,1999-01-14,England,Ireland,188,right
+101213,Pedro Obiang,Central Midfield,1992-03-27,Equatorial Guinea,Spain,186,right
+31835,Mark Noble,Central Midfield,1987-05-08,England,Ireland,180,right
+242644,Moses Makasi,Central Midfield,1995-09-22,England,DR Congo,180,left
+391719,Domingos Quina,Central Midfield,1999-11-18,Portugal,Guinea-Bissau,173,right
+135853,Manuel Lanzini,Attacking Midfield,1993-02-15,Argentina,Italy,170,right
+349300,Sead Haksabanovic,Left Winger,1999-05-04,Montenegro,Sweden,174,right
+234807,Martin Samuelsen,Left Winger,1997-04-17,Norway,,189,right
+391470,Marcus Browne,Left Winger,1997-12-18,England,,178,right
+337321,Nathan Holland,Left Winger,1998-06-19,England,Barbados,176,right
+22614,Robert Snodgrass,Right Winger,1987-09-07,Scotland,,182,left
+342048,Grady Diangana,Right Winger,1998-04-19,DR Congo,England,180,left
+41384,Marko Arnautovic,Centre-Forward,1989-04-19,Austria,Serbia,190,both
+50935,Chicharito,Centre-Forward,1988-06-01,Mexico,,175,right
+104124,Michail Antonio,Centre-Forward,1990-03-28,Jamaica,England,180,right
+48066,Andy Carroll,Centre-Forward,1989-01-06,England,,194,left
+291544,Jordan Hugill,Centre-Forward,1992-06-04,England,,183,right
+120610,Diafra Sakho,Centre-Forward,1989-12-24,Senegal,France,183,right
+302371,Toni Martínez,Centre-Forward,1997-06-30,Spain,,187,right
+72476,Bernd Leno,Goalkeeper,1992-03-04,Germany,,190,right
+111873,Emiliano Martínez,Goalkeeper,1992-09-02,Argentina,Spain,195,right
+34322,Sokratis Papastathopoulos,Centre-Back,1988-06-09,Greece,,186,right
+251885,Julio Pleguezuelo,Centre-Back,1997-01-26,Spain,,180,right
+392761,Zech Medley,Centre-Back,2000-07-09,England,,195,left
+2865,Stephan Lichtsteiner,Right-Back,1984-01-16,Switzerland,,182,right
+318077,Lucas Torreira,Defensive Midfield,1996-02-11,Uruguay,Spain,166,right
+465830,Mattéo Guendouzi,Central Midfield,1999-04-14,France,Morocco,185,right
+165007,Denis Suárez,Attacking Midfield,1994-01-06,Spain,,176,right
+392765,Emile Smith Rowe,Attacking Midfield,2000-07-28,England,,182,right
+245744,Takuma Asano,Right Winger,1994-11-10,Japan,,173,right
+433177,Bukayo Saka,Right Winger,2001-09-05,England,Nigeria,178,left
+503768,Tyreece John-Jules,Centre-Forward,2001-02-14,England,Dominica,183,right
+357658,Mark Travers,Goalkeeper,1999-05-18,Ireland,,191,right
+480987,Chris Mepham,Centre-Back,1997-11-05,Wales,England,190,right
+249513,Diego Rico,Left-Back,1993-02-23,Spain,,183,left
+262980,Jefferson Lerma,Defensive Midfield,1994-10-25,Colombia,,179,right
+611906,Nnamdi Ofoborh,Central Midfield,1999-11-07,Nigeria,England,175,right
+365770,Alexandru Dobre,Left Winger,1998-08-30,Romania,,185,both
+277033,David Brooks,Right Winger,1997-07-08,Wales,England,173,left
+398402,Sam Surridge,Centre-Forward,1998-07-28,England,,190,right
+61814,David Button,Goalkeeper,1989-02-27,England,,191,right
+73564,Jason Steele,Goalkeeper,1990-08-18,England,,188,right
+403151,Robert Sánchez,Goalkeeper,1997-11-18,Spain,England,197,right
+134270,Dan Burn,Centre-Back,1992-05-09,England,,201,left
+56100,Leon Balogun,Centre-Back,1988-06-28,Nigeria,Germany,190,right
+367284,Leo Østigård,Centre-Back,1999-11-28,Norway,,183,right
+335593,Ben Barclay,Centre-Back,1996-10-07,England,,187,right
+364258,Bernardo,Left-Back,1995-05-14,Brazil,,186,left
+68645,Martín Montoya,Right-Back,1991-04-14,Spain,,175,right
+335721,Ben White,Right-Back,1997-10-08,England,,186,right
+410425,Yves Bissouma,Defensive Midfield,1996-08-30,Mali,Cote d'Ivoire,182,right
+433976,Tudor Băluță,Defensive Midfield,1999-03-27,Romania,,192,right
+534033,Alexis Mac Allister,Central Midfield,1998-12-24,Argentina,Italy,176,right
+335598,Will Collar,Central Midfield,1997-02-03,England,,178,right
+309180,Jan Mlakar,Left Winger,1998-10-23,Slovenia,,183,right
+213268,Alireza Jahanbakhsh,Right Winger,1993-08-11,Iran,Netherlands,181,right
+312239,Percy Tau,Right Winger,1994-05-13,South Africa,,175,left
+177065,Florin Andone,Centre-Forward,1993-04-11,Romania,Spain,181,right
+325443,Viktor Gyökeres,Centre-Forward,1998-06-04,Sweden,Hungary,189,right
+128904,Ben Gibson,Centre-Back,1993-01-15,England,,185,left
+641441,Ali Koiki,Left-Back,1999-08-22,England,Nigeria,187,left
+503683,Anthony Driscoll-Glennon,Left-Back,1999-11-26,England,,181,left
+397102,Josh Benson,Central Midfield,1999-12-05,England,,175,right
+101500,Matej Vydra,Centre-Forward,1992-05-01,Czech Republic,,180,right
+385922,Ntumba Massanka,Centre-Forward,1996-11-30,England,DR Congo,191,right
+61694,Neil Etheridge,Goalkeeper,1990-02-07,Philippines,England,188,right
+33754,Alex Smithies,Goalkeeper,1990-03-05,England,,189,right
+4190,Brian Murphy,Goalkeeper,1983-05-07,Ireland,,185,right
+79723,Sean Morrison,Centre-Back,1991-01-08,England,Ireland,194,right
+60990,Bruno Ecuele Manga,Centre-Back,1988-07-16,Gabon,France,186,right
+114093,Greg Cunningham,Centre-Back,1991-01-31,Ireland,,183,left
+28984,Sol Bamba,Centre-Back,1985-01-13,Cote d'Ivoire,France,190,right
+34559,Matthew Connolly,Centre-Back,1987-09-24,England,,188,right
+611845,Ciaron Brown,Centre-Back,1998-01-14,Northern Ireland,England,185,left
+90964,Joe Bennett,Left-Back,1990-03-28,England,,178,left
+126014,Leandro Bacuna,Right-Back,1991-08-21,Curacao,Netherlands,180,right
+38094,Lee Peltier,Right-Back,1986-12-11,England,Antigua and Barbuda,178,right
+120241,Jazz Richards,Right-Back,1991-04-12,Wales,,174,right
+344004,Cameron Coxe,Right-Back,1998-12-18,Wales,,185,right
+63821,Aron Gunnarsson,Defensive Midfield,1989-04-22,Iceland,,177,right
+263856,Víctor Camarasa,Central Midfield,1994-05-28,Spain,,183,right
+195680,Joe Ralls,Central Midfield,1993-10-12,England,,178,left
+81190,Loïc Damour,Central Midfield,1991-01-08,France,Réunion,178,right
+93626,Stuart O'Keefe,Central Midfield,1991-03-04,England,,173,right
+407487,Lloyd Humphries,Central Midfield,1997-10-03,Wales,,176,right
+199528,Josh Murphy,Left Winger,1995-02-24,England,Ireland,173,right
+58993,Junior Hoilett,Left Winger,1990-06-05,Canada,Jamaica,174,right
+186186,Bobby De Cordova-Reid,Right Winger,1993-02-02,Jamaica,England,170,right
+125409,Nathaniel Méndez-Laing,Right Winger,1992-04-15,Guatemala,England,178,right
+136501,Kadeem Harris,Right Winger,1993-06-08,England,,174,right
+104586,Lee Tomlin,Second Striker,1989-01-12,England,,180,right
+135213,Kenneth Zohore,Centre-Forward,1994-01-31,Denmark,Cote d'Ivoire,189,left
+169555,Callum Paterson,Centre-Forward,1994-10-13,Scotland,England,183,right
+66994,Gary Madine,Centre-Forward,1990-08-24,England,,191,right
+124172,Danny Ward,Centre-Forward,1990-12-09,England,,180,left
+134657,Omar Bogle,Centre-Forward,1993-07-26,England,Ghana,187,left
+238185,Rhys Healey,Centre-Forward,1994-12-06,England,,180,right
+347439,Jack McKay,Centre-Forward,1996-11-19,Scotland,England,190,right
+192279,Kepa Arrizabalaga,Goalkeeper,1994-10-03,Spain,,188,right
+396859,Jamie Cumming,Goalkeeper,1999-09-04,England,,185,right
+465955,Marcin Bulka,Goalkeeper,1999-10-04,Poland,,199,right
+131708,Kenneth Omeruo,Centre-Back,1993-10-17,Nigeria,,185,right
+245893,Matt Miazga,Centre-Back,1995-07-19,United States,Poland,193,right
+392757,Marc Guéhi,Centre-Back,2000-07-13,England,Cote d'Ivoire,182,right
+224884,Abdul Rahman Baba,Left-Back,1994-07-02,Ghana,,179,left
+102017,Jorginho,Defensive Midfield,1991-12-20,Italy,Brazil,178,right
+51471,Mateo Kovacic,Central Midfield,1994-05-06,Croatia,,177,right
+205938,Mario Pasalic,Central Midfield,1995-02-09,Croatia,,188,right
+488362,Conor Gallagher,Central Midfield,2000-02-06,England,Ireland,182,right
+392766,George McEachran,Central Midfield,2000-08-30,England,Scotland,172,left
+222830,Danilo Pantic,Attacking Midfield,1996-10-26,Serbia,,183,right
+294798,Nathan,Attacking Midfield,1996-03-13,Brazil,,177,right
+315779,Christian Pulisic,Right Winger,1998-09-18,United States,Croatia,177,right
+39153,Gonzalo Higuaín,Centre-Forward,1987-12-10,Argentina,France,184,right
+64399,Vicente Guaita,Goalkeeper,1987-01-10,Spain,,190,right
+424901,Joe Tupper,Goalkeeper,1997-11-15,England,,184,right
+611650,Sam Woods,Centre-Back,1998-09-11,England,,185,right
+432293,Luke Dreher,Central Midfield,1998-11-27,England,,184,right
+146164,Max Meyer,Attacking Midfield,1995-09-18,Germany,,173,right
+611651,Giovanni McGregor,Attacking Midfield,1999-01-09,England,,176,right
+329813,João Virgínia,Goalkeeper,1999-10-10,Portugal,,192,left
+289446,Yerry Mina,Centre-Back,1994-09-23,Colombia,,195,right
+126664,Lucas Digne,Left-Back,1993-07-20,France,,178,left
+221025,André Gomes,Central Midfield,1993-07-30,Portugal,,190,right
+258916,Kieran Dowell,Attacking Midfield,1997-10-10,England,,183,left
+175169,Bernard,Left Winger,1992-09-08,Brazil,,167,right
+380415,Henry Onyekuru,Left Winger,1997-06-05,Nigeria,,175,right
+207302,Sergio Rico,Goalkeeper,1993-09-01,Spain,,196,right
+116648,Marcus Bettinelli,Goalkeeper,1992-05-24,England,Italy,193,right
+45882,Fabri,Goalkeeper,1987-12-31,Spain,Uruguay,184,
+60558,Maxime Le Marchand,Centre-Back,1989-10-11,France,,185,left
+145466,Tim Ream,Centre-Back,1987-10-05,United States,,186,left
+142022,Marcelo Djaló,Centre-Back,1993-10-08,Guinea-Bissau,Spain,193,right
+392775,Ryan Sessegnon,Left-Back,2000-05-18,England,,178,left
+194460,Joe Bryan,Left-Back,1993-09-17,England,,170,left
+158623,Cyrus Christie,Right-Back,1992-09-30,Ireland,England,188,right
+59641,Denis Odoi,Right-Back,1988-05-27,Ghana,Belgium,178,right
+406558,Steven Sessegnon,Right-Back,2000-05-18,England,,175,right
+178614,Jean Michaël Seri,Defensive Midfield,1991-07-19,Cote d'Ivoire,,168,right
+42234,Håvard Nordtveit,Defensive Midfield,1990-06-21,Norway,,188,right
+36529,Kevin McDonald,Defensive Midfield,1988-11-04,Scotland,,192,right
+160380,Ibrahima Cissé,Defensive Midfield,1994-02-28,Guinea,Belgium,184,right
+354361,Frank Anguissa,Central Midfield,1995-11-16,Cameroon,,184,right
+123275,Tom Cairney,Central Midfield,1991-01-20,Scotland,England,185,left
+62008,Stefan Johansen,Central Midfield,1991-01-08,Norway,,182,left
+315762,Luca de la Torre,Central Midfield,1998-05-23,United States,Spain,177,right
+406634,Matt O'Riley,Central Midfield,2000-11-21,Denmark,England,189,left
+565822,Harvey Elliott,Central Midfield,2003-04-04,England,,170,left
+58205,André Schürrle,Left Winger,1990-11-06,Germany,,,
+16135,Ryan Babel,Left Winger,1986-12-19,Netherlands,Suriname,185,right
+111422,Neeskens Kebano,Left Winger,1992-03-10,DR Congo,France,170,right
+77974,Floyd Ayité,Left Winger,1988-12-15,Togo,France,175,right
+214316,Luciano Vietto,Centre-Forward,1993-12-05,Argentina,Italy,173,right
+290951,Aboubakar Kamara,Centre-Forward,1995-03-07,Mauritania,France,177,right
+9335,Rui Fonte,Centre-Forward,1990-04-23,Portugal,,181,right
+93922,Erik Durm,Right-Back,1992-05-12,Germany,,183,right
+348863,Juninho Bacuna,Central Midfield,1997-08-07,Curacao,Netherlands,178,right
+657994,Aaron Rowe,Right Midfield,2000-09-07,England,Jamaica,168,right
+566349,Matty Daly,Attacking Midfield,2001-03-10,England,,175,right
+453594,Adama Diakhaby,Right Winger,1996-07-05,France,Senegal,184,left
+260806,Isaac Mbenza,Right Winger,1996-03-08,Belgium,DR Congo,188,right
+314183,Karlan Grant,Centre-Forward,1997-09-18,England,Scotland,183,right
+320141,Çağlar Söyüncü,Centre-Back,1996-05-23,Türkiye,,185,both
+293168,Filip Benkovic,Centre-Back,1997-07-13,Croatia,,194,right
+271997,Callum Elder,Left-Back,1995-01-27,Australia,Scotland,180,left
+215876,Ricardo Pereira,Right-Back,1993-10-06,Portugal,Cape Verde,175,right
+249565,Youri Tielemans,Central Midfield,1997-05-07,Belgium,DR Congo,177,right
+461882,Khanya Leshabela,Central Midfield,1999-09-18,South Africa,,175,right
+294057,James Maddison,Attacking Midfield,1996-11-23,England,,175,right
+246579,Bartosz Kapustka,Attacking Midfield,1996-12-23,Poland,,179,right
+118287,Rachid Ghezzal,Right Winger,1992-05-09,Algeria,France,182,left
+105470,Alisson,Goalkeeper,1992-10-02,Brazil,,193,right
+346551,Kamil Grabara,Goalkeeper,1999-01-08,Poland,,195,right
+340918,Caoimhín Kelleher,Goalkeeper,1998-11-23,Ireland,,188,right
+485583,Ki-Jana Hoever,Right-Back,2002-01-18,Netherlands,Suriname,183,right
+225693,Fabinho,Defensive Midfield,1993-10-23,Brazil,,188,right
+302215,Naby Keïta,Central Midfield,1995-02-10,Guinea,,172,right
+264660,Isaac Christie-Davies,Attacking Midfield,1997-10-18,Wales,England,188,right
+279455,Harry Wilson,Right Winger,1997-03-22,Wales,England,173,left
+400831,Rafael Camacho,Right Winger,2000-05-22,Portugal,Angola,175,both
+406560,Rhian Brewster,Centre-Forward,2000-04-01,England,Barbados,180,right
+371021,Arijanet Muric,Goalkeeper,1998-11-07,Kosovo,Montenegro,198,right
+339253,Daniel Grimshaw,Goalkeeper,1998-01-16,England,,185,right
+340460,Philippe Sandler,Centre-Back,1997-02-10,Netherlands,United States,190,right
+210178,Pablo Marí,Centre-Back,1993-08-31,Spain,,193,left
+282199,Erik Palmer-Brown,Centre-Back,1997-04-24,United States,,186,right
+466794,Eric García,Centre-Back,2001-01-09,Spain,,182,right
+277723,Cameron Humphreys,Centre-Back,1998-08-22,England,,187,right
+382553,Luke Bolton,Right-Back,1999-10-07,England,,174,right
+114365,Luke Brattan,Defensive Midfield,1990-03-08,Australia,England,175,right
+395239,Claudio Gomes,Defensive Midfield,2000-07-23,France,Guinea-Bissau,171,right
+261504,Aleix García,Central Midfield,1997-06-28,Spain,,173,right
+447661,Douglas Luiz,Central Midfield,1998-05-09,Brazil,,177,right
+103559,Mix Diskerud,Central Midfield,1990-10-02,United States,Norway,184,right
+406640,Felix Nmecha,Central Midfield,2000-10-10,Germany,England,190,right
+466802,Adrián Bernabé,Central Midfield,2001-05-26,Spain,,170,left
+484551,Taylor Richards,Central Midfield,2000-12-04,England,,180,left
+429790,Luka Ilic,Attacking Midfield,1999-07-02,Serbia,,185,left
+226739,Anthony Cáceres,Attacking Midfield,1992-09-29,Australia,Uruguay,173,right
+345654,Marlos Moreno,Left Winger,1996-09-20,Colombia,,173,right
+392763,Ian Poveda,Right Winger,2000-02-09,Colombia,England,167,left
+487180,Nabil Touaizi,Centre-Forward,2001-02-01,Morocco,Spain,183,right
+507700,Brandon Williams,Left-Back,2000-09-03,England,,180,right
+357147,Diogo Dalot,Right-Back,1999-03-18,Portugal,,183,right
+505219,James Garner,Defensive Midfield,2001-03-13,England,,182,right
+191614,Fred,Central Midfield,1993-03-05,Brazil,,169,both
+203394,Andreas Pereira,Attacking Midfield,1996-01-01,Brazil,Belgium,178,right
+344830,Tahith Chong,Right Winger,1999-12-04,Netherlands,Curacao,185,left
+532826,Mason Greenwood,Right Winger,2001-10-01,England,,181,both
+353129,Nathan Harker,Goalkeeper,1998-11-05,England,,193,left
+135343,Fabian Schär,Centre-Back,1991-12-20,Switzerland,,186,right
+474382,Lewis Cass,Centre-Back,2000-02-27,England,,185,right
+484389,Kell Watts,Centre-Back,1999-11-03,England,,192,left
+241889,Antonio Barreca,Left-Back,1995-03-18,Italy,,180,left
+346707,Sean Longstaff,Central Midfield,1997-10-30,England,,187,right
+272999,Miguel Almirón,Right Winger,1994-02-10,Paraguay,,174,left
+288952,Callum Roberts,Right Winger,1997-04-14,England,,173,left
+230541,Yoshinori Muto,Centre-Forward,1992-07-15,Japan,,179,right
+341043,Harry Lewis,Goalkeeper,1997-12-20,England,,191,right
+186923,Jack Rose,Goalkeeper,1995-01-31,England,,190,right
+99331,Jannik Vestergaard,Centre-Back,1992-08-03,Denmark,Germany,199,both
+340990,Alfie Jones,Centre-Back,1997-10-07,England,,191,right
+406008,Yan Valery,Right-Back,1999-02-22,Tunisia,France,185,right
+530879,Kayne Ramsay,Right-Back,2000-10-10,England,,179,right
+104223,Jordy Clasie,Defensive Midfield,1991-06-27,Netherlands,,169,right
+130765,Stuart Armstrong,Central Midfield,1992-03-30,Scotland,,183,right
+332342,Callum Slattery,Central Midfield,1999-02-08,England,,180,right
+404586,Tyreke Johnson,Left Midfield,1998-11-03,England,,173,right
+315185,Jake Hesketh,Attacking Midfield,1996-03-27,England,,168,right
+186644,Mohamed Elyounoussi,Left Winger,1994-08-04,Norway,,178,right
+339795,Marcus Barnes,Centre-Forward,1996-12-01,England,Jamaica,185,left
+406559,Timothy Eyoma,Centre-Back,2000-01-29,England,Nigeria,183,right
+406638,Oliver Skipp,Defensive Midfield,2000-09-16,England,,175,right
+431424,George Marsh,Defensive Midfield,1998-11-05,England,,177,right
+365544,Pontus Dahlberg,Goalkeeper,1999-01-21,Sweden,,194,right
+286949,Adam Masina,Centre-Back,1994-01-02,Morocco,Italy,191,left
+467599,Ben Wilmot,Centre-Back,1999-11-04,England,Ireland,188,right
+453575,Jorge Segura,Centre-Back,1997-01-18,Colombia,,195,left
+170472,Dimitri Foulquier,Right-Back,1993-03-23,Guadeloupe,France,183,right
+335245,Marc Navarro,Right-Back,1995-07-02,Spain,,188,right
+538006,Kwasi Sibo,Central Midfield,1998-06-24,Ghana,,183,right
+252345,Ken Sema,Left Winger,1993-09-30,Sweden,DR Congo,180,left
+308801,Adalberto Peñaranda,Left Winger,1997-05-31,Venezuela,Spain,186,right
+459463,Cucho Hernández,Centre-Forward,1999-04-20,Colombia,Spain,176,right
+314959,Mamadou Obbi Oulare,Centre-Forward,1996-01-08,Belgium,Guinea,196,right
+442337,Filip Stuparevic,Centre-Forward,2000-08-30,Serbia,,184,left
+272622,Issa Diop,Centre-Back,1997-01-09,France,Senegal,194,right
+285548,Fabián Balbuena,Centre-Back,1991-08-23,Paraguay,,189,right
+140191,Ryan Fredericks,Right-Back,1992-10-10,England,Scotland,181,right
+51226,Carlos Sánchez,Defensive Midfield,1986-02-06,Colombia,,182,left
+419025,Conor Coventry,Defensive Midfield,2000-03-25,Ireland,England,177,right
+354134,Joe Powell,Central Midfield,1998-10-30,England,,,left
+18935,Samir Nasri,Attacking Midfield,1987-06-26,France,Algeria,177,right
+159372,Felipe Anderson,Left Winger,1993-04-15,Brazil,,175,right
+258011,Xande Silva,Left Winger,1997-03-16,Portugal,Angola,177,right
+69015,Andriy Yarmolenko,Right Winger,1989-10-23,Ukraine,,189,left
+73185,Lucas Pérez,Centre-Forward,1988-09-10,Spain,,180,left
+45026,Rui Patrício,Goalkeeper,1988-02-15,Portugal,,190,left
+29712,John Ruddy,Goalkeeper,1986-10-24,England,,192,right
+285033,Will Norris,Goalkeeper,1993-08-12,England,,195,left
+346175,Jack Ruddy,Goalkeeper,1997-12-27,Scotland,,195,right
+285583,Harry Burgoyne,Goalkeeper,1996-12-28,England,,193,right
+142310,Willy Boly,Centre-Back,1991-02-03,Cote d'Ivoire,France,195,right
+128901,Conor Coady,Centre-Back,1993-02-25,England,,185,right
+67252,Ryan Bennett,Centre-Back,1990-03-06,England,,188,right
+204198,Romain Saïss,Centre-Back,1990-03-26,Morocco,France,188,left
+87856,Roderick Miranda,Centre-Back,1991-03-30,Portugal,Brazil,193,right
+233124,Kortney Hause,Centre-Back,1995-07-16,England,Bermuda,191,left
+129067,Ethan Ebanks-Landell,Centre-Back,1992-12-16,England,Jamaica,188,right
+272621,Sylvain Deslandes,Centre-Back,1997-04-25,France,Cameroon,190,left
+525247,Maximilian Kilman,Centre-Back,1997-05-23,England,Ukraine,194,left
+357158,Rúben Vinagre,Left-Back,1999-04-09,Portugal,,174,left
+504581,Ryan Giles,Left-Back,2000-01-26,England,,183,left
+425894,Cameron John,Left-Back,1999-08-24,England,,181,left
+175446,Jonny Otto,Right-Back,1994-03-03,Spain,,175,both
+171679,Matt Doherty,Right-Back,1992-01-16,Ireland,,185,right
+133858,Phil Ofosu-Ayeh,Right-Back,1991-09-15,Ghana,Germany,183,right
+225161,Rúben Neves,Defensive Midfield,1997-03-13,Portugal,,180,right
+168157,Leander Dendoncker,Defensive Midfield,1995-04-15,Belgium,,188,right
+184382,Ming-Yang Yang,Defensive Midfield,1995-07-11,Switzerland,China,175,right
+403574,Elliot Watt,Defensive Midfield,2000-03-11,Scotland,England,175,
+29364,João Moutinho,Central Midfield,1986-09-08,Portugal,,170,right
+337787,Connor Ronan,Central Midfield,1998-03-06,Ireland,England,171,right
+429014,Morgan Gibbs-White,Attacking Midfield,2000-01-27,England,Jamaica,171,right
+149716,Ivan Cavaleiro,Left Winger,1993-10-18,Angola,Portugal,175,right
+426620,Pedro Gonçalves,Left Winger,1998-06-28,Portugal,,173,right
+173900,Hélder Costa,Right Winger,1994-01-12,Angola,Portugal,179,left
+204103,Adama Traoré,Right Winger,1996-01-25,Spain,Mali,178,right
+183283,Jordan Graham,Right Winger,1995-03-05,England,Ireland,182,right
+206040,Raúl Jiménez,Centre-Forward,1991-05-05,Mexico,,187,right
+340950,Diogo Jota,Centre-Forward,1996-12-04,Portugal,,178,right
+181781,Léo Bonatini,Centre-Forward,1994-03-28,Brazil,Italy,185,right
+361254,Rafa Mir,Centre-Forward,1997-06-18,Spain,,191,right
+345772,Bright Enobakhare,Centre-Forward,1998-05-18,Nigeria,England,180,right
+67431,Michal Zyro,Centre-Forward,1992-09-20,Poland,,189,left
+322089,Benny Ashley-Seal,Centre-Forward,1998-11-21,England,,185,right
+369171,Niall Ennis,Centre-Forward,1999-05-20,England,Jamaica,178,right
+300716,Kieran Tierney,Left-Back,1997-06-05,Scotland,Isle of Man,180,left
+340307,Tolaji Bola,Left-Back,1999-01-04,England,Nigeria,188,left
+319745,Dani Ceballos,Central Midfield,1996-08-07,Spain,,179,right
+404386,Robbie Burton,Central Midfield,1999-12-26,Wales,England,175,right
+506965,James Olayinka,Central Midfield,2000-10-05,England,Nigeria,175,right
+528894,Matt Smith,Central Midfield,2000-10-05,England,,176,right
+655488,Gabriel Martinelli,Left Winger,2001-06-18,Brazil,Italy,178,right
+343052,Nicolas Pépé,Right Winger,1995-05-29,Cote d'Ivoire,France,183,left
+503770,Folarin Balogun,Centre-Forward,2001-07-03,United States,England,178,right
+46405,Lovre Kalinic,Goalkeeper,1990-04-03,Croatia,,201,left
+110867,Jed Steer,Goalkeeper,1992-09-23,England,Scotland,183,left
+73517,Ørjan Nyland,Goalkeeper,1990-09-10,Norway,,192,right
+7825,Pepe Reina,Goalkeeper,1982-08-31,Spain,,188,right
+293257,Matija Sarkic,Goalkeeper,1997-07-23,Montenegro,England,,right
+193469,Björn Engels,Centre-Back,1994-09-15,Belgium,,195,right
+413403,Ezri Konsa,Centre-Back,1997-10-23,England,DR Congo,183,right
+73482,James Chester,Centre-Back,1989-01-23,Wales,England,177,right
+67416,Neil Taylor,Left-Back,1989-02-07,Wales,India,176,left
+354352,Frédéric Guilbert,Right-Back,1994-12-24,France,,178,right
+66333,Ahmed El Mohamady,Right-Back,1987-09-09,Egypt,,182,right
+324223,James Bree,Right-Back,1997-12-11,England,,178,right
+626888,Kaine Kesler-Hayden,Right-Back,2002-10-23,England,,175,right
+324882,Marvelous Nakamba,Defensive Midfield,1994-01-19,Zimbabwe,,177,left
+193116,John McGinn,Central Midfield,1994-10-18,Scotland,,178,left
+61653,Conor Hourihane,Central Midfield,1991-02-02,Ireland,,181,left
+44794,Henri Lansbury,Central Midfield,1990-10-12,England,,183,right
+243633,Aaron Tshibola,Central Midfield,1995-01-02,DR Congo,England,190,right
+503749,Jacob Ramsey,Left Midfield,2001-05-28,England,,180,right
+203460,Jack Grealish,Left Winger,1995-09-10,England,Ireland,180,right
+234189,Mahmoud Trezeguet,Left Winger,1994-10-01,Egypt,,180,right
+309841,Andre Green,Left Winger,1998-07-26,England,,180,right
+183720,Anwar El Ghazi,Right Winger,1995-05-03,Netherlands,Morocco,189,right
+176591,Jota Peleteiro,Right Winger,1991-06-16,Spain,,178,left
+469860,Indiana Vassilev,Right Winger,2001-02-16,United States,Bulgaria,175,left
+381362,Wesley Moraes,Centre-Forward,1996-11-24,Brazil,,191,right
+182201,Ally Samatta,Centre-Forward,1992-12-23,Tanzania,,183,right
+88971,Jonathan Kodjia,Centre-Forward,1989-10-22,Cote d'Ivoire,France,189,right
+85324,Borja Bastón,Centre-Forward,1992-08-25,Spain,,186,right
+412660,Keinan Davis,Centre-Forward,1998-02-13,England,,189,left
+314237,Rushian Hepburn-Murphy,Centre-Forward,1998-08-28,England,Jamaica,173,right
+533662,Cameron Archer,Centre-Forward,2001-12-09,England,Jamaica,175,right
+582078,Will Dennis,Goalkeeper,2000-07-10,England,,188,right
+480116,Lloyd Kelly,Centre-Back,1998-10-06,England,Jamaica,189,left
+435765,Corey Jordan,Centre-Back,1999-03-04,England,,188,right
+249356,Jack Stacey,Right-Back,1996-04-06,England,,180,right
+648699,Brennan Camp,Right-Back,2000-10-12,Scotland,England,181,right
+655173,Brooklyn Genesini,Right-Back,2001-11-18,England,,180,right
+469064,Gavin Kilkenny,Central Midfield,2000-02-01,Ireland,,175,right
+355861,Arnaut Danjuma,Left Winger,1997-01-31,Netherlands,Nigeria,178,right
+655835,Christian Saydee,Centre-Forward,2002-05-10,England,Liberia,184,right
+212847,Adam Webster,Centre-Back,1995-01-04,England,,190,right
+449020,Warren O'Hora,Centre-Back,1999-04-19,Ireland,,188,right
+392773,Alex Cochrane,Left-Back,2000-04-21,England,,173,left
+533523,Haydon Roberts,Left-Back,2002-05-10,England,,184,left
+504148,Tariq Lamptey,Right-Back,2000-09-30,Ghana,England,163,right
+536521,Romaric Yapi,Right-Back,2000-07-13,France,Cote d'Ivoire,180,right
+386201,Archie Davies,Right-Back,1998-10-07,England,,183,right
+476237,Steven Alzate,Central Midfield,1998-09-08,Colombia,England,180,right
+427927,Jordan Davies,Central Midfield,1998-08-18,Wales,,184,left
+530916,Jack Spong,Central Midfield,2002-02-04,England,,,
+530915,Teddy Jenks,Central Midfield,2002-03-12,England,,191,right
+144028,Leandro Trossard,Left Winger,1994-12-04,Belgium,,172,right
+512175,Ryan Longman,Left Winger,2000-11-06,England,,180,right
+430824,Peter Gwargis,Right Winger,2000-09-04,Iraq,Sweden,181,left
+217115,Neal Maupay,Centre-Forward,1996-08-14,France,Argentina,171,right
+516407,Bojan Radulović,Centre-Forward,1999-12-29,Serbia,Spain,192,right
+410436,Bailey Peacock-Farrell,Goalkeeper,1996-10-29,Northern Ireland,England,194,left
+581890,Lukas Jensen,Goalkeeper,1999-03-18,Denmark,England,198,right
+396174,Jimmy Dunne,Centre-Back,1997-10-19,Ireland,Northern Ireland,191,right
+788283,Bobby Thomas,Centre-Back,2001-01-30,England,,186,right
+293569,Josh Brownhill,Central Midfield,1995-12-19,England,,179,right
+382552,Mace Goodridge,Central Midfield,1999-09-13,England,,180,right
+657863,Lewis Richardson,Attacking Midfield,2003-02-07,England,,178,right
+598958,Max Thompson,Right Winger,2002-02-09,England,,182,right
+381156,Joel Mumbongo,Centre-Forward,1999-01-09,Sweden,DR Congo,188,right
+503976,Dynel Simeu,Centre-Back,2002-03-13,England,Cameroon,187,right
+485585,Ian Maatsen,Left-Back,2002-03-10,Netherlands,Suriname,178,left
+472423,Reece James,Right-Back,1999-12-08,England,,180,right
+580765,Henry Lawrence,Right-Back,2001-09-21,England,,171,right
+423744,Billy Gilmour,Defensive Midfield,2001-06-11,Scotland,,170,right
+587003,Lewis Bate,Central Midfield,2002-10-28,England,,170,left
+346483,Mason Mount,Attacking Midfield,1999-01-10,England,,181,right
+433181,Tino Anjorin,Attacking Midfield,2001-11-23,England,Nigeria,186,right
+571743,Armando Broja,Centre-Forward,2001-09-10,Albania,England,191,right
+52191,Stephen Henderson,Goalkeeper,1988-05-02,Ireland,,188,right
+487428,Nikola Tavares,Centre-Back,1999-01-17,Croatia,South Africa,188,right
+730893,Tyrick Mitchell,Left-Back,1999-09-01,England,Jamaica,181,left
+659331,John-Kymani Gordon,Left Winger,2003-02-13,England,Jamaica,181,right
+703470,Brandon Pierrick,Left Winger,2001-12-10,England,Cameroon,182,right
+419325,Lewis Gibson,Centre-Back,2000-07-19,England,,185,left
+661053,Jarrad Branthwaite,Centre-Back,2002-06-27,England,,195,left
+161869,Djibril Sidibé,Right-Back,1992-07-29,France,Mali,183,right
+182894,Jean-Philippe Gbamin,Defensive Midfield,1995-09-25,Cote d'Ivoire,France,186,right
+353147,Dennis Adeniran,Central Midfield,1999-01-02,England,Nigeria,180,right
+364135,Moise Kean,Centre-Forward,2000-02-28,Italy,Cote d'Ivoire,183,right
+511550,Ellis Simms,Centre-Forward,2001-01-05,England,,191,right
+314372,Darnell Johnson,Centre-Back,1998-09-03,England,Antigua and Barbuda,185,right
+505194,Luke Thomas,Left-Back,2001-06-10,England,,181,left
+413220,James Justin,Right-Back,1998-02-23,England,St. Lucia,183,both
+129588,Dennis Praet,Central Midfield,1994-05-14,Belgium,,181,right
+475188,Kiernan Dewsbury-Hall,Central Midfield,1998-09-06,England,,176,left
+420808,George Hirst,Centre-Forward,1999-02-15,England,Scotland,191,right
+14044,Andy Lonergan,Goalkeeper,1983-10-19,England,,193,left
+486604,Vitezslav Jaros,Goalkeeper,2001-07-23,Czech Republic,,190,right
+505046,Ben Winterbottom,Goalkeeper,2001-07-16,England,,,
+541231,Sepp van den Berg,Centre-Back,2001-12-20,Netherlands,,192,right
+371814,Nat Phillips,Centre-Back,1997-03-21,England,,190,right
+546194,Tom Clayton,Centre-Back,2000-12-27,Scotland,England,187,left
+554250,Morgan Boyes,Centre-Back,2001-04-22,Wales,England,189,left
+696324,Billy Koumetio,Centre-Back,2002-11-14,France,Cameroon,195,left
+554251,Yasser Larouci,Left-Back,2001-01-01,Algeria,France,176,left
+344579,Tony Gallacher,Left-Back,1999-07-23,Scotland,,173,left
+347481,Adam Lewis,Left-Back,1999-11-08,England,,175,left
+618495,James Norris,Left-Back,2003-04-04,England,,172,left
+503680,Neco Williams,Right-Back,2001-04-13,Wales,,183,right
+242273,Pedro Chirivella,Defensive Midfield,1997-05-23,Spain,,178,right
+314253,Herbie Kane,Central Midfield,1998-11-23,England,,175,right
+433180,Elijah Dixon-Bonner,Central Midfield,2001-01-01,England,,,right
+565420,Jake Cain,Central Midfield,2001-09-02,England,,176,right
+655990,Tom Hill,Central Midfield,2002-10-13,Wales,Ireland,190,right
+565419,Jack Bearne,Left Midfield,2001-09-15,England,,174,left
+470606,Leighton Clarkson,Attacking Midfield,2001-10-19,England,,,right
+165793,Takumi Minamino,Left Winger,1995-01-16,Japan,,172,right
+487417,Liam Millar,Left Winger,1999-09-27,Canada,England,181,right
+433182,Luis Longstaff,Right Winger,2001-02-24,England,,167,left
+382555,Joe Hardy,Centre-Forward,1998-09-26,England,,170,right
+580801,Layton Stewart,Centre-Forward,2002-09-03,England,,180,
+14555,Scott Carson,Goalkeeper,1985-09-03,England,,188,right
+503977,Taylor Harwood-Bellis,Centre-Back,2002-01-30,England,,188,right
+277179,Angeliño,Left-Back,1997-01-04,Spain,,171,left
+182712,João Cancelo,Right-Back,1994-05-27,Portugal,,182,right
+554175,Alpha Diounkou,Right-Back,2001-10-10,Senegal,Spain,184,right
+357565,Rodri,Defensive Midfield,1996-06-22,Spain,,191,right
+433183,Tommy Doyle,Central Midfield,2001-10-17,England,,172,right
+568177,Cole Palmer,Attacking Midfield,2002-05-06,England,,185,left
+426666,Ryotaro Meshino,Left Winger,1998-06-18,Japan,,171,right
+550829,Matej Kovar,Goalkeeper,2000-05-17,Czech Republic,,196,right
+460683,Max Taylor,Centre-Back,2000-01-10,England,,188,right
+531677,Di'Shon Bernard,Centre-Back,2000-10-14,Jamaica,England,188,right
+548470,Teden Mengi,Centre-Back,2002-04-30,England,Angola,186,right
+531679,Ethan Laird,Right-Back,2001-08-05,England,Jamaica,177,right
+433991,Ethan Galbraith,Central Midfield,2001-05-11,Northern Ireland,,175,right
+536030,Arnau Puigmal,Central Midfield,2001-01-10,Spain,,173,right
+496652,Dylan Levitt,Central Midfield,2000-11-17,Wales,,180,right
+240306,Bruno Fernandes,Attacking Midfield,1994-09-08,Portugal,,179,right
+518644,Largie Ramazani,Left Winger,2001-02-27,Belgium,Burundi,168,right
+62121,Odion Ighalo,Centre-Forward,1989-06-16,Nigeria,Italy,181,right
+531678,D'Mani Mellor,Centre-Forward,2000-09-20,England,,186,right
+146258,Jetro Willems,Left-Back,1994-03-30,Netherlands,Curacao,177,left
+312553,Liam Gibson,Left-Back,1997-04-25,England,,186,left
+184528,Emil Krafth,Right-Back,1994-08-02,Sweden,,184,right
+245537,Nabil Bentaleb,Defensive Midfield,1994-11-24,Algeria,France,187,left
+333241,Joelinton,Central Midfield,1996-08-14,Brazil,,186,right
+484387,Matty Longstaff,Central Midfield,2000-03-21,England,,171,right
+507235,Jack Young,Central Midfield,2000-10-21,England,,171,right
+186368,Valentino Lazaro,Left Midfield,1996-03-24,Austria,,181,right
+272642,Allan Saint-Maximin,Left Winger,1997-03-12,France,Guadeloupe,173,right
+422930,Elias Sørensen,Left Winger,1999-09-18,Denmark,,189,right
+484390,Tom Allan,Right Winger,1999-09-23,England,,173,right
+39015,Ralf Fährmann,Goalkeeper,1988-09-27,Germany,,197,right
+29391,Michael McGovern,Goalkeeper,1984-07-12,Northern Ireland,,190,right
+447063,Archie Mair,Goalkeeper,2001-02-10,Scotland,,198,left
+343475,Ben Godfrey,Centre-Back,1998-01-15,England,Jamaica,184,right
+77812,Christoph Zimmermann,Centre-Back,1993-01-12,Germany,,194,right
+65255,Timm Klose,Centre-Back,1988-05-09,Switzerland,Germany,195,right
+226219,Sean Raggett,Centre-Back,1994-01-25,England,Ireland,196,right
+425713,Akin Famewo,Centre-Back,1998-11-09,England,Nigeria,188,left
+346018,Jamal Lewis,Left-Back,1998-01-25,Northern Ireland,England,178,left
+112617,Philip Heise,Left-Back,1991-06-20,Germany,,184,left
+618901,Sam McCallum,Left-Back,2000-09-02,England,,177,left
+471690,Max Aarons,Right-Back,2000-01-04,England,Jamaica,177,right
+563306,Jordan Thomas,Right-Back,2001-01-02,England,,179,right
+205503,Ibrahim Amadou,Defensive Midfield,1993-04-06,France,Cameroon,183,right
+93831,Tom Trybull,Defensive Midfield,1993-03-09,Germany,,183,right
+12384,Alexander Tettey,Defensive Midfield,1986-04-04,Norway,,181,right
+232418,Ondrej Duda,Central Midfield,1994-12-05,Slovakia,,180,right
+126600,Kenny McLean,Central Midfield,1992-01-08,Scotland,,180,left
+82863,Lukas Rupp,Central Midfield,1991-01-08,Germany,,178,right
+82243,Moritz Leitner,Central Midfield,1992-12-08,Germany,Austria,178,right
+39372,Mario Vrancic,Central Midfield,1989-05-23,Bosnia-Herzegovina,Germany,187,left
+207771,Louis Thompson,Central Midfield,1994-12-19,Wales,England,180,right
+532464,Daniel Adshead,Central Midfield,2001-09-02,England,,179,right
+332341,Todd Cantwell,Attacking Midfield,1998-02-27,England,,180,right
+321247,Emiliano Buendía,Attacking Midfield,1996-12-25,Argentina,Spain,172,right
+45760,Marco Stiepermann,Attacking Midfield,1991-02-09,Germany,,190,left
+109751,Onel Hernández,Left Winger,1993-02-01,Cuba,Germany,172,right
+547534,Josh Martin,Left Winger,2001-09-09,England,Ireland,176,right
+46972,Teemu Pukki,Centre-Forward,1990-03-29,Finland,,180,right
+140579,Josip Drmic,Centre-Forward,1992-08-08,Switzerland,Croatia,184,right
+434223,Adam Idah,Centre-Forward,2001-02-11,Ireland,Nigeria,190,right
+159239,Dennis Srbeny,Centre-Forward,1994-05-05,Germany,,190,right
+246963,Carlton Morris,Centre-Forward,1995-12-16,England,,185,right
+339013,Mason Bloomfield,Centre-Forward,1996-11-06,England,Jamaica,191,right
+258919,Dean Henderson,Goalkeeper,1997-03-12,England,,188,right
+288259,Michael Verrips,Goalkeeper,1996-12-03,Netherlands,,196,right
+123536,Simon Moore,Goalkeeper,1990-05-19,England,,191,right
+526873,Jake Eastwood,Goalkeeper,1996-10-03,England,,193,right
+212829,Jack O'Connell,Centre-Back,1994-03-29,England,,190,left
+121324,John Egan,Centre-Back,1992-10-20,Ireland,,185,right
+324351,Panagiotis Retsos,Centre-Back,1998-08-09,Greece,,186,right
+52495,Chris Basham,Centre-Back,1988-07-20,England,,190,right
+128909,Jack Robinson,Centre-Back,1993-09-01,England,,180,left
+57079,Jack Rodwell,Centre-Back,1991-03-11,England,,188,right
+34349,Richard Stearman,Centre-Back,1987-08-19,England,Ireland,191,right
+156939,Ben Heneghan,Centre-Back,1993-09-19,England,Ireland,191,right
+214928,Kean Bryan,Centre-Back,1996-11-01,England,Jamaica,185,left
+85706,Enda Stevens,Left-Back,1990-07-09,Ireland,,183,left
+146690,George Baldock,Right-Back,1993-03-09,Greece,England,178,right
+158703,Kieron Freeman,Right-Back,1992-03-21,Wales,England,178,right
+333014,Sander Berge,Defensive Midfield,1998-02-14,Norway,,195,right
+156941,John Lundstram,Defensive Midfield,1994-02-18,England,,181,right
+54383,John Fleck,Central Midfield,1991-08-24,Scotland,,169,left
+218087,Ben Osborn,Central Midfield,1994-08-05,England,,176,left
+66923,Luke Freeman,Attacking Midfield,1992-03-22,England,,176,left
+128907,Ravel Morrison,Attacking Midfield,1993-02-02,Jamaica,England,175,right
+252755,Richairo Zivkovic,Left Winger,1996-09-05,Curacao,Netherlands,187,right
+156899,Ricky Holmes,Left Winger,1987-06-19,England,,188,right
+222024,Nathan Thomas,Left Winger,1994-09-27,England,,178,left
+183299,Callum Robinson,Centre-Forward,1995-02-02,Ireland,England,178,right
+49542,Billy Sharp,Centre-Forward,1986-02-05,England,,175,right
+35416,David McGoldrick,Centre-Forward,1987-11-29,Ireland,England,184,right
+36859,Leon Clarke,Centre-Forward,1985-02-10,England,,188,right
+263236,Kevin Danso,Centre-Back,1998-09-19,Austria,,190,right
+421424,Jake Vokins,Left-Back,2000-03-17,England,,180,left
+507472,Alexandre Jankewitz,Central Midfield,2001-12-25,Switzerland,Cameroon,185,right
+444211,Will Smallbone,Central Midfield,2000-02-21,Ireland,England,183,right
+340322,Nathan Tella,Right Midfield,1999-07-05,Nigeria,England,173,right
+504856,Will Ferry,Left Midfield,2000-12-07,Ireland,England,175,left
+314268,Jacob Maddox,Attacking Midfield,1998-11-03,England,,179,right
+485424,Moussa Djenepo,Left Winger,1998-06-15,Mali,,177,right
+346779,Ché Adams,Centre-Forward,1996-07-13,Scotland,England,179,right
+346482,Dan Nlundulu,Centre-Forward,1999-02-05,England,DR Congo,185,right
+428016,Brandon Austin,Goalkeeper,1999-01-08,England,United States,188,right
+346478,Japhet Tanganga,Centre-Back,1999-03-31,England,DR Congo,184,right
+554173,Malachi Fagan-Walcott,Centre-Back,2002-03-11,England,Barbados,186,right
+568006,Dennis Cirkin,Left-Back,2002-04-06,England,Ireland,182,left
+581598,Harvey White,Defensive Midfield,2001-09-19,England,,168,left
+450936,Tanguy Ndombélé,Central Midfield,1996-12-28,France,DR Congo,181,right
+348795,Giovani Lo Celso,Central Midfield,1996-04-09,Argentina,Italy,177,left
+337800,Gedson Fernandes,Central Midfield,1999-01-09,Portugal,Sao Tome and Principe,183,right
+284165,Steven Bergwijn,Left Winger,1997-10-08,Netherlands,Suriname,171,right
+552655,Troy Parrott,Centre-Forward,2002-02-04,Ireland,,185,right
+412596,Adam Parkes,Goalkeeper,1999-11-30,England,,185,right
+504966,Mason Barrett,Centre-Back,1999-09-24,England,,190,right
+533083,Bayli Spencer-Adams,Centre-Back,2001-06-26,Guyana,England,,
+733495,Andi Janjeva,Centre-Back,2002-10-11,Kosovo,England,186,right
+503762,Jamal Balogun,Right-Back,2000-01-18,England,Nigeria,,right
+396165,Callum Whelan,Defensive Midfield,1998-09-24,England,,175,right
+504542,Henry Wise,Central Midfield,2000-01-01,England,,175,
+646997,Jayden Bennetts,Left Winger,2001-06-26,England,Germany,172,right
+410225,Ismaïla Sarr,Right Winger,1998-02-25,Senegal,,185,right
+283528,Ignacio Pussetto,Right Winger,1995-12-21,Argentina,Italy,180,right
+725703,Joseph Hungbo,Right Winger,2000-01-15,England,Nigeria,173,left
+290788,Kaylen Hinds,Second Striker,1998-01-28,England,Jamaica,179,right
+626724,João Pedro,Centre-Forward,2001-09-26,Brazil,,182,right
+470128,Sam Dalby,Centre-Forward,1999-12-07,England,,189,left
+51321,Darren Randolph,Goalkeeper,1987-05-12,Ireland,United States,187,right
+37403,Roberto,Goalkeeper,1986-02-10,Spain,,192,right
+15930,David Martin,Goalkeeper,1986-01-22,England,,188,right
+576099,Joseph Anang,Goalkeeper,2000-06-08,England,Ghana,190,right
+587106,Gonçalo Cardoso,Centre-Back,2000-10-21,Portugal,,189,left
+503795,Jeremy Ngakia,Right-Back,2000-09-07,England,DR Congo,184,right
+283628,Tomas Soucek,Defensive Midfield,1995-02-27,Czech Republic,,192,right
+423571,Alfie Lewis,Central Midfield,1999-09-28,England,,169,right
+476367,Bernardo Rosa,Central Midfield,2000-09-20,Brazil,Italy,177,right
+357885,Pablo Fornals,Attacking Midfield,1996-02-22,Spain,,178,right
+396857,Dan Kemp,Attacking Midfield,1999-01-11,England,,168,left
+314875,Jarrod Bowen,Right Winger,1996-12-20,England,,176,left
+181375,Sébastien Haller,Centre-Forward,1994-06-22,Cote d'Ivoire,France,190,right
+195906,Albian Ajeti,Centre-Forward,1997-02-26,Switzerland,Albania,181,right
+462820,Andreas Søndergaard,Goalkeeper,2001-01-17,Denmark,,188,right
+251896,Jesús Vallejo,Centre-Back,1997-01-05,Spain,,184,right
+495993,Dion Sanderson,Centre-Back,1999-12-15,England,,188,right
+539807,Christian Marques,Centre-Back,2003-01-15,Portugal,Switzerland,188,right
+614084,Luke Matheson,Right-Back,2002-10-03,England,Scotland,168,right
+293283,Oskar Buur,Right-Back,1998-03-31,Denmark,,180,right
+415646,Bruno Jordão,Defensive Midfield,1998-10-12,Portugal,,180,right
+544789,Flávio Cristóvão,Defensive Midfield,1997-05-23,Portugal,Angola,185,right
+463758,Terry Taylor,Defensive Midfield,2001-06-29,Wales,Scotland,185,right
+511815,Owen Otasowie,Defensive Midfield,2001-01-06,United States,England,191,right
+502073,Taylor Perry,Central Midfield,2001-07-15,England,,180,right
+532541,Luke Cundle,Central Midfield,2002-04-26,England,,171,right
+571827,Lewis Richards,Left Midfield,2001-10-15,Ireland,England,182,left
+379980,Meritan Shabani,Attacking Midfield,1999-03-15,Germany,Albania,185,right
+614603,Chem Campbell,Attacking Midfield,2002-12-30,Wales,England,180,right
+256977,Daniel Podence,Right Winger,1995-10-21,Portugal,,170,right
+487465,Pedro Neto,Right Winger,2000-03-09,Portugal,,174,left
+265078,Patrick Cutrone,Centre-Forward,1998-01-03,Italy,,183,right
+606872,Leonardo Campana,Centre-Forward,2000-07-24,Ecuador,United States,188,left
+392762,Austin Samuels,Centre-Forward,2000-11-20,England,,178,right
+205657,Rúnar Alex Rúnarsson,Goalkeeper,1995-02-18,Iceland,,186,right
+493513,Karl Hein,Goalkeeper,2002-04-13,Estonia,,193,right
+503765,James Hillson,Goalkeeper,2001-01-14,England,,184,left
+503769,Arthur Okonkwo,Goalkeeper,2001-09-09,England,Nigeria,198,right
+435338,Gabriel Magalhães,Centre-Back,1997-12-19,Brazil,,190,left
+495666,William Saliba,Centre-Back,2001-03-24,France,Cameroon,192,right
+586736,Joel López,Left-Back,2002-03-31,Spain,,180,left
+230784,Thomas Partey,Defensive Midfield,1993-06-13,Ghana,,185,right
+547533,Miguel Azeez,Central Midfield,2002-09-20,England,Nigeria,180,right
+470597,Ben Cottrell,Central Midfield,2001-10-31,England,,171,left
+316264,Martin Ødegaard,Attacking Midfield,1998-12-17,Norway,,178,left
+501156,Ákos Onódi,Goalkeeper,2001-09-02,Hungary,,195,right
+555074,Oliwier Zych,Goalkeeper,2004-06-28,Poland,,193,right
+530223,Mungo Bridge,Centre-Back,2000-09-12,England,,188,left
+503750,Dominic Revan,Centre-Back,2000-09-19,England,St. Kitts & Nevis,180,right
+646710,Sil Swinkels,Centre-Back,2004-01-06,Netherlands,,,
+670846,Ben Chrisene,Left-Back,2004-01-12,England,,183,left
+425334,Matty Cash,Right-Back,1997-08-07,Poland,England,185,right
+741700,Frankie Ealing,Right-Back,2004-07-14,England,,,right
+645686,Lamare Bogarde,Defensive Midfield,2004-01-05,Netherlands,Suriname,185,right
+698097,Hayden Lindley,Defensive Midfield,2002-09-02,England,,182,right
+814522,Taylor-Jay Hart,Defensive Midfield,2003-12-18,England,,179,right
+174094,Morgan Sanson,Central Midfield,1994-08-18,France,,180,right
+659459,Carney Chukwuemeka,Central Midfield,2003-10-20,England,Nigeria,188,right
+486100,Jake Walker,Central Midfield,2000-11-03,England,,179,right
+459322,Callum Rowe,Central Midfield,1999-09-02,England,,180,left
+575210,Harrison Sohna,Central Midfield,2002-07-01,England,,178,
+698637,Arjan Raikhy,Central Midfield,2002-10-20,England,India,183,right
+654177,Mamadou Sylla,Central Midfield,2003-01-26,Spain,Senegal,179,
+731738,Teddy Rowe,Central Midfield,2003-10-17,England,,182,right
+581670,Louie Barry,Left Winger,2003-06-21,England,Ireland,174,right
+665390,Jaden Philogene,Left Winger,2002-02-08,England,Dominica,181,right
+131996,Bertrand Traoré,Right Winger,1995-09-06,Burkina Faso,,181,left
+324358,Ollie Watkins,Centre-Forward,1995-12-30,England,,180,right
+654173,Brad Young,Centre-Forward,2003-01-06,England,,185,
+530222,Michael Tait,Centre-Forward,2001-01-29,England,,177,right
+406556,Tom McGill,Goalkeeper,2000-03-25,Canada,England,185,right
+307497,Matt Clarke,Centre-Back,1996-09-22,England,,185,left
+369098,Lars Dendoncker,Centre-Back,2001-04-03,Belgium,,188,right
+111195,Joël Veltman,Right-Back,1992-01-15,Netherlands,,184,right
+687626,Moisés Caicedo,Defensive Midfield,2001-11-02,Ecuador,,178,right
+384461,Jakub Moder,Central Midfield,1999-04-07,Poland,,191,right
+401604,Michal Karbownik,Central Midfield,2001-03-13,Poland,,175,right
+520651,Jensen Weir,Central Midfield,2002-01-31,England,Scotland,184,right
+405686,Reda Khadra,Attacking Midfield,2001-07-04,Germany,Lebanon,175,right
+345468,Andi Zeqiri,Centre-Forward,1999-06-22,Switzerland,Kosovo,185,left
+396861,Richard Nartey,Centre-Back,1998-09-06,England,Ghana,183,right
+677311,Anthony Mancini,Central Midfield,2001-04-06,France,Spain,180,left
+442531,Edouard Mendy,Goalkeeper,1992-03-01,Senegal,Guinea-Bissau,194,right
+342050,Nathan Baxter,Goalkeeper,1998-11-08,England,,193,right
+526258,Karlo Ziger,Goalkeeper,2001-05-11,Croatia,,187,right
+29241,Thiago Silva,Centre-Back,1984-09-22,Brazil,France,181,right
+503981,Tino Livramento,Right-Back,2002-11-12,England,Scotland,182,right
+170527,Timo Werner,Left Winger,1996-03-06,Germany,,180,right
+217111,Hakim Ziyech,Right Winger,1993-03-19,Morocco,Netherlands,180,left
+309400,Kai Havertz,Centre-Forward,1999-06-11,Germany,,193,left
+503241,Reece Hannam,Left-Back,2000-09-11,England,,186,left
+479999,Eberechi Eze,Attacking Midfield,1998-06-29,England,Nigeria,178,right
+586834,Jesurun Rak-Sakyi,Right Winger,2002-10-05,England,Ghana,178,left
+420002,Jean-Philippe Mateta,Centre-Forward,1997-06-28,France,DR Congo,192,right
+75458,Robin Olsen,Goalkeeper,1990-01-08,Sweden,Denmark,196,right
+574448,Harry Tyrer,Goalkeeper,2001-12-06,England,,194,right
+605757,Zan Luk Leban,Goalkeeper,2002-12-15,Slovenia,,188,right
+511552,Ryan Astley,Centre-Back,2001-10-04,Wales,,184,right
+655986,Reece Welch,Centre-Back,2003-09-19,England,Jamaica,,
+591193,Niels Nkounkou,Left-Back,2000-11-01,France,Congo,180,left
+746554,Thierry Small,Left-Back,2004-08-01,England,Panama,177,left
+504507,Kyle John,Right-Back,2001-02-13,England,Wales,176,right
+126422,Allan,Defensive Midfield,1991-01-08,Brazil,Portugal,175,right
+663225,Tyler Onyango,Central Midfield,2003-03-04,England,Kenya,196,right
+612749,Isaac Price,Central Midfield,2003-09-26,Northern Ireland,England,188,right
+88103,James Rodríguez,Attacking Midfield,1991-07-12,Colombia,Spain,180,left
+120629,Alphonse Areola,Goalkeeper,1993-02-27,France,Philippines,195,right
+186901,Marek Rodák,Goalkeeper,1996-12-13,Slovakia,,194,right
+260827,Joachim Andersen,Centre-Back,1996-05-31,Denmark,,192,right
+349701,Antonee Robinson,Left-Back,1997-08-08,United States,England,183,left
+206746,Kenny Tete,Right-Back,1995-10-09,Netherlands,Mozambique,180,right
+528888,Tyrese Francois,Central Midfield,2000-07-16,Australia,England,173,left
+559263,Fábio Carvalho,Attacking Midfield,2002-08-30,Portugal,England,170,right
+502074,Sylvester Jasper,Attacking Midfield,2001-09-13,Bulgaria,Nigeria,180,right
+453824,Josh Maja,Centre-Forward,1998-12-27,Nigeria,England,181,right
+542586,Illan Meslier,Goalkeeper,2000-03-02,France,,197,left
+27486,Kiko Casilla,Goalkeeper,1986-10-02,Spain,,191,right
+421873,Elia Caprile,Goalkeeper,2001-08-25,Italy,,191,right
+246291,Diego Llorente,Centre-Back,1993-08-16,Spain,,186,right
+328784,Robin Koch,Centre-Back,1996-07-17,Germany,,192,right
+410708,Pascal Struijk,Centre-Back,1999-08-11,Netherlands,Belgium,190,left
+75067,Liam Cooper,Centre-Back,1991-08-30,Scotland,England,186,left
+559800,Oliver Casey,Centre-Back,2000-12-19,England,,188,right
+597659,Charlie Cresswell,Centre-Back,2002-08-17,England,,190,right
+129604,Ezgjan Alioski,Left-Back,1992-02-12,North Macedonia,Switzerland,171,left
+91854,Barry Douglas,Left-Back,1989-09-04,Scotland,,176,left
+596446,Leif Davis,Left-Back,1999-12-31,England,,182,left
+559801,Niall Huggins,Left-Back,2000-12-18,Wales,England,173,right
+67420,Luke Ayling,Right-Back,1991-08-25,England,,183,right
+534700,Jamie Shackleton,Right-Back,1999-10-08,England,,168,right
+43084,Gaetano Berardi,Right-Back,1988-08-21,Switzerland,Italy,179,right
+531957,Cody Drameh,Right-Back,2001-12-08,England,The Gambia,181,right
+351749,Kalvin Phillips,Defensive Midfield,1995-12-02,England,Jamaica,179,right
+126412,Ouasim Bouy,Defensive Midfield,1993-06-11,Morocco,Netherlands,181,left
+734375,Jack Jenkins,Defensive Midfield,2002-03-23,England,,190,right
+471368,Alfie McCalmont,Defensive Midfield,2000-03-25,Northern Ireland,England,175,right
+92738,Mateusz Klich,Central Midfield,1990-06-13,Poland,,183,right
+121257,Adam Forshaw,Central Midfield,1991-10-08,England,,175,right
+534698,Robbie Gotts,Central Midfield,1999-11-09,England,,177,right
+61583,Eunan O'Kane,Central Midfield,1990-07-10,Ireland,Northern Ireland,168,right
+158764,Stuart Dallas,Left Midfield,1991-04-19,Northern Ireland,,183,right
+431475,Mateusz Bogusz,Attacking Midfield,2001-08-22,Poland,,175,right
+533913,Jordan Stevens,Attacking Midfield,2000-03-25,England,,178,right
+532178,Sam Greenwood,Attacking Midfield,2002-01-26,England,,180,right
+411295,Raphinha,Left Winger,1996-12-14,Brazil,Italy,176,left
+474701,Crysencio Summerville,Left Winger,2001-10-30,Netherlands,Suriname,174,right
+46220,Pablo Hernández,Right Winger,1985-04-11,Spain,,173,right
+183334,Patrick Bamford,Centre-Forward,1993-09-05,England,Ireland,185,left
+131505,Rodrigo,Centre-Forward,1991-03-06,Spain,Brazil,182,left
+503980,Joe Gelhardt,Centre-Forward,2002-05-04,England,,179,left
+486144,Jakub Stolarczyk,Goalkeeper,2000-12-19,Poland,,194,right
+475411,Wesley Fofana,Centre-Back,2000-12-17,France,Cote d'Ivoire,185,right
+714458,Ben Nelson,Centre-Back,2004-03-18,England,Scotland,193,right
+583258,Shane Flynn,Left-Back,2001-10-14,Ireland,,,
+262226,Timothy Castagne,Right-Back,1995-12-05,Belgium,,185,right
+530732,Vontae Daley-Campbell,Right-Back,2001-04-02,England,Jamaica,183,right
+511813,Sidnei Tavares,Central Midfield,2001-09-29,Portugal,,188,right
+610653,Ethan Fitzhugh,Central Midfield,2002-11-27,England,Ireland,174,left
+427691,Thanawat Suengchitthawon,Central Midfield,2000-01-08,Thailand,France,170,right
+670987,Tawanda Maswanhise,Left Winger,2002-11-20,Zimbabwe,England,180,
+341647,Cengiz Ünder,Right Winger,1997-07-14,Türkiye,,173,left
+706815,Harvey Davies,Goalkeeper,2003-09-03,England,,190,left
+540630,Jakub Ojrzynski,Goalkeeper,2003-02-19,Poland,,196,right
+494284,Liam Hughes,Goalkeeper,2001-08-19,Northern Ireland,,193,right
+361260,Ozan Kabak,Centre-Back,2000-03-25,Türkiye,,187,right
+503679,Rhys Williams,Centre-Back,2001-02-03,England,Jamaica,195,right
+257097,Ben Davies,Centre-Back,1995-08-11,England,,185,left
+338070,Konstantinos Tsimikas,Left-Back,1996-05-12,Greece,,179,left
+60444,Thiago Alcántara,Central Midfield,1991-04-11,Spain,Brazil,174,right
+221624,Zack Steffen,Goalkeeper,1995-04-02,United States,,191,right
+566799,James Trafford,Goalkeeper,2002-10-10,England,,192,right
+258004,Rúben Dias,Centre-Back,1997-05-14,Portugal,,187,right
+609883,Luke Mbete,Centre-Back,2003-09-18,England,DR Congo,185,left
+398184,Ferran Torres,Right Winger,2000-02-29,Spain,,184,right
+610849,Liam Delap,Centre-Forward,2003-02-08,England,Ireland,186,right
+495033,Nathan Bishop,Goalkeeper,1999-10-15,England,,185,right
+640245,Will Fish,Centre-Back,2003-02-17,England,,185,right
+255755,Alex Telles,Left-Back,1992-12-15,Brazil,Italy,181,left
+288255,Donny van de Beek,Central Midfield,1997-04-18,Netherlands,,184,right
+607224,Hannibal,Attacking Midfield,2003-01-21,Tunisia,France,183,right
+640026,Shola Shoretire,Left Winger,2004-02-02,England,Nigeria,171,both
+536835,Amad Diallo,Right Winger,2002-07-11,Cote d'Ivoire,Italy,173,left
+676318,Facundo Pellistri,Right Winger,2001-12-20,Uruguay,Spain,175,right
+583189,Anthony Elanga,Right Winger,2002-04-27,Sweden,Cameroon,178,right
+48280,Edinson Cavani,Centre-Forward,1987-02-14,Uruguay,Italy,184,right
+142389,Mark Gillespie,Goalkeeper,1992-03-27,England,,191,right
+532824,Dan Langley,Goalkeeper,2000-12-28,England,,201,left
+567576,Elliot Anderson,Central Midfield,2002-11-06,England,Scotland,179,right
+61697,Wes Foderingham,Goalkeeper,1991-01-14,England,,185,left
+746734,Kyron Gordon,Centre-Back,2002-05-24,England,,184,right
+258885,Max Lowe,Left-Back,1997-05-11,England,,175,left
+543164,Rhys Norrington-Davies,Left-Back,1999-04-22,Wales,Saudi Arabia,181,left
+746778,Harry Boyes,Left-Back,2001-11-02,England,,180,left
+465717,Jayden Bogle,Right-Back,2000-07-27,England,,178,right
+638649,Femi Seriki,Right-Back,2002-04-28,England,Nigeria,183,right
+473080,Regan Slater,Central Midfield,1999-09-11,England,,171,right
+746753,Frankie Maguire,Central Midfield,2003-07-29,England,,175,right
+746777,Zak Brunt,Left Winger,2001-11-17,England,,176,right
+623570,Iliman Ndiaye,Left Winger,2000-03-06,Senegal,France,180,right
+746740,Daniel Jebbison,Centre-Forward,2003-07-11,Canada,England,190,right
+670859,Antwoine Hackford,Centre-Forward,2004-03-20,England,Trinidad and Tobago,177,right
+609556,William Osula,Centre-Forward,2003-08-04,Denmark,England,186,right
+563963,Mohammed Salisu,Centre-Back,1999-04-17,Ghana,,188,left
+465294,Allan Tchaptchet,Centre-Back,2001-12-21,France,Cameroon,193,
+413032,Ibrahima Diallo,Defensive Midfield,1999-03-08,France,Senegal,179,right
+807318,Ryan Finnigan,Central Midfield,2003-09-23,England,,,
+703577,Kgaogelo Chauke,Central Midfield,2003-01-08,South Africa,England,177,right
+610665,Caleb Watts,Attacking Midfield,2002-01-16,Australia,England,173,right
+282429,Sergio Reguilón,Left-Back,1996-12-16,Spain,,178,left
+392772,Marcel Lavinier,Right-Back,2000-12-16,Portugal,England,185,right
+504051,Jamie Bowden,Defensive Midfield,2001-07-09,Ireland,England,183,right
+581683,Nile John,Central Midfield,2003-03-06,England,,176,right
+728734,Alfie Devine,Attacking Midfield,2004-08-01,England,,182,right
+559794,Jack Clarke,Left Winger,2000-11-23,England,,181,right
+39381,Gareth Bale,Right Winger,1989-07-16,Wales,,186,left
+530807,Dilan Markanday,Right Winger,2001-08-20,England,India,167,left
+525287,Carlos Vinícius,Centre-Forward,1995-03-25,Brazil,,190,left
+670883,Dane Scarlett,Centre-Forward,2004-03-24,England,Jamaica,180,right
+130768,Jonathan Bond,Goalkeeper,1993-05-19,England,Wales,193,right
+251912,Semi Ajayi,Centre-Back,1993-11-09,Nigeria,England,193,right
+401320,Dara O'Shea,Centre-Back,1999-03-04,Ireland,,189,right
+364827,Cédric Kipré,Centre-Back,1996-12-09,Cote d'Ivoire,France,193,right
+671074,Caleb Taylor,Centre-Back,2003-01-14,England,,188,right
+146509,Conor Townsend,Left-Back,1993-03-04,England,,183,left
+504543,George Harmon,Left-Back,2000-12-08,England,,163,left
+351755,Darnell Furlong,Right-Back,1995-10-31,England,Montserrat,183,right
+36827,Branislav Ivanovic,Right-Back,1984-02-22,Serbia,,185,right
+137616,Okay Yokuşlu,Defensive Midfield,1994-03-09,Türkiye,,191,right
+261988,Filip Krovinovic,Defensive Midfield,1995-08-29,Croatia,,175,right
+113036,Romaine Sawyers,Central Midfield,1991-11-02,St. Kitts & Nevis,England,185,right
+546944,Taylor Gardner-Hickman,Central Midfield,2001-12-30,England,Ireland,188,right
+614826,Toby King,Central Midfield,2002-01-04,England,,179,right
+696589,Tim Iroegbunam,Central Midfield,2003-06-30,England,Nigeria,183,right
+225984,Matheus Pereira,Attacking Midfield,1996-05-05,Brazil,Portugal,175,left
+612748,Rico Richards,Attacking Midfield,2003-09-27,England,,182,left
+37920,Kamil Grosicki,Left Winger,1988-06-08,Poland,,180,right
+314366,Kyle Edwards,Left Winger,1998-02-17,England,,178,right
+271966,Mbaye Diagne,Centre-Forward,1991-10-28,Senegal,,191,right
+406636,Jamie Soule,Centre-Forward,2000-11-26,England,,183,right
+592988,Cheikh Diaby,Centre-Forward,2000-03-07,France,Senegal,,right
+542690,Frederik Alves,Centre-Back,1999-11-08,Denmark,Brazil,195,right
+610706,Jamal Baptiste,Centre-Back,2003-11-11,England,,190,
+502065,Aji Alese,Centre-Back,2001-01-17,England,Nigeria,192,left
+504386,Emmanuel Longelo,Left-Back,2000-12-27,England,DR Congo,184,left
+157672,Vladimír Coufal,Right-Back,1992-08-22,Czech Republic,,174,right
+559130,Harrison Ashby,Right-Back,2001-11-14,Scotland,England,179,right
+290532,Saïd Benrahma,Left Winger,1995-08-10,Algeria,France,172,right
+487850,Oladapo Afolayan,Right Winger,1997-09-11,England,Nigeria,180,right
+655880,Mipo Odubeko,Centre-Forward,2002-10-21,Ireland,Nigeria,181,right
+566043,Nigel Lonwijk,Centre-Back,2002-10-27,Netherlands,Suriname,190,right
+578391,Rayan Aït-Nouri,Left-Back,2001-06-06,Algeria,France,180,left
+137745,Marçal,Left-Back,1989-02-19,Brazil,,178,left
+698678,Hugo Bueno,Left-Back,2002-09-18,Spain,,180,left
+231572,Nélson Semedo,Right-Back,1993-11-16,Portugal,Cape Verde,177,right
+487469,Vitinha,Central Midfield,2000-02-13,Portugal,,172,right
+568535,Theo Corbeanu,Right Winger,2002-05-17,Canada,Romania,190,left
+505653,Fábio Silva,Centre-Forward,2002-07-19,Portugal,,185,right
+122155,Willian José,Centre-Forward,1991-11-23,Brazil,Spain,186,right
+335461,Renat Dadashov,Centre-Forward,1999-05-17,Azerbaijan,Germany,188,right

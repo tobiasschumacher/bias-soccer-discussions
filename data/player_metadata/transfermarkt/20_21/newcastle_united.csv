@@ -1,0 +1,34 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+226049,Freddie Woodman,Goalkeeper,1997-03-04,England,,Newcastle United,762,188,right,2014-07-01,10000000
+74960,Martin Dúbravka,Goalkeeper,1989-01-15,Slovakia,,Newcastle United,762,191,right,2018-07-01,5000000
+99397,Karl Darlow,Goalkeeper,1990-10-08,Wales,England,Newcastle United,762,190,right,2014-08-09,3000000
+142389,Mark Gillespie,Goalkeeper,1992-03-27,England,,Newcastle United,762,191,right,2020-07-03,400000
+532824,Dan Langley,Goalkeeper,2000-12-28,England,,Newcastle United,762,201,left,,250000
+183318,Jamaal Lascelles,Centre-Back,1993-11-11,England,Barbados,Newcastle United,762,188,right,2014-08-09,13000000
+135343,Fabian Schär,Centre-Back,1991-12-20,Switzerland,,Newcastle United,762,186,right,2018-07-26,9000000
+98240,Ciaran Clark,Centre-Back,1989-09-26,Ireland,England,Newcastle United,762,185,left,2016-08-03,3000000
+85475,Federico Fernández,Centre-Back,1989-02-21,Argentina,Italy,Newcastle United,762,189,right,2018-08-09,3000000
+346018,Jamal Lewis,Left-Back,1998-01-25,Northern Ireland,England,Newcastle United,762,178,left,2020-09-08,15000000
+170321,Paul Dummett,Left-Back,1991-09-26,Wales,England,Newcastle United,762,183,left,2012-07-01,3000000
+255916,DeAndre Yedlin,Right-Back,1993-07-09,United States,Latvia,Newcastle United,762,173,right,2016-08-24,5000000
+184528,Emil Krafth,Right-Back,1994-08-02,Sweden,,Newcastle United,762,184,right,2019-08-08,3500000
+162029,Javier Manquillo,Right-Back,1994-05-05,Spain,,Newcastle United,762,178,right,2017-07-21,3000000
+206225,Isaac Hayden,Defensive Midfield,1995-03-22,Jamaica,England,Newcastle United,762,187,right,2016-07-11,10000000
+256773,Dan Barlaser,Defensive Midfield,1997-01-18,England,Türkiye,Newcastle United,762,184,right,2017-01-01,1200000
+333241,Joelinton,Central Midfield,1996-08-14,Brazil,,Newcastle United,762,186,right,2019-07-23,17000000
+340329,Joe Willock,Central Midfield,1999-08-20,England,Montserrat,Newcastle United,762,186,right,2021-08-13,16000000
+346707,Sean Longstaff,Central Midfield,1997-10-30,England,,Newcastle United,762,187,right,2019-01-01,15000000
+71292,Jonjo Shelvey,Central Midfield,1992-02-27,England,Ireland,Newcastle United,762,184,right,2016-01-12,13000000
+148262,Jeff Hendrick,Central Midfield,1992-01-31,Ireland,,Newcastle United,762,185,right,2020-08-24,9000000
+484387,Matty Longstaff,Central Midfield,2000-03-21,England,,Newcastle United,762,171,right,2019-07-01,5000000
+567576,Elliot Anderson,Central Midfield,2002-11-06,England,Scotland,Newcastle United,762,179,right,2022-07-01,200000
+92469,Matt Ritchie,Right Midfield,1989-09-10,Scotland,England,Newcastle United,762,173,left,2016-07-01,3000000
+51540,Henri Saivet,Attacking Midfield,1990-10-26,Senegal,France,Newcastle United,762,175,right,2016-01-11,800000
+272642,Allan Saint-Maximin,Left Winger,1997-03-12,France,Guadeloupe,Newcastle United,762,173,right,2019-08-02,30000000
+146795,Ryan Fraser,Left Winger,1994-02-24,Scotland,,Newcastle United,762,163,right,2020-09-07,10000000
+186997,Christian Atsu,Left Winger,1992-01-10,Ghana,,Newcastle United,762,165,left,2017-07-01,1500000
+272999,Miguel Almirón,Right Winger,1994-02-10,Paraguay,,Newcastle United,762,174,left,2019-01-31,16000000
+199527,Jacob Murphy,Right Winger,1995-02-24,England,Ireland,Newcastle United,762,179,right,2017-07-19,4000000
+123682,Callum Wilson,Centre-Forward,1992-02-27,England,,Newcastle United,762,180,right,2020-09-07,22000000
+196522,Dwight Gayle,Centre-Forward,1989-10-17,England,Jamaica,Newcastle United,762,174,right,2016-07-01,4000000
+48066,Andy Carroll,Centre-Forward,1989-01-06,England,,Newcastle United,762,194,left,2019-08-08,1500000

@@ -1,0 +1,36 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+33873,Asmir Begovic,Goalkeeper,1987-06-20,Bosnia-Herzegovina,Canada,Bournemouth,989,199,right,2017-07-01,8000000
+15220,Artur Boruc,Goalkeeper,1980-02-20,Poland,,Bournemouth,989,193,right,2015-07-01,1000000
+4233,Adam Federici,Goalkeeper,1985-01-31,Australia,Italy,Bournemouth,989,188,right,2015-07-01,750000
+427568,Aaron Ramsdale,Goalkeeper,1998-05-14,England,,Bournemouth,989,190,right,2017-01-31,500000
+111073,Ryan Allsop,Goalkeeper,1992-06-17,England,,Bournemouth,989,189,right,2013-01-18,250000
+177476,Nathan Aké,Centre-Back,1995-02-18,Netherlands,Cote d'Ivoire,Bournemouth,989,180,left,2017-07-01,15000000
+90836,Steve Cook,Centre-Back,1991-04-19,England,,Bournemouth,989,185,right,2012-01-03,7000000
+253677,Tyrone Mings,Centre-Back,1993-03-13,England,,Bournemouth,989,196,left,2015-07-01,4000000
+293450,Baily Cargill,Centre-Back,1995-07-05,England,,Bournemouth,989,189,left,2014-07-01,250000
+419930,Jack Simpson,Centre-Back,1996-12-18,England,,Bournemouth,989,190,left,2018-01-01,0
+562257,Shaun Hobson,Centre-Back,1998-06-29,England,,Bournemouth,989,188,right,,0
+61819,Charlie Daniels,Left-Back,1986-09-07,England,,Bournemouth,989,178,left,2012-01-01,3500000
+175745,Brad Smith,Left-Back,1994-04-09,Australia,England,Bournemouth,989,177,left,2016-07-27,1500000
+42298,Rhoys Wiggins,Left-Back,1987-11-04,Wales,England,Bournemouth,989,173,left,2016-02-01,500000
+61841,Adam Smith,Right-Back,1991-04-29,England,,Bournemouth,989,174,right,2014-01-28,5000000
+13573,Simon Francis,Right-Back,1985-02-16,England,,Bournemouth,989,191,right,2012-01-09,2500000
+391132,Matt Butcher,Defensive Midfield,1997-05-14,England,,Bournemouth,989,188,left,2015-07-01,0
+249089,Lewis Cook,Central Midfield,1997-02-03,England,,Bournemouth,989,175,right,2016-07-08,20000000
+55742,Harry Arter,Central Midfield,1989-12-28,Ireland,England,Bournemouth,989,177,left,2010-07-01,7000000
+44983,Dan Gosling,Central Midfield,1990-02-01,England,,Bournemouth,989,180,right,2014-07-01,3500000
+29975,Andrew Surman,Central Midfield,1986-08-20,England,South Africa,Bournemouth,989,178,left,2014-09-01,2500000
+223047,Emerson Hyndman,Central Midfield,1996-04-09,United States,Portugal,Bournemouth,989,170,right,2019-12-31,1000000
+562254,Kyle Taylor,Central Midfield,1999-08-28,Switzerland,England,Bournemouth,989,167,right,,0
+146795,Ryan Fraser,Left Winger,1994-02-24,Scotland,,Bournemouth,989,163,right,2013-01-18,6000000
+87672,Junior Stanislas,Left Winger,1989-11-26,England,St. Lucia,Bournemouth,989,183,right,2014-07-01,4500000
+36939,Marc Pugh,Left Winger,1987-04-02,England,,Bournemouth,989,180,right,2010-07-01,1500000
+195652,Jordon Ibe,Right Winger,1995-12-08,England,Nigeria,Bournemouth,989,176,right,2016-07-14,9000000
+287528,Connor Mahoney,Right Winger,1997-02-12,England,Ireland,Bournemouth,989,175,left,2017-07-04,250000
+110858,Benik Afobe,Centre-Forward,1993-02-12,DR Congo,England,Bournemouth,989,183,right,2016-01-10,10000000
+123682,Callum Wilson,Centre-Forward,1992-02-27,England,,Bournemouth,989,180,right,2014-07-04,10000000
+91059,Joshua King,Centre-Forward,1992-01-15,Norway,,Bournemouth,989,180,right,2015-07-01,10000000
+291422,Lys Mousset,Centre-Forward,1996-02-08,France,Senegal,Bournemouth,989,186,right,2016-07-01,4000000
+35413,Lewis Grabban,Centre-Forward,1988-01-12,Jamaica,England,Bournemouth,989,183,right,2016-01-11,3000000
+3875,Jermain Defoe,Centre-Forward,1982-10-07,England,St. Lucia,Bournemouth,989,171,right,2017-07-01,2500000
+562256,Mikael Ndjoli,Centre-Forward,1998-12-16,England,DR Congo,Bournemouth,989,183,right,,0

@@ -1,0 +1,43 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+72476,Bernd Leno,Goalkeeper,1992-03-04,Germany,,Arsenal,11,190,right,2018-07-01,30000000
+73396,David Ospina,Goalkeeper,1988-08-31,Colombia,France,Arsenal,11,183,right,2014-07-27,4000000
+5658,Petr Cech,Goalkeeper,1982-05-20,Czech Republic,,Arsenal,11,196,left,2015-07-01,2500000
+111873,Emiliano Martínez,Goalkeeper,1992-09-02,Argentina,Spain,Arsenal,11,195,right,2012-07-01,2000000
+220491,Matt Macey,Goalkeeper,1994-09-09,England,,Arsenal,11,201,right,2015-07-01,250000
+205757,Dejan Iliev,Goalkeeper,1995-02-25,North Macedonia,England,Arsenal,11,195,right,2018-07-01,0
+88590,Shkodran Mustafi,Centre-Back,1992-04-17,Germany,Albania,Arsenal,11,184,right,2016-08-30,25000000
+34322,Sokratis Papastathopoulos,Centre-Back,1988-06-09,Greece,,Arsenal,11,186,right,2018-07-02,20000000
+94005,Sead Kolasinac,Centre-Back,1993-06-20,Bosnia-Herzegovina,Germany,Arsenal,11,183,left,2017-07-01,20000000
+215118,Calum Chambers,Centre-Back,1995-01-20,England,,Arsenal,11,182,right,2014-07-28,14000000
+253341,Rob Holding,Centre-Back,1995-09-20,England,,Arsenal,11,189,right,2016-07-22,12000000
+76277,Laurent Koscielny,Centre-Back,1985-09-10,France,Poland,Arsenal,11,186,right,2010-07-07,8000000
+415912,Konstantinos Mavropanos,Centre-Back,1997-12-11,Greece,,Arsenal,11,194,right,2018-01-04,3000000
+287247,Krystian Bielik,Centre-Back,1998-01-04,Poland,,Arsenal,11,192,right,2015-01-21,2000000
+251885,Julio Pleguezuelo,Centre-Back,1997-01-26,Spain,,Arsenal,11,180,right,,300000
+392761,Zech Medley,Centre-Back,2000-07-09,England,,Arsenal,11,195,left,,0
+43003,Nacho Monreal,Left-Back,1986-02-26,Spain,,Arsenal,11,179,left,2013-01-31,8000000
+191217,Héctor Bellerín,Right-Back,1995-03-19,Spain,,Arsenal,11,178,right,2014-07-01,40000000
+285845,Ainsley Maitland-Niles,Right-Back,1997-08-29,England,Jamaica,Arsenal,11,180,right,2017-07-01,12000000
+126321,Carl Jenkinson,Right-Back,1992-02-08,England,Finland,Arsenal,11,185,right,2011-07-08,2000000
+2865,Stephan Lichtsteiner,Right-Back,1984-01-16,Switzerland,,Arsenal,11,182,right,2018-07-01,1500000
+397099,Jordi Osei-Tutu,Right-Back,1998-10-02,England,Ghana,Arsenal,11,176,right,,0
+318077,Lucas Torreira,Defensive Midfield,1996-02-11,Uruguay,Spain,Arsenal,11,166,right,2018-07-10,55000000
+111455,Granit Xhaka,Defensive Midfield,1992-09-27,Switzerland,,Arsenal,11,186,left,2016-07-01,45000000
+160438,Mohamed Elneny,Defensive Midfield,1992-07-11,Egypt,,Arsenal,11,179,right,2016-01-14,8000000
+293726,Charlie Gilmour,Defensive Midfield,1999-02-11,Scotland,England,Arsenal,11,187,right,,0
+50057,Aaron Ramsey,Central Midfield,1990-12-26,Wales,,Arsenal,11,178,right,2008-07-01,40000000
+465830,Mattéo Guendouzi,Central Midfield,1999-04-14,France,Morocco,Arsenal,11,185,right,2018-07-11,35000000
+55735,Henrikh Mkhitaryan,Central Midfield,1989-01-21,Armenia,,Arsenal,11,177,both,2018-01-22,25000000
+340329,Joe Willock,Central Midfield,1999-08-20,England,Montserrat,Arsenal,11,186,right,2019-07-01,0
+35664,Mesut Özil,Attacking Midfield,1988-10-15,Germany,,Arsenal,11,180,left,2013-09-02,25000000
+165007,Denis Suárez,Attacking Midfield,1994-01-06,Spain,,Arsenal,11,176,right,2019-01-31,12000000
+392765,Emile Smith Rowe,Attacking Midfield,2000-07-28,England,,Arsenal,11,182,right,2020-08-01,4000000
+242631,Alex Iwobi,Left Winger,1996-05-03,Nigeria,England,Arsenal,11,183,right,2015-07-01,25000000
+340325,Reiss Nelson,Right Winger,1999-12-10,England,Jamaica,Arsenal,11,175,right,2019-07-01,17000000
+245744,Takuma Asano,Right Winger,1994-11-10,Japan,,Arsenal,11,173,right,2016-07-18,1500000
+433177,Bukayo Saka,Right Winger,2001-09-05,England,Nigeria,Arsenal,11,178,left,2019-07-01,0
+93720,Alexandre Lacazette,Centre-Forward,1991-05-28,France,Guadeloupe,Arsenal,11,175,right,2017-07-05,70000000
+58864,Pierre-Emerick Aubameyang,Centre-Forward,1989-06-18,Gabon,France,Arsenal,11,187,right,2018-01-31,70000000
+67063,Danny Welbeck,Centre-Forward,1990-11-26,England,Ghana,Arsenal,11,185,right,2014-09-01,12000000
+340324,Eddie Nketiah,Centre-Forward,1999-05-30,England,Ghana,Arsenal,11,175,right,2019-01-01,8000000
+503768,Tyreece John-Jules,Centre-Forward,2001-02-14,England,Dominica,Arsenal,11,183,right,,0

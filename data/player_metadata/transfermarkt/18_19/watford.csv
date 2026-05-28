@@ -1,0 +1,40 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+13572,Ben Foster,Goalkeeper,1983-04-03,England,,Watford,1010,193,left,2018-07-05,3000000
+19059,Heurelho Gomes,Goalkeeper,1981-02-15,Brazil,,Watford,1010,191,right,2014-07-01,1000000
+365544,Pontus Dahlberg,Goalkeeper,1999-01-21,Sweden,,Watford,1010,194,right,2018-01-31,1000000
+120186,Daniel Bachmann,Goalkeeper,1994-07-09,Austria,,Watford,1010,191,right,2017-07-01,500000
+81512,Christian Kabasele,Centre-Back,1991-02-24,Belgium,DR Congo,Watford,1010,187,right,2016-07-01,8000000
+286949,Adam Masina,Centre-Back,1994-01-02,Morocco,Italy,Watford,1010,191,left,2018-07-02,7000000
+59606,Craig Cathcart,Centre-Back,1989-02-06,Northern Ireland,,Watford,1010,189,right,2014-07-01,5000000
+37981,Sebastian Prödl,Centre-Back,1987-06-21,Austria,,Watford,1010,194,right,2015-07-01,3500000
+38145,Adrian Mariappa,Centre-Back,1986-10-03,Jamaica,England,Watford,1010,179,right,2016-08-30,3000000
+76799,Miguel Britos,Centre-Back,1985-07-17,Uruguay,,Watford,1010,189,left,2015-07-22,2000000
+467599,Ben Wilmot,Centre-Back,1999-11-04,England,Ireland,Watford,1010,188,right,2018-07-01,1500000
+453575,Jorge Segura,Centre-Back,1997-01-18,Colombia,,Watford,1010,195,left,2017-07-01,900000
+183161,Tommie Hoban,Centre-Back,1994-01-24,Ireland,England,Watford,1010,188,right,2012-07-01,500000
+92899,Marvin Zeegelaar,Left-Back,1990-08-12,Netherlands,Suriname,Watford,1010,186,left,2017-08-31,2500000
+41112,Jose Cholevas,Left-Back,1984-06-27,Greece,Germany,Watford,1010,,,2015-07-02,2000000
+60744,Daryl Janmaat,Right-Back,1989-07-22,Netherlands,,Watford,1010,185,right,2016-08-23,6000000
+76467,Kiko Femenía,Right-Back,1991-02-02,Spain,,Watford,1010,174,right,2017-07-01,5000000
+170472,Dimitri Foulquier,Right-Back,1993-03-23,Guadeloupe,France,Watford,1010,183,right,2017-08-25,3500000
+335245,Marc Navarro,Right-Back,1995-07-02,Spain,,Watford,1010,188,right,2018-07-01,2000000
+63494,Étienne Capoue,Defensive Midfield,1988-07-11,France,Guadeloupe,Watford,1010,189,right,2015-07-06,8000000
+128900,Nathaniel Chalobah,Defensive Midfield,1994-12-12,England,Sierra Leone,Watford,1010,185,right,2017-07-13,7000000
+127187,Abdoulaye Doucouré,Central Midfield,1993-01-01,Mali,France,Watford,1010,183,right,2016-02-01,25000000
+207014,Will Hughes,Central Midfield,1995-04-17,England,,Watford,1010,185,left,2017-07-01,18000000
+112302,Roberto Pereyra,Central Midfield,1991-01-07,Argentina,,Watford,1010,182,both,2016-08-19,13000000
+73484,Tom Cleverley,Central Midfield,1989-08-12,England,,Watford,1010,175,right,2017-07-01,7000000
+391719,Domingos Quina,Central Midfield,1999-11-18,Portugal,Guinea-Bissau,Watford,1010,173,right,2018-08-09,5000000
+538006,Kwasi Sibo,Central Midfield,1998-06-24,Ghana,,Watford,1010,183,right,2018-08-09,200000
+252345,Ken Sema,Left Winger,1993-09-30,Sweden,DR Congo,Watford,1010,180,left,2018-07-05,3500000
+308801,Adalberto Peñaranda,Left Winger,1997-05-31,Venezuela,Spain,Watford,1010,186,right,2016-02-01,2000000
+303259,Dodi Lukébakio,Right Winger,1997-09-24,Belgium,DR Congo,Watford,1010,187,left,2018-01-30,18000000
+129476,Gerard Deulofeu,Centre-Forward,1994-03-13,Spain,,Watford,1010,177,right,2018-07-01,25000000
+120565,Andre Gray,Centre-Forward,1991-06-26,Jamaica,England,Watford,1010,178,right,2017-08-09,15000000
+459463,Cucho Hernández,Centre-Forward,1999-04-20,Colombia,Spain,Watford,1010,176,right,2017-01-01,10000000
+65477,Troy Deeney,Centre-Forward,1988-06-29,England,Jamaica,Watford,1010,184,right,2012-09-22,10000000
+295331,Isaac Success,Centre-Forward,1996-01-07,Nigeria,,Watford,1010,182,right,2016-07-01,5000000
+35249,Stefano Okaka,Centre-Forward,1989-08-09,Italy,Nigeria,Watford,1010,186,right,2016-08-29,5000000
+314959,Mamadou Obbi Oulare,Centre-Forward,1996-01-08,Belgium,Guinea,Watford,1010,196,right,2015-09-01,1800000
+236513,Jerome Sinclair,Centre-Forward,1996-09-20,England,,Watford,1010,181,right,2016-07-01,1500000
+442337,Filip Stuparevic,Centre-Forward,2000-08-30,Serbia,,Watford,1010,184,left,2019-01-08,1200000

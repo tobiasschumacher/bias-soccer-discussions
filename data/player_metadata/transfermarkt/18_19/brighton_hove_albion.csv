@@ -1,0 +1,42 @@
+tm_player_id,player_name,position,birthday,first_nationality,second_nationality,club_name,tm_club_id,height,strong_foot,date_joined,market_value
+128969,Mathew Ryan,Goalkeeper,1992-04-08,Australia,Scotland,Brighton & Hove Albion,1237,184,right,2017-07-01,10000000
+61814,David Button,Goalkeeper,1989-02-27,England,,Brighton & Hove Albion,1237,191,right,2018-07-16,1500000
+208379,Christian Walton,Goalkeeper,1995-11-09,England,,Brighton & Hove Albion,1237,195,left,2014-07-01,1000000
+73564,Jason Steele,Goalkeeper,1990-08-18,England,,Brighton & Hove Albion,1237,188,right,2018-07-01,750000
+403151,Robert Sánchez,Goalkeeper,1997-11-18,Spain,England,Brighton & Hove Albion,1237,197,right,2020-07-01,0
+119269,Shane Duffy,Centre-Back,1992-01-01,Ireland,Northern Ireland,Brighton & Hove Albion,1237,193,right,2016-08-26,12000000
+148153,Lewis Dunk,Centre-Back,1991-11-21,England,,Brighton & Hove Albion,1237,192,right,2010-04-30,12000000
+134270,Dan Burn,Centre-Back,1992-05-09,England,,Brighton & Hove Albion,1237,201,left,2018-08-09,3000000
+56100,Leon Balogun,Centre-Back,1988-06-28,Nigeria,Germany,Brighton & Hove Albion,1237,190,right,2018-07-01,2000000
+367284,Leo Østigård,Centre-Back,1999-11-28,Norway,,Brighton & Hove Albion,1237,183,right,2018-08-08,150000
+335593,Ben Barclay,Centre-Back,1996-10-07,England,,Brighton & Hove Albion,1237,187,right,,0
+364258,Bernardo,Left-Back,1995-05-14,Brazil,,Brighton & Hove Albion,1237,186,left,2018-07-05,9000000
+36291,Gaëtan Bong,Left-Back,1988-04-25,Cameroon,France,Brighton & Hove Albion,1237,183,left,2015-07-02,2000000
+31514,Markus Suttner,Left-Back,1987-04-16,Austria,,Brighton & Hove Albion,1237,179,left,2017-07-13,1500000
+68645,Martín Montoya,Right-Back,1991-04-14,Spain,,Brighton & Hove Albion,1237,175,right,2018-08-09,8000000
+51528,Bruno Saltor,Right-Back,1980-10-01,Spain,,Brighton & Hove Albion,1237,180,right,2012-07-01,750000
+335721,Ben White,Right-Back,1997-10-08,England,,Brighton & Hove Albion,1237,186,right,2018-07-01,0
+410425,Yves Bissouma,Defensive Midfield,1996-08-30,Mali,Cote d'Ivoire,Brighton & Hove Albion,1237,182,right,2018-07-17,15000000
+433976,Tudor Băluță,Defensive Midfield,1999-03-27,Romania,,Brighton & Hove Albion,1237,192,right,2019-01-31,4500000
+79027,Davy Pröpper,Central Midfield,1991-09-02,Netherlands,,Brighton & Hove Albion,1237,185,right,2017-08-07,15000000
+82873,Pascal Groß,Central Midfield,1991-06-15,Germany,,Brighton & Hove Albion,1237,181,right,2017-07-01,10000000
+49755,Dale Stephens,Central Midfield,1989-06-12,England,,Brighton & Hove Albion,1237,185,right,2014-01-30,6000000
+534033,Alexis Mac Allister,Central Midfield,1998-12-24,Argentina,Italy,Brighton & Hove Albion,1237,176,right,2019-01-24,5000000
+44741,Beram Kayal,Central Midfield,1988-05-02,Israel,,Brighton & Hove Albion,1237,178,right,2015-01-23,1500000
+114116,Richie Towell,Central Midfield,1991-07-17,Ireland,,Brighton & Hove Albion,1237,179,right,2016-01-03,200000
+411495,Max Sanders,Central Midfield,1999-01-04,England,,Brighton & Hove Albion,1237,175,right,,0
+357656,Jayson Molumby,Central Midfield,1999-08-06,Ireland,,Brighton & Hove Albion,1237,176,right,,0
+335598,Will Collar,Central Midfield,1997-02-03,England,,Brighton & Hove Albion,1237,178,right,,0
+119164,Ezequiel Schelotto,Right Midfield,1989-05-23,Italy,Argentina,Brighton & Hove Albion,1237,187,right,2017-08-31,3000000
+147094,José Izquierdo,Left Winger,1992-07-07,Colombia,,Brighton & Hove Albion,1237,171,right,2017-08-20,10000000
+309180,Jan Mlakar,Left Winger,1998-10-23,Slovenia,,Brighton & Hove Albion,1237,183,right,2019-01-31,2000000
+213268,Alireza Jahanbakhsh,Right Winger,1993-08-11,Iran,Netherlands,Brighton & Hove Albion,1237,181,right,2018-07-25,15000000
+149237,Anthony Knockaert,Right Winger,1991-11-20,France,Belgium,Brighton & Hove Albion,1237,172,left,2016-01-07,8000000
+209212,Solly March,Right Winger,1994-07-20,England,,Brighton & Hove Albion,1237,180,left,2013-07-01,8000000
+312239,Percy Tau,Right Winger,1994-05-13,South Africa,,Brighton & Hove Albion,1237,175,left,2018-07-20,3500000
+166240,Jürgen Locadia,Centre-Forward,1993-11-07,Curacao,Netherlands,Brighton & Hove Albion,1237,193,right,2018-01-19,12000000
+177065,Florin Andone,Centre-Forward,1993-04-11,Romania,Spain,Brighton & Hove Albion,1237,181,right,2018-07-01,6000000
+45693,Glenn Murray,Centre-Forward,1983-09-25,England,,Brighton & Hove Albion,1237,186,right,2017-01-31,3000000
+112668,Tomer Hemed,Centre-Forward,1987-05-02,Israel,Poland,Brighton & Hove Albion,1237,182,right,2015-07-01,2500000
+325443,Viktor Gyökeres,Centre-Forward,1998-06-04,Sweden,Hungary,Brighton & Hove Albion,1237,189,right,2018-01-01,500000
+434207,Aaron Connolly,Centre-Forward,2000-01-28,Ireland,,Brighton & Hove Albion,1237,174,right,2019-07-01,0
